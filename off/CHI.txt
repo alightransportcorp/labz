@@ -1,0 +1,99 @@
+QB|Tyson Bagent|2|MIN|54-0-0|0-0-0
+QB|Tyson Bagent|4|NYJ|268-0-1|4-1-0
+QB|Tyson Bagent|5|GB|87-0-2|3-17-0
+QB|Case Keenum|3|PHI|247-2-0|4-6-1
+QB|Case Keenum|5|GB|108-0-1|1-4-0
+QB|Caleb Williams|1|CAR|269-2-0|10-65-2
+QB|Caleb Williams|2|MIN|138-0-1|5-42-0
+QB|Caleb Williams|6|ATL|305-1-0|4-3-0
+QB|Caleb Williams|7|NE|308-2-0|5-18-0
+QB|Caleb Williams|8|SEA|247-1-0|2-1-0
+QB|Caleb Williams|9|TB|279-2-4|5-16-0
+QB|Caleb Williams|11|NO|181-2-1|4-11-0
+QB|Caleb Williams|12|DET|345-2-0|3-15-0
+RB|Salvon Ahmed|9|TB|5-25-0|0-0-0
+RB|Salvon Ahmed|11|NO|6-33-0|0-0-0
+RB|Salvon Ahmed|12|DET|3-50-0|2-17-0
+RB|Roschon Johnson|4|NYJ|4-16-0|1-7-0
+RB|Roschon Johnson|5|GB|5-6-0|5-34-0
+RB|Roschon Johnson|6|ATL|13-51-1|2-34-0
+RB|Roschon Johnson|7|NE|2-13-0|0-0-0
+RB|Roschon Johnson|8|SEA|5-17-0|1-11-0
+RB|Kyle Monangai|1|CAR|10-100-1|2-24-0
+RB|Kyle Monangai|2|MIN|10-47-0|2-11-0
+RB|Kyle Monangai|3|PHI|10-31-0|0-0-0
+RB|Kyle Monangai|4|NYJ|30-146-2|1-4-0
+RB|Kyle Monangai|11|NO|8-18-0|0-0-0
+RB|Kyle Monangai|12|DET|8-15-2|1-14-0
+RB|D'Andre Swift|1|CAR|18-124-3|1-10-0
+RB|D'Andre Swift|2|MIN|16-45-0|5-54-0
+RB|D'Andre Swift|3|PHI|20-84-0|2-4-0
+RB|D'Andre Swift|4|NYJ|15-58-0|2-16-0
+RB|D'Andre Swift|5|GB|9-43-1|4-30-0
+RB|D'Andre Swift|6|ATL|16-44-2|4-26-0
+RB|D'Andre Swift|7|NE|22-78-1|4-12-0
+RB|D'Andre Swift|8|SEA|27-69-3|2-10-0
+RB|D'Andre Swift|9|TB|12-31-0|0-0-0
+RB|D'Andre Swift|11|NO|13-51-0|2-8-1
+RB|D'Andre Swift|12|DET|9-65-1|7-97-0
+WR|Luther Burden III|1|CAR|1-2-0|5-63-0
+WR|Luther Burden III|2|MIN|0-0-0|3-32-0
+WR|Luther Burden III|3|PHI|1-7-0|7-61-1
+WR|Luther Burden III|4|NYJ|1-11-0|4-63-0
+WR|Luther Burden III|5|GB|4-2-0|4-47-0
+WR|Luther Burden III|6|ATL|0-0-0|8-95-0
+WR|Luther Burden III|7|NE|1-7-0|4-130-1
+WR|Luther Burden III|8|SEA|0-0-0|7-56-1
+WR|Luther Burden III|9|TB|0-0-0|7-97-1
+WR|Luther Burden III|11|NO|1-3-0|2-10-0
+WR|Luther Burden III|12|DET|1-1-0|3-44-0
+WR|Rome Odunze|1|CAR|0-0-0|2-52-0
+WR|Rome Odunze|2|MIN|0-0-0|3-43-0
+WR|Rome Odunze|3|PHI|0-0-0|3-44-0
+WR|Rome Odunze|4|NYJ|0-0-0|6-94-0
+WR|Rome Odunze|5|GB|0-0-0|3-40-0
+WR|Rome Odunze|6|ATL|0-0-0|3-39-0
+WR|Rome Odunze|7|NE|0-0-0|4-69-0
+WR|Rome Odunze|8|SEA|0-0-0|4-87-0
+WR|Rome Odunze|9|TB|0-0-0|4-60-1
+WR|Rome Odunze|11|NO|0-0-0|4-45-0
+WR|Rome Odunze|12|DET|0-0-0|6-87-2
+WR|Kalif Raymond|1|CAR|0-0-0|8-84-0
+WR|Kalif Raymond|2|MIN|0-0-0|5-40-0
+WR|Kalif Raymond|3|PHI|0-0-0|6-90-1
+WR|Kalif Raymond|4|NYJ|0-0-0|2-6-0
+WR|Kalif Raymond|5|GB|1--2-0|3-6-0
+WR|Kalif Raymond|6|ATL|0-0-0|2-18-0
+WR|Kalif Raymond|8|SEA|1-39-0|2-14-0
+WR|Kalif Raymond|9|TB|0-0-0|4-32-0
+WR|Kalif Raymond|11|NO|0-0-0|1-14-0
+WR|Kalif Raymond|12|DET|0-0-0|3-20-0
+WR|Zavion Thomas|3|PHI|0-0-0|1-1-0
+WR|Zavion Thomas|5|GB|1-11-0|1-11-0
+WR|Zavion Thomas|6|ATL|0-0-0|3-25-0
+WR|Zavion Thomas|8|SEA|0-0-0|1-4-0
+WR|Zavion Thomas|9|TB|0-0-0|1-13-0
+WR|Zavion Thomas|11|NO|1-30-0|2-56-0
+WR|Jahdae Walker|1|CAR|0-0-0|1-1-1
+TE|Stephen Carlson|12|DET|2-30-0|
+TE|Cole Kmet|1|CAR|2-35-1|
+TE|Cole Kmet|4|NYJ|2-13-0|
+TE|Cole Kmet|5|GB|1-8-0|
+TE|Cole Kmet|6|ATL|2-3-0|
+TE|Cole Kmet|7|NE|3-28-0|
+TE|Colston Loveland|2|MIN|1-3-0|
+TE|Colston Loveland|3|PHI|4-31-0|
+TE|Colston Loveland|4|NYJ|6-57-0|
+TE|Colston Loveland|5|GB|2-19-0|
+TE|Colston Loveland|6|ATL|6-65-1|
+TE|Colston Loveland|7|NE|7-69-1|
+TE|Colston Loveland|8|SEA|7-65-0|
+TE|Colston Loveland|9|TB|4-54-0|
+TE|Colston Loveland|11|NO|3-29-1|
+TE|Colston Loveland|12|DET|1-5-0|
+TE|Sam Roush|2|MIN|1-9-0|
+TE|Sam Roush|3|PHI|1-16-0|
+TE|Sam Roush|4|NYJ|1-8-0|
+TE|Sam Roush|9|TB|2-23-0|
+TE|Sam Roush|11|NO|1-19-0|
+TE|Sam Roush|12|DET|5-31-0|

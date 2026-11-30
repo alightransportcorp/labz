@@ -1,0 +1,124 @@
+QB|Daniel Jones|1|@ IND|0,0,0,0,0,0,0,0
+QB|Tyler Shough|2|v NO|0,0,0,0,0,0,0,0
+QB|Dak Prescott|3|@ DAL|0,0,0,0,0,0,0,0
+QB|Cam Ward|4|v TEN|0,0,0,0,0,0,0,0
+QB|Michael Penix Jr.|5|@ ATL|0,0,0,0,0,0,0,0
+QB|Tua Tagovailoa|5|@ ATL|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|6|@ CLE|0,0,0,0,0,0,0,0
+QB|Joe Burrow|7|v CIN|0,0,0,0,0,0,0,0
+QB|Josh Allen|8|@ BUF|0,0,0,0,0,0,0,0
+QB|Kyle Allen|8|@ BUF|0,0,0,0,0,0,0,0
+QB|Trevor Lawrence|9|v JAX|0,0,0,0,0,0,0,0
+QB|Justin Herbert|10|v LAC|0,0,0,0,0,0,0,0
+QB|Bryce Young|11|@ CAR|0,0,0,0,0,0,0,0
+QB|C.J. Stroud|12|@ HOU|0,0,0,0,0,0,0,0
+RB|Seth McGowan|1|@ IND|0,0,0,0,0,0,0
+RB|Jonathan Taylor|1|@ IND|0,0,0,0,0,0,0
+RB|CJ Donaldson|2|v NO|0,0,0,0,0,0,0
+RB|Travis Etienne Jr.|2|v NO|0,0,0,0,0,0,0
+RB|Alvin Kamara|2|v NO|0,0,0,0,0,0,0
+RB|Tyler Goodson|3|@ DAL|0,0,0,0,0,0,0
+RB|Javonte Williams|3|@ DAL|0,0,0,0,0,0,0
+RB|Tony Pollard|4|v TEN|0,0,0,0,0,0,0
+RB|Nicholas Singleton|4|v TEN|0,0,0,0,0,0,0
+RB|Tyjae Spears|4|v TEN|0,0,0,0,0,0,0
+RB|Bijan Robinson|5|@ ATL|0,0,0,0,0,0,0
+RB|Brian Robinson Jr.|5|@ ATL|0,0,0,0,0,0,0
+RB|Michael Burton|6|@ CLE|0,0,0,0,0,0,0
+RB|Audric Estimé|6|@ CLE|0,0,0,0,0,0,0
+RB|Jaleel McLaughlin|6|@ CLE|0,0,0,0,0,0,0
+RB|Tahj Brooks|7|v CIN|0,0,0,0,0,0,0
+RB|Chase Brown|7|v CIN|0,0,0,0,0,0,0
+RB|Samaje Perine|7|v CIN|0,0,0,0,0,0,0
+RB|James Cook III|8|@ BUF|0,0,0,0,0,0,0
+RB|Ray Davis|8|@ BUF|0,0,0,0,0,0,0
+RB|Ty Johnson|8|@ BUF|0,0,0,0,0,0,0
+RB|Ameer Abdullah|9|v JAX|0,0,0,0,0,0,0
+RB|LeQuint Allen Jr.|9|v JAX|0,0,0,0,0,0,0
+RB|Chris Rodriguez Jr.|9|v JAX|0,0,0,0,0,0,0
+RB|Bhayshul Tuten|9|v JAX|0,0,0,0,0,0,0
+RB|Omarion Hampton|10|v LAC|0,0,0,0,0,0,0
+RB|Keaton Mitchell|10|v LAC|0,0,0,0,0,0,0
+RB|Kimani Vidal|10|v LAC|0,0,0,0,0,0,0
+RB|Trevor Etienne|11|@ CAR|0,0,0,0,0,0,0
+RB|Chuba Hubbard|11|@ CAR|0,0,0,0,0,0,0
+RB|Woody Marks|12|@ HOU|0,0,0,0,0,0,0
+RB|David Montgomery|12|@ HOU|0,0,0,0,0,0,0
+WR|Keenan Allen|1|@ IND|0,0,0,0,0,0,0
+WR|Josh Downs|1|@ IND|0,0,0,0,0,0,0
+WR|Ashton Dulin|1|@ IND|0,0,0,0,0,0,0
+WR|Alec Pierce|1|@ IND|0,0,0,0,0,0,0
+WR|Laquon Treadwell|1|@ IND|0,0,0,0,0,0,0
+WR|Kevin Austin Jr.|2|v NO|0,0,0,0,0,0,0
+WR|Bryce Lance|2|v NO|0,0,0,0,0,0,0
+WR|Chris Olave|2|v NO|0,0,0,0,0,0,0
+WR|Devaughn Vele|2|v NO|0,0,0,0,0,0,0
+WR|Ryan Flournoy|3|@ DAL|0,0,0,0,0,0,0
+WR|CeeDee Lamb|3|@ DAL|0,0,0,0,0,0,0
+WR|George Pickens|3|@ DAL|0,0,0,0,0,0,0
+WR|KaVontae Turpin|3|@ DAL|0,0,0,0,0,0,0
+WR|Elic Ayomanor|4|v TEN|0,0,0,0,0,0,0
+WR|Chimere Dike|4|v TEN|0,0,0,0,0,0,0
+WR|Calvin Ridley|4|v TEN|0,0,0,0,0,0,0
+WR|Wan'Dale Robinson|4|v TEN|0,0,0,0,0,0,0
+WR|Carnell Tate|4|v TEN|0,0,0,0,0,0,0
+WR|Zachariah Branch|5|@ ATL|0,0,0,0,0,0,0
+WR|Jahan Dotson|5|@ ATL|0,0,0,0,0,0,0
+WR|Drake London|5|@ ATL|0,0,0,0,0,0,0
+WR|Denzel Boston|6|@ CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|6|@ CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|6|@ CLE|0,0,0,0,0,0,0
+WR|Tylan Wallace|6|@ CLE|0,0,0,0,0,0,0
+WR|Ja'Marr Chase|7|v CIN|0,0,0,0,0,0,0
+WR|Tee Higgins|7|v CIN|0,0,0,0,0,0,0
+WR|Dohnte Meyers|7|v CIN|0,0,0,0,0,0,0
+WR|Mitch Tinsley|7|v CIN|0,0,0,0,0,0,0
+WR|Keon Coleman|8|@ BUF|0,0,0,0,0,0,0
+WR|DJ Moore|8|@ BUF|0,0,0,0,0,0,0
+WR|Joshua Palmer|8|@ BUF|0,0,0,0,0,0,0
+WR|Khalil Shakir|8|@ BUF|0,0,0,0,0,0,0
+WR|Josh Cameron|9|v JAX|0,0,0,0,0,0,0
+WR|Travis Hunter|9|v JAX|0,0,0,0,0,0,0
+WR|Jakobi Meyers|9|v JAX|0,0,0,0,0,0,0
+WR|Parker Washington|9|v JAX|0,0,0,0,0,0,0
+WR|Tre' Harris|10|v LAC|0,0,0,0,0,0,0
+WR|Quentin Johnston|10|v LAC|0,0,0,0,0,0,0
+WR|Theo Wease Jr.|10|v LAC|0,0,0,0,0,0,0
+WR|Jalen Coker|11|@ CAR|0,0,0,0,0,0,0
+WR|Tetairoa McMillan|11|@ CAR|0,0,0,0,0,0,0
+WR|John Metchie III|11|@ CAR|0,0,0,0,0,0,0
+WR|Brycen Tremayne|11|@ CAR|0,0,0,0,0,0,0
+WR|Nico Collins|12|@ HOU|0,0,0,0,0,0,0
+WR|Tank Dell|12|@ HOU|0,0,0,0,0,0,0
+WR|Marvin Harrison Jr.|12|@ HOU|0,0,0,0,0,0,0
+WR|Xavier Hutchinson|12|@ HOU|0,0,0,0,0,0,0
+WR|Nikko Remigio|12|@ HOU|0,0,0,0,0,0,0
+TE|Drew Ogletree|1|@ IND|0,0,0,0
+TE|Tyler Warren|1|@ IND|0,0,0,0
+TE|Oscar Delp|2|v NO|0,0,0,0
+TE|Juwan Johnson|2|v NO|0,0,0,0
+TE|Jake Ferguson|3|@ DAL|0,0,0,0
+TE|Luke Schoonmaker|3|@ DAL|0,0,0,0
+TE|Brevyn Spann-Ford|3|@ DAL|0,0,0,0
+TE|Daniel Bellinger|4|v TEN|0,0,0,0
+TE|Gunnar Helm|4|v TEN|0,0,0,0
+TE|Kyle Pitts Sr.|5|@ ATL|0,0,0,0
+TE|Charlie Woerner|5|@ ATL|0,0,0,0
+TE|Harold Fannin Jr.|6|@ CLE|0,0,0,0
+TE|Blake Whiteheart|6|@ CLE|0,0,0,0
+TE|Erick All Jr.|7|v CIN|0,0,0,0
+TE|Mike Gesicki|7|v CIN|0,0,0,0
+TE|Drew Sample|7|v CIN|0,0,0,0
+TE|Jackson Hawes|8|@ BUF|0,0,0,0
+TE|Dalton Kincaid|8|@ BUF|0,0,0,0
+TE|Dawson Knox|8|@ BUF|0,0,0,0
+TE|Nate Boerkircher|9|v JAX|0,0,0,0
+TE|Tanner Koziol|9|v JAX|0,0,0,0
+TE|Brenton Strange|9|v JAX|0,0,0,0
+TE|Oronde Gadsden|10|v LAC|0,0,0,0
+TE|Charlie Kolar|10|v LAC|0,0,0,0
+TE|Mitchell Evans|11|@ CAR|0,0,0,0
+TE|Tommy Tremble|11|@ CAR|0,0,0,0
+TE|Darren Waller|11|@ CAR|0,0,0,0
+TE|Marlin Klein|12|@ HOU|0,0,0,0
+TE|Dalton Schultz|12|@ HOU|0,0,0,0

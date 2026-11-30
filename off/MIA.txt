@@ -1,0 +1,94 @@
+QB|Kyle McCord|10|IND|209-0-0|2-4-1
+QB|Kyle McCord|11|BUF|102-0-1|2-9-0
+QB|Kyle McCord|12|NYJ|218-1-2|1-11-0
+QB|Malik Willis|1|LV|220-0-1|6-39-1
+QB|Malik Willis|2|SF|197-1-0|2-6-0
+QB|Malik Willis|3|KC|210-0-1|9-56-0
+QB|Malik Willis|4|MIN|85-0-0|2-11-0
+QB|Malik Willis|5|CIN|137-1-2|8-74-1
+QB|Malik Willis|7|NYJ|208-2-0|8-37-1
+QB|Malik Willis|8|NE|211-2-1|1-2-0
+QB|Malik Willis|9|DET|128-0-1|2-7-0
+RB|De'Von Achane|1|LV|11-36-0|4-30-0
+RB|De'Von Achane|2|SF|20-74-0|3-19-0
+RB|De'Von Achane|3|KC|3-17-0|0-0-0
+RB|Kaytron Allen|9|DET|1--1-0|1-46-0
+RB|Kaytron Allen|10|IND|1-0-0|1--4-0
+RB|Ollie Gordon II|2|SF|3-7-0|0-0-0
+RB|Ollie Gordon II|3|KC|17-41-1|3-14-0
+RB|Ollie Gordon II|4|MIN|9-100-1|2-0-0
+RB|Ollie Gordon II|5|CIN|18-88-1|0-0-0
+RB|Ollie Gordon II|7|NYJ|25-103-1|1-0-0
+RB|Ollie Gordon II|8|NE|19-69-0|0-0-0
+RB|Ollie Gordon II|9|DET|16-55-0|1-9-0
+RB|Ollie Gordon II|10|IND|20-76-0|4-39-0
+RB|Ollie Gordon II|11|BUF|11-69-0|2--2-0
+RB|Ollie Gordon II|12|NYJ|16-65-0|7-48-0
+RB|DJ Herman|2|SF|0-0-0|1-18-0
+RB|DJ Herman|10|IND|0-0-0|1-10-0
+RB|DJ Herman|11|BUF|0-0-0|1-7-0
+RB|DJ Herman|12|NYJ|0-0-0|2-18-0
+RB|Carlos Washington Jr.|9|DET|0-0-0|1-8-0
+RB|Jaylen Wright|1|LV|1--1-0|0-0-0
+RB|Jaylen Wright|2|SF|2-11-0|0-0-0
+RB|Jaylen Wright|4|MIN|5-7-0|0-0-0
+RB|Jaylen Wright|5|CIN|6-11-0|0-0-0
+RB|Jaylen Wright|7|NYJ|6-8-0|0-0-0
+RB|Jaylen Wright|8|NE|2-5-0|0-0-0
+RB|Jaylen Wright|10|IND|3--2-0|2-17-0
+RB|Jaylen Wright|11|BUF|5-10-0|0-0-0
+RB|Jaylen Wright|12|NYJ|2-0-0|1-1-0
+WR|Chris Bell|1|LV|0-0-0|1-25-0
+WR|Chris Bell|3|KC|0-0-0|4-67-0
+WR|Chris Bell|5|CIN|1-26-0|0-0-0
+WR|Chris Bell|7|NYJ|0-0-0|3-25-0
+WR|Chris Bell|8|NE|1--2-0|4-31-0
+WR|Chris Bell|11|BUF|0-0-0|1-8-0
+WR|Chris Bell|12|NYJ|0-0-0|3-24-0
+WR|Kevin Coleman Jr.|3|KC|0-0-0|1-3-0
+WR|Kevin Coleman Jr.|4|MIN|0-0-0|1-3-0
+WR|Kevin Coleman Jr.|5|CIN|0-0-0|3-30-1
+WR|Kevin Coleman Jr.|8|NE|0-0-0|3-46-1
+WR|Kevin Coleman Jr.|9|DET|1-16-0|0-0-0
+WR|Kevin Coleman Jr.|10|IND|0-0-0|1-6-0
+WR|Kevin Coleman Jr.|12|NYJ|2-1-0|1-0-0
+WR|Caleb Douglas|1|LV|0-0-0|5-94-0
+WR|Caleb Douglas|2|SF|0-0-0|2-19-0
+WR|Caleb Douglas|7|NYJ|0-0-0|2-70-2
+WR|Caleb Douglas|8|NE|0-0-0|4-43-0
+WR|Caleb Douglas|9|DET|0-0-0|6-70-0
+WR|Caleb Douglas|10|IND|0-0-0|3-71-0
+WR|Caleb Douglas|11|BUF|0-0-0|2-30-0
+WR|Caleb Douglas|12|NYJ|0-0-0|3-49-0
+WR|Ryan Miller|2|SF|0-0-0|1-77-1
+WR|Ryan Miller|3|KC|0-0-0|2-15-0
+WR|Jalen Tolbert|5|CIN|0-0-0|1-22-0
+WR|Jalen Tolbert|8|NE|0-0-0|1-8-0
+WR|Jalen Tolbert|10|IND|0-0-0|2-49-1
+WR|Jalen Tolbert|11|BUF|0-0-0|1-17-0
+WR|Malik Washington|1|LV|0-0-0|3-53-0
+WR|Malik Washington|2|SF|1-4-0|4-43-0
+WR|Malik Washington|3|KC|2-5-0|5-56-0
+WR|Malik Washington|4|MIN|2-3-0|5-67-0
+WR|Malik Washington|5|CIN|1-18-0|6-43-0
+WR|Malik Washington|7|NYJ|2-8-0|3-27-0
+WR|Malik Washington|8|NE|0-0-0|5-40-1
+WR|Malik Washington|9|DET|1-0-0|2-21-0
+WR|Malik Washington|10|IND|0-0-0|3-50-0
+WR|Malik Washington|11|BUF|2-11-0|3-30-0
+WR|Malik Washington|12|NYJ|0-0-0|2-13-0
+TE|Greg Dulcich|1|LV|2-18-0|
+TE|Greg Dulcich|2|SF|2-17-0|
+TE|Greg Dulcich|3|KC|5-55-0|
+TE|Greg Dulcich|5|CIN|4-37-0|
+TE|Greg Dulcich|7|NYJ|5-86-0|
+TE|Greg Dulcich|8|NE|4-43-0|
+TE|Greg Dulcich|9|DET|2-14-0|
+TE|Greg Dulcich|11|BUF|2-12-0|
+TE|Greg Dulcich|12|NYJ|7-48-1|
+TE|Will Kacmarek|2|SF|1-4-0|
+TE|Will Kacmarek|4|MIN|1-15-0|
+TE|Will Kacmarek|5|CIN|1-5-0|
+TE|Will Kacmarek|9|DET|1-6-0|
+TE|Will Kacmarek|10|IND|1-5-0|
+TE|Will Kacmarek|12|NYJ|1-17-0|

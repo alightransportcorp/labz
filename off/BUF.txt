@@ -1,0 +1,103 @@
+QB|Josh Allen|1|HOU|334-2-0|6-23-2
+QB|Josh Allen|2|DET|248-3-0|14-69-2
+QB|Josh Allen|3|LAC|204-0-2|8-22-2
+QB|Josh Allen|4|NE|253-1-1|5-4-1
+QB|Josh Allen|5|LAR|210-1-1|10-121-1
+QB|Josh Allen|6|LV|255-2-0|5-1-0
+QB|Josh Allen|8|BAL|289-2-1|7-30-1
+QB|Josh Allen|9|MIN|234-1-1|6-15-0
+QB|Josh Allen|10|NYJ|196-1-1|5-5-2
+QB|Josh Allen|11|MIA|304-1-2|0-0-0
+QB|Josh Allen|12|KC|81-0-2|7-43-0
+QB|Kyle Allen|8|BAL|0-0-0|2--2-0
+QB|Kyle Allen|9|MIN|0-0-0|3--2-0
+QB|Kyle Allen|10|NYJ|0-0-0|2--2-0
+QB|Kyle Allen|11|MIA|0-0-0|1--1-0
+RB|James Cook III|1|HOU|13-57-0|3-12-0
+RB|James Cook III|2|DET|21-135-1|1-4-0
+RB|James Cook III|3|LAC|24-154-1|0-0-0
+RB|James Cook III|4|NE|12-75-1|2-8-0
+RB|James Cook III|5|LAR|25-111-2|1-7-0
+RB|James Cook III|6|LV|22-95-1|3-58-0
+RB|James Cook III|8|BAL|21-80-1|2-21-0
+RB|James Cook III|9|MIN|31-107-1|0-0-0
+RB|James Cook III|10|NYJ|18-157-1|0-0-0
+RB|James Cook III|11|MIA|22-89-1|2-3-0
+RB|James Cook III|12|KC|32-117-1|1-8-0
+RB|Ray Davis|1|HOU|1-3-0|0-0-0
+RB|Ray Davis|4|NE|1-3-0|1-4-0
+RB|Ray Davis|5|LAR|2-2-0|1-31-0
+RB|Ray Davis|6|LV|1-4-0|1-5-0
+RB|Ray Davis|8|BAL|6-30-0|0-0-0
+RB|Ray Davis|9|MIN|2-2-0|0-0-0
+RB|Ray Davis|10|NYJ|3-8-0|0-0-0
+RB|Ray Davis|11|MIA|1-3-0|1-6-0
+RB|Ray Davis|12|KC|4-6-0|0-0-0
+RB|Frank Gore Jr.|1|HOU|1-3-0|0-0-0
+RB|Ty Johnson|3|LAC|0-0-0|4-50-0
+RB|Ty Johnson|4|NE|1-3-0|2-9-0
+RB|Ty Johnson|5|LAR|0-0-0|4-72-0
+RB|Ty Johnson|6|LV|1-3-0|2-24-0
+RB|Ty Johnson|8|BAL|4-4-0|3-19-0
+RB|Ty Johnson|9|MIN|1-1-0|2-36-0
+RB|Ty Johnson|10|NYJ|0-0-0|1-4-0
+RB|Ty Johnson|11|MIA|1-2-0|7-55-0
+RB|Ty Johnson|12|KC|0-0-0|2-12-0
+WR|Keon Coleman|1|HOU|0-0-0|1-1-0
+WR|Keon Coleman|2|DET|0-0-0|6-63-0
+WR|Keon Coleman|3|LAC|0-0-0|1-37-0
+WR|Keon Coleman|4|NE|0-0-0|6-116-1
+WR|Keon Coleman|5|LAR|0-0-0|1-7-1
+WR|Keon Coleman|6|LV|0-0-0|4-59-1
+WR|Keon Coleman|8|BAL|0-0-0|1-4-0
+WR|Keon Coleman|9|MIN|0-0-0|3-17-0
+WR|Keon Coleman|10|NYJ|0-0-0|1-11-0
+WR|Keon Coleman|11|MIA|0-0-0|2-17-0
+WR|DJ Moore|1|HOU|0-0-0|5-100-1
+WR|DJ Moore|2|DET|1--1-0|0-0-0
+WR|DJ Moore|3|LAC|0-0-0|6-67-0
+WR|DJ Moore|4|NE|1-6-0|1-11-0
+WR|DJ Moore|8|BAL|1-4-0|4-82-1
+WR|DJ Moore|9|MIN|1-11-0|3-25-0
+WR|DJ Moore|10|NYJ|1-4-0|4-90-1
+WR|DJ Moore|11|MIA|0-0-0|8-91-1
+WR|DJ Moore|12|KC|0-0-0|2-15-0
+WR|Joshua Palmer|1|HOU|0-0-0|1-34-1
+WR|Joshua Palmer|2|DET|0-0-0|1-43-1
+WR|Joshua Palmer|4|NE|0-0-0|1-3-0
+WR|Joshua Palmer|6|LV|0-0-0|1-37-0
+WR|Khalil Shakir|1|HOU|0-0-0|4-50-0
+WR|Khalil Shakir|2|DET|0-0-0|3-38-0
+WR|Khalil Shakir|3|LAC|0-0-0|1-6-0
+WR|Khalil Shakir|4|NE|0-0-0|7-82-0
+WR|Khalil Shakir|5|LAR|0-0-0|3-80-0
+WR|Khalil Shakir|6|LV|0-0-0|4-34-1
+WR|Khalil Shakir|8|BAL|0-0-0|5-64-0
+WR|Khalil Shakir|9|MIN|0-0-0|4-58-0
+WR|Khalil Shakir|10|NYJ|3-29-0|2-26-0
+WR|Khalil Shakir|11|MIA|2-2-0|5-101-0
+WR|Khalil Shakir|12|KC|0-0-0|3-33-0
+TE|Jackson Hawes|8|BAL|1-7-0|
+TE|Jackson Hawes|9|MIN|1-8-0|
+TE|Dalton Kincaid|1|HOU|5-130-0|
+TE|Dalton Kincaid|2|DET|7-95-1|
+TE|Dalton Kincaid|3|LAC|2-38-0|
+TE|Dalton Kincaid|4|NE|1-7-0|
+TE|Dalton Kincaid|5|LAR|1-7-0|
+TE|Dalton Kincaid|6|LV|7-38-0|
+TE|Dalton Kincaid|8|BAL|4-86-1|
+TE|Dalton Kincaid|9|MIN|3-28-0|
+TE|Dalton Kincaid|10|NYJ|2-58-0|
+TE|Dalton Kincaid|12|KC|2-13-0|
+TE|Dawson Knox|1|HOU|1-7-0|
+TE|Dawson Knox|2|DET|2-5-1|
+TE|Dawson Knox|3|LAC|1-5-0|
+TE|Dawson Knox|4|NE|2-13-0|
+TE|Dawson Knox|5|LAR|1-6-0|
+TE|Dawson Knox|6|LV|1-0-0|
+TE|Dawson Knox|8|BAL|1-6-0|
+TE|Dawson Knox|9|MIN|4-37-0|
+TE|Dawson Knox|10|NYJ|1-7-0|
+TE|Dawson Knox|11|MIA|2-31-0|
+TE|Keleki Latu|9|MIN|1-25-1|
+TE|Keleki Latu|11|MIA|1-30-0|

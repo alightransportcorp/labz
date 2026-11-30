@@ -1,0 +1,106 @@
+QB|Bo Nix|1|v DEN|0,0,0,0,0,0,0,0
+QB|Daniel Jones|2|v IND|0,0,0,0,0,0,0,0
+QB|Malik Willis|3|@ MIA|0,0,0,0,0,0,0,0
+QB|Kirk Cousins|4|@ LV|0,0,0,0,0,0,0,0
+QB|Justin Herbert|6|v LAC|0,0,0,0,0,0,0,0
+QB|Sam Darnold|7|@ SEA|0,0,0,0,0,0,0,0
+QB|Bo Nix|8|@ DEN|0,0,0,0,0,0,0,0
+QB|Geno Smith|9|v NYJ|0,0,0,0,0,0,0,0
+QB|Michael Penix Jr.|10|@ ATL|0,0,0,0,0,0,0,0
+QB|Josh Johnson|11|v ARI|0,0,0,0,0,0,0,0
+QB|Josh Allen|12|@ BUF|0,0,0,0,0,0,0,0
+RB|J.K. Dobbins|1|v DEN|0,0,0,0,0,0,0
+RB|RJ Harvey|1|v DEN|0,0,0,0,0,0,0
+RB|Seth McGowan|2|v IND|0,0,0,0,0,0,0
+RB|Jonathan Taylor|2|v IND|0,0,0,0,0,0,0
+RB|De'Von Achane|3|@ MIA|0,0,0,0,0,0,0
+RB|Ollie Gordon II|3|@ MIA|0,0,0,0,0,0,0
+RB|Connor Heyward|4|@ LV|0,0,0,0,0,0,0
+RB|Ashton Jeanty|4|@ LV|0,0,0,0,0,0,0
+RB|Mike Washington Jr.|4|@ LV|0,0,0,0,0,0,0
+RB|Omarion Hampton|6|v LAC|0,0,0,0,0,0,0
+RB|Keaton Mitchell|6|v LAC|0,0,0,0,0,0,0
+RB|Kimani Vidal|6|v LAC|0,0,0,0,0,0,0
+RB|George Holani|7|@ SEA|0,0,0,0,0,0,0
+RB|Velus Jones Jr.|7|@ SEA|0,0,0,0,0,0,0
+RB|Emanuel Wilson|7|@ SEA|0,0,0,0,0,0,0
+RB|Jonah Coleman|8|@ DEN|0,0,0,0,0,0,0
+RB|J.K. Dobbins|8|@ DEN|0,0,0,0,0,0,0
+RB|Adam Prentice|8|@ DEN|0,0,0,0,0,0,0
+RB|Braelon Allen|9|v NYJ|0,0,0,0,0,0,0
+RB|Breece Hall|9|v NYJ|0,0,0,0,0,0,0
+RB|Khalil Herbert|10|@ ATL|0,0,0,0,0,0,0
+RB|Bijan Robinson|10|@ ATL|0,0,0,0,0,0,0
+RB|Tyler Allgeier|11|v ARI|0,0,0,0,0,0,0
+RB|Bam Knight|11|v ARI|0,0,0,0,0,0,0
+RB|James Cook III|12|@ BUF|0,0,0,0,0,0,0
+RB|Ray Davis|12|@ BUF|0,0,0,0,0,0,0
+RB|Ty Johnson|12|@ BUF|0,0,0,0,0,0,0
+WR|Pat Bryant|1|v DEN|0,0,0,0,0,0,0
+WR|Troy Franklin|1|v DEN|0,0,0,0,0,0,0
+WR|Courtland Sutton|1|v DEN|0,0,0,0,0,0,0
+WR|Jaylen Waddle|1|v DEN|0,0,0,0,0,0,0
+WR|Keenan Allen|2|v IND|0,0,0,0,0,0,0
+WR|Deion Burks|2|v IND|0,0,0,0,0,0,0
+WR|Josh Downs|2|v IND|0,0,0,0,0,0,0
+WR|Alec Pierce|2|v IND|0,0,0,0,0,0,0
+WR|Laquon Treadwell|2|v IND|0,0,0,0,0,0,0
+WR|Chris Bell|3|@ MIA|0,0,0,0,0,0,0
+WR|Kevin Coleman Jr.|3|@ MIA|0,0,0,0,0,0,0
+WR|Ryan Miller|3|@ MIA|0,0,0,0,0,0,0
+WR|Malik Washington|3|@ MIA|0,0,0,0,0,0,0
+WR|Tre Tucker|4|@ LV|0,0,0,0,0,0,0
+WR|Cody White|4|@ LV|0,0,0,0,0,0,0
+WR|Dareke Young|4|@ LV|0,0,0,0,0,0,0
+WR|Derius Davis|6|v LAC|0,0,0,0,0,0,0
+WR|Quentin Johnston|6|v LAC|0,0,0,0,0,0,0
+WR|Keandre Lambert-Smith|6|v LAC|0,0,0,0,0,0,0
+WR|Ladd McConkey|6|v LAC|0,0,0,0,0,0,0
+WR|Theo Wease Jr.|6|v LAC|0,0,0,0,0,0,0
+WR|Tory Horton|7|@ SEA|0,0,0,0,0,0,0
+WR|Cooper Kupp|7|@ SEA|0,0,0,0,0,0,0
+WR|Rashid Shaheed|7|@ SEA|0,0,0,0,0,0,0
+WR|Jaxon Smith-Njigba|7|@ SEA|0,0,0,0,0,0,0
+WR|Troy Franklin|8|@ DEN|0,0,0,0,0,0,0
+WR|Lil'Jordan Humphrey|8|@ DEN|0,0,0,0,0,0,0
+WR|Marvin Mims Jr.|8|@ DEN|0,0,0,0,0,0,0
+WR|Courtland Sutton|8|@ DEN|0,0,0,0,0,0,0
+WR|Jaylen Waddle|8|@ DEN|0,0,0,0,0,0,0
+WR|Omar Cooper Jr.|9|v NYJ|0,0,0,0,0,0,0
+WR|Adonai Mitchell|9|v NYJ|0,0,0,0,0,0,0
+WR|Isaiah Williams|9|v NYJ|0,0,0,0,0,0,0
+WR|Chris Blair|10|@ ATL|0,0,0,0,0,0,0
+WR|Beaux Collins|10|@ ATL|0,0,0,0,0,0,0
+WR|Jahan Dotson|10|@ ATL|0,0,0,0,0,0,0
+WR|Drake London|10|@ ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|10|@ ATL|0,0,0,0,0,0,0
+WR|Simi Fehoko|11|v ARI|0,0,0,0,0,0,0
+WR|Zay Jones|11|v ARI|0,0,0,0,0,0,0
+WR|Harrison Wallace III|11|v ARI|0,0,0,0,0,0,0
+WR|Keon Coleman|12|@ BUF|0,0,0,0,0,0,0
+WR|DJ Moore|12|@ BUF|0,0,0,0,0,0,0
+WR|Khalil Shakir|12|@ BUF|0,0,0,0,0,0,0
+TE|Evan Engram|1|v DEN|0,0,0,0
+TE|Adam Trautman|1|v DEN|0,0,0,0
+TE|Drew Ogletree|2|v IND|0,0,0,0
+TE|Tyler Warren|2|v IND|0,0,0,0
+TE|Greg Dulcich|3|@ MIA|0,0,0,0
+TE|Brock Bowers|4|@ LV|0,0,0,0
+TE|Michael Mayer|4|@ LV|0,0,0,0
+TE|Ian Thomas|4|@ LV|0,0,0,0
+TE|Oronde Gadsden|6|v LAC|0,0,0,0
+TE|Charlie Kolar|6|v LAC|0,0,0,0
+TE|AJ Barner|7|@ SEA|0,0,0,0
+TE|Eric Saubert|7|@ SEA|0,0,0,0
+TE|Nate Adkins|8|@ DEN|0,0,0,0
+TE|Evan Engram|8|@ DEN|0,0,0,0
+TE|Adam Trautman|8|@ DEN|0,0,0,0
+TE|Kenyon Sadiq|9|v NYJ|0,0,0,0
+TE|Mason Taylor|9|v NYJ|0,0,0,0
+TE|Austin Hooper|10|@ ATL|0,0,0,0
+TE|Kyle Pitts Sr.|10|@ ATL|0,0,0,0
+TE|Elijah Higgins|11|v ARI|0,0,0,0
+TE|Hunter Long|11|v ARI|0,0,0,0
+TE|Trey McBride|11|v ARI|0,0,0,0
+TE|Dalton Kincaid|12|@ BUF|0,0,0,0
+TE|Dawson Knox|12|@ BUF|0,0,0,0

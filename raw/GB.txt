@@ -1,0 +1,103 @@
+QB|Kyler Murray|1|@ MIN|0,0,0,0,0,0,0,0
+QB|Carson Wentz|1|@ MIN|0,0,0,0,0,0,0,0
+QB|Geno Smith|2|@ NYJ|0,0,0,0,0,0,0,0
+QB|Michael Penix Jr.|3|v ATL|0,0,0,0,0,0,0,0
+QB|Jalon Daniels|4|@ TB|0,0,0,0,0,0,0,0
+QB|Tyson Bagent|5|v CHI|0,0,0,0,0,0,0,0
+QB|Case Keenum|5|v CHI|0,0,0,0,0,0,0,0
+QB|Dak Prescott|6|v DAL|0,0,0,0,0,0,0,0
+QB|Jared Goff|7|@ DET|0,0,0,0,0,0,0,0
+QB|Bryce Young|8|v CAR|0,0,0,0,0,0,0,0
+QB|Tommy DeVito|9|@ NE|0,0,0,0,0,0,0,0
+QB|Drake Maye|9|@ NE|0,0,0,0,0,0,0,0
+QB|Kirk Cousins|10|v MIN|0,0,0,0,0,0,0,0
+QB|Matthew Stafford|12|@ LAR|0,0,0,0,0,0,0,0
+RB|DeeJay Dallas|1|@ MIN|0,0,0,0,0,0,0
+RB|Aaron Jones Sr.|1|@ MIN|0,0,0,0,0,0,0
+RB|Jordan Mason|1|@ MIN|0,0,0,0,0,0,0
+RB|Braelon Allen|2|@ NYJ|0,0,0,0,0,0,0
+RB|Breece Hall|2|@ NYJ|0,0,0,0,0,0,0
+RB|Bijan Robinson|3|v ATL|0,0,0,0,0,0,0
+RB|Brian Robinson Jr.|3|v ATL|0,0,0,0,0,0,0
+RB|Kenny Gainwell|4|@ TB|0,0,0,0,0,0,0
+RB|Bucky Irving|4|@ TB|0,0,0,0,0,0,0
+RB|Sean Tucker|4|@ TB|0,0,0,0,0,0,0
+RB|Roschon Johnson|5|v CHI|0,0,0,0,0,0,0
+RB|D'Andre Swift|5|v CHI|0,0,0,0,0,0,0
+RB|Tyler Goodson|6|v DAL|0,0,0,0,0,0,0
+RB|Hunter Luepke|6|v DAL|0,0,0,0,0,0,0
+RB|Javonte Williams|6|v DAL|0,0,0,0,0,0,0
+RB|Jahmyr Gibbs|7|@ DET|0,0,0,0,0,0,0
+RB|Sione Vaki|7|@ DET|0,0,0,0,0,0,0
+RB|Trevor Etienne|8|v CAR|0,0,0,0,0,0,0
+RB|Chuba Hubbard|8|v CAR|0,0,0,0,0,0,0
+RB|Corey Kiner|9|@ NE|0,0,0,0,0,0,0
+RB|Lan Larison|9|@ NE|0,0,0,0,0,0,0
+RB|Rhamondre Stevenson|9|@ NE|0,0,0,0,0,0,0
+RB|Max Bredeson|10|v MIN|0,0,0,0,0,0,0
+RB|Aaron Jones Sr.|10|v MIN|0,0,0,0,0,0,0
+RB|Jordan Mason|10|v MIN|0,0,0,0,0,0,0
+RB|Blake Corum|12|@ LAR|0,0,0,0,0,0,0
+RB|Kyren Williams|12|@ LAR|0,0,0,0,0,0,0
+WR|Jordan Addison|1|@ MIN|0,0,0,0,0,0,0
+WR|Justin Jefferson|1|@ MIN|0,0,0,0,0,0,0
+WR|Jauan Jennings|1|@ MIN|0,0,0,0,0,0,0
+WR|Adonai Mitchell|2|@ NYJ|0,0,0,0,0,0,0
+WR|Isaiah Williams|2|@ NYJ|0,0,0,0,0,0,0
+WR|Garrett Wilson|2|@ NYJ|0,0,0,0,0,0,0
+WR|Zachariah Branch|3|v ATL|0,0,0,0,0,0,0
+WR|Jahan Dotson|3|v ATL|0,0,0,0,0,0,0
+WR|Drake London|3|v ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|3|v ATL|0,0,0,0,0,0,0
+WR|Emeka Egbuka|4|@ TB|0,0,0,0,0,0,0
+WR|Chris Godwin Jr.|4|@ TB|0,0,0,0,0,0,0
+WR|Ted Hurst III|4|@ TB|0,0,0,0,0,0,0
+WR|Kameron Johnson|4|@ TB|0,0,0,0,0,0,0
+WR|Tez Johnson|4|@ TB|0,0,0,0,0,0,0
+WR|Luther Burden III|5|v CHI|0,0,0,0,0,0,0
+WR|Rome Odunze|5|v CHI|0,0,0,0,0,0,0
+WR|Kalif Raymond|5|v CHI|0,0,0,0,0,0,0
+WR|Zavion Thomas|5|v CHI|0,0,0,0,0,0,0
+WR|Jahdae Walker|5|v CHI|0,0,0,0,0,0,0
+WR|Ryan Flournoy|6|v DAL|0,0,0,0,0,0,0
+WR|CeeDee Lamb|6|v DAL|0,0,0,0,0,0,0
+WR|George Pickens|6|v DAL|0,0,0,0,0,0,0
+WR|Amon-Ra St. Brown|7|@ DET|0,0,0,0,0,0,0
+WR|Isaac TeSlaa|7|@ DET|0,0,0,0,0,0,0
+WR|Jameson Williams|7|@ DET|0,0,0,0,0,0,0
+WR|Jalen Coker|8|v CAR|0,0,0,0,0,0,0
+WR|Tetairoa McMillan|8|v CAR|0,0,0,0,0,0,0
+WR|John Metchie III|8|v CAR|0,0,0,0,0,0,0
+WR|Brycen Tremayne|8|v CAR|0,0,0,0,0,0,0
+WR|Efton Chism III|9|@ NE|0,0,0,0,0,0,0
+WR|DeMario Douglas|9|@ NE|0,0,0,0,0,0,0
+WR|Mack Hollins|9|@ NE|0,0,0,0,0,0,0
+WR|Kyle Williams|9|@ NE|0,0,0,0,0,0,0
+WR|Tai Felton|10|v MIN|0,0,0,0,0,0,0
+WR|Justin Jefferson|10|v MIN|0,0,0,0,0,0,0
+WR|Myles Price|10|v MIN|0,0,0,0,0,0,0
+WR|Konata Mumpfield|12|@ LAR|0,0,0,0,0,0,0
+WR|Xavier Smith|12|@ LAR|0,0,0,0,0,0,0
+TE|T.J. Hockenson|1|@ MIN|0,0,0,0
+TE|Josh Oliver|1|@ MIN|0,0,0,0
+TE|Jeremy Ruckert|2|@ NYJ|0,0,0,0
+TE|Kenyon Sadiq|2|@ NYJ|0,0,0,0
+TE|Austin Hooper|3|v ATL|0,0,0,0
+TE|Kyle Pitts Sr.|3|v ATL|0,0,0,0
+TE|Cade Otton|4|@ TB|0,0,0,0
+TE|Cole Kmet|5|v CHI|0,0,0,0
+TE|Colston Loveland|5|v CHI|0,0,0,0
+TE|Jake Ferguson|6|v DAL|0,0,0,0
+TE|Brevyn Spann-Ford|6|v DAL|0,0,0,0
+TE|Tyler Conklin|7|@ DET|0,0,0,0
+TE|Sam LaPorta|7|@ DET|0,0,0,0
+TE|Mitchell Evans|8|v CAR|0,0,0,0
+TE|Tommy Tremble|8|v CAR|0,0,0,0
+TE|Darren Waller|8|v CAR|0,0,0,0
+TE|Hunter Henry|9|@ NE|0,0,0,0
+TE|Eli Raridon|9|@ NE|0,0,0,0
+TE|Gavin Bartholomew|10|v MIN|0,0,0,0
+TE|Ben Yurosek|10|v MIN|0,0,0,0
+TE|Davis Allen|12|@ LAR|0,0,0,0
+TE|Tyler Higbee|12|@ LAR|0,0,0,0
+TE|Colby Parkinson|12|@ LAR|0,0,0,0

@@ -1,0 +1,99 @@
+QB|Joe Burrow|1|@ CIN|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|2|v CLE|0,0,0,0,0,0,0,0
+QB|Kyler Murray|3|v MIN|0,0,0,0,0,0,0,0
+QB|Jordan Love|4|v GB|0,0,0,0,0,0,0,0
+QB|Dak Prescott|5|@ DAL|0,0,0,0,0,0,0,0
+QB|Aaron Rodgers|6|v PIT|0,0,0,0,0,0,0,0
+QB|Kenny Pickett|7|@ CAR|0,0,0,0,0,0,0,0
+QB|Bryce Young|7|@ CAR|0,0,0,0,0,0,0,0
+QB|Michael Penix Jr.|8|v ATL|0,0,0,0,0,0,0,0
+QB|Caleb Williams|9|@ CHI|0,0,0,0,0,0,0,0
+QB|Jared Goff|11|@ DET|0,0,0,0,0,0,0,0
+RB|Chase Brown|1|@ CIN|0,0,0,0,0,0,0
+RB|Samaje Perine|1|@ CIN|0,0,0,0,0,0,0
+RB|Quinshon Judkins|2|v CLE|0,0,0,0,0,0,0
+RB|Jaleel McLaughlin|2|v CLE|0,0,0,0,0,0,0
+RB|Raheim Sanders|2|v CLE|0,0,0,0,0,0,0
+RB|Demond Claiborne|3|v MIN|0,0,0,0,0,0,0
+RB|DeeJay Dallas|3|v MIN|0,0,0,0,0,0,0
+RB|Aaron Jones Sr.|3|v MIN|0,0,0,0,0,0,0
+RB|Chris Brooks|4|v GB|0,0,0,0,0,0,0
+RB|Kaleb Johnson|4|v GB|0,0,0,0,0,0,0
+RB|MarShawn Lloyd|4|v GB|0,0,0,0,0,0,0
+RB|Hunter Luepke|5|@ DAL|0,0,0,0,0,0,0
+RB|Javonte Williams|5|@ DAL|0,0,0,0,0,0,0
+RB|Rico Dowdle|6|v PIT|0,0,0,0,0,0,0
+RB|Jaylen Warren|6|v PIT|0,0,0,0,0,0,0
+RB|Trevor Etienne|7|@ CAR|0,0,0,0,0,0,0
+RB|Chuba Hubbard|7|@ CAR|0,0,0,0,0,0,0
+RB|Anthony Tyus III|7|@ CAR|0,0,0,0,0,0,0
+RB|Khalil Herbert|8|v ATL|0,0,0,0,0,0,0
+RB|Bijan Robinson|8|v ATL|0,0,0,0,0,0,0
+RB|Salvon Ahmed|9|@ CHI|0,0,0,0,0,0,0
+RB|D'Andre Swift|9|@ CHI|0,0,0,0,0,0,0
+RB|Jahmyr Gibbs|11|@ DET|0,0,0,0,0,0,0
+RB|Sione Vaki|11|@ DET|0,0,0,0,0,0,0
+WR|Ja'Marr Chase|1|@ CIN|0,0,0,0,0,0,0
+WR|Tee Higgins|1|@ CIN|0,0,0,0,0,0,0
+WR|Andrei Iosivas|1|@ CIN|0,0,0,0,0,0,0
+WR|Dohnte Meyers|1|@ CIN|0,0,0,0,0,0,0
+WR|Isaiah Bond|2|v CLE|0,0,0,0,0,0,0
+WR|Denzel Boston|2|v CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|2|v CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|2|v CLE|0,0,0,0,0,0,0
+WR|Jordan Addison|3|v MIN|0,0,0,0,0,0,0
+WR|Tai Felton|3|v MIN|0,0,0,0,0,0,0
+WR|Justin Jefferson|3|v MIN|0,0,0,0,0,0,0
+WR|Jauan Jennings|3|v MIN|0,0,0,0,0,0,0
+WR|Matthew Golden|4|v GB|0,0,0,0,0,0,0
+WR|Bo Melton|4|v GB|0,0,0,0,0,0,0
+WR|Skyy Moore|4|v GB|0,0,0,0,0,0,0
+WR|J. Michael Sturdivant|4|v GB|0,0,0,0,0,0,0
+WR|Christian Watson|4|v GB|0,0,0,0,0,0,0
+WR|Ryan Flournoy|5|@ DAL|0,0,0,0,0,0,0
+WR|CeeDee Lamb|5|@ DAL|0,0,0,0,0,0,0
+WR|Jonathan Mingo|5|@ DAL|0,0,0,0,0,0,0
+WR|George Pickens|5|@ DAL|0,0,0,0,0,0,0
+WR|KaVontae Turpin|5|@ DAL|0,0,0,0,0,0,0
+WR|Germie Bernard|6|v PIT|0,0,0,0,0,0,0
+WR|DK Metcalf|6|v PIT|0,0,0,0,0,0,0
+WR|Jalen Coker|7|@ CAR|0,0,0,0,0,0,0
+WR|Tetairoa McMillan|7|@ CAR|0,0,0,0,0,0,0
+WR|John Metchie III|7|@ CAR|0,0,0,0,0,0,0
+WR|David Moore|7|@ CAR|0,0,0,0,0,0,0
+WR|Brycen Tremayne|7|@ CAR|0,0,0,0,0,0,0
+WR|Jahan Dotson|8|v ATL|0,0,0,0,0,0,0
+WR|Drake London|8|v ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|8|v ATL|0,0,0,0,0,0,0
+WR|Luther Burden III|9|@ CHI|0,0,0,0,0,0,0
+WR|Rome Odunze|9|@ CHI|0,0,0,0,0,0,0
+WR|Kalif Raymond|9|@ CHI|0,0,0,0,0,0,0
+WR|Zavion Thomas|9|@ CHI|0,0,0,0,0,0,0
+WR|Amon-Ra St. Brown|11|@ DET|0,0,0,0,0,0,0
+WR|Isaac TeSlaa|11|@ DET|0,0,0,0,0,0,0
+WR|Jameson Williams|11|@ DET|0,0,0,0,0,0,0
+TE|Mike Gesicki|1|@ CIN|0,0,0,0
+TE|Tanner Hudson|1|@ CIN|0,0,0,0
+TE|Drew Sample|1|@ CIN|0,0,0,0
+TE|Harold Fannin Jr.|2|v CLE|0,0,0,0
+TE|Blake Whiteheart|2|v CLE|0,0,0,0
+TE|T.J. Hockenson|3|v MIN|0,0,0,0
+TE|Tucker Kraft|4|v GB|0,0,0,0
+TE|Mark Redman|4|v GB|0,0,0,0
+TE|Jonnu Smith|4|v GB|0,0,0,0
+TE|Jake Ferguson|5|@ DAL|0,0,0,0
+TE|Luke Schoonmaker|5|@ DAL|0,0,0,0
+TE|Brevyn Spann-Ford|5|@ DAL|0,0,0,0
+TE|Pat Freiermuth|6|v PIT|0,0,0,0
+TE|Darnell Washington|6|v PIT|0,0,0,0
+TE|Mitchell Evans|7|@ CAR|0,0,0,0
+TE|Tommy Tremble|7|@ CAR|0,0,0,0
+TE|Darren Waller|7|@ CAR|0,0,0,0
+TE|Austin Hooper|8|v ATL|0,0,0,0
+TE|Kyle Pitts Sr.|8|v ATL|0,0,0,0
+TE|Charlie Woerner|8|v ATL|0,0,0,0
+TE|Colston Loveland|9|@ CHI|0,0,0,0
+TE|Sam Roush|9|@ CHI|0,0,0,0
+TE|Tyler Conklin|11|@ DET|0,0,0,0
+TE|Sam LaPorta|11|@ DET|0,0,0,0
+TE|Brock Wright|11|@ DET|0,0,0,0

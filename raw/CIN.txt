@@ -1,0 +1,105 @@
+QB|Baker Mayfield|1|v TB|0,0,0,0,0,0,0,0
+QB|C.J. Stroud|2|@ HOU|0,0,0,0,0,0,0,0
+QB|Aaron Rodgers|3|@ PIT|0,0,0,0,0,0,0,0
+QB|Trevor Lawrence|4|v JAX|0,0,0,0,0,0,0,0
+QB|Malik Willis|5|@ MIA|0,0,0,0,0,0,0,0
+QB|Tyler Huntley|7|@ BAL|0,0,0,0,0,0,0,0
+QB|Cam Ward|8|v TEN|0,0,0,0,0,0,0,0
+QB|Michael Penix Jr.|9|@ ATL|0,0,0,0,0,0,0,0
+QB|Aaron Rodgers|10|v PIT|0,0,0,0,0,0,0,0
+QB|Mason Rudolph|10|v PIT|0,0,0,0,0,0,0,0
+QB|Jayden Daniels|11|@ WAS|0,0,0,0,0,0,0,0
+QB|Tyler Shough|12|v NO|0,0,0,0,0,0,0,0
+RB|Kenny Gainwell|1|v TB|0,0,0,0,0,0,0
+RB|Bucky Irving|1|v TB|0,0,0,0,0,0,0
+RB|Woody Marks|2|@ HOU|0,0,0,0,0,0,0
+RB|David Montgomery|2|@ HOU|0,0,0,0,0,0,0
+RB|Travis Homer|3|@ PIT|0,0,0,0,0,0,0
+RB|Lew Nichols|3|@ PIT|0,0,0,0,0,0,0
+RB|Jaylen Warren|3|@ PIT|0,0,0,0,0,0,0
+RB|Chris Rodriguez Jr.|4|v JAX|0,0,0,0,0,0,0
+RB|Bhayshul Tuten|4|v JAX|0,0,0,0,0,0,0
+RB|Ollie Gordon II|5|@ MIA|0,0,0,0,0,0,0
+RB|Jaylen Wright|5|@ MIA|0,0,0,0,0,0,0
+RB|Rasheen Ali|7|@ BAL|0,0,0,0,0,0,0
+RB|Derrick Henry|7|@ BAL|0,0,0,0,0,0,0
+RB|Justice Hill|7|@ BAL|0,0,0,0,0,0,0
+RB|Tony Pollard|8|v TEN|0,0,0,0,0,0,0
+RB|Khalil Herbert|9|@ ATL|0,0,0,0,0,0,0
+RB|Bijan Robinson|9|@ ATL|0,0,0,0,0,0,0
+RB|Rico Dowdle|10|v PIT|0,0,0,0,0,0,0
+RB|Travis Homer|10|v PIT|0,0,0,0,0,0,0
+RB|Lew Nichols|10|v PIT|0,0,0,0,0,0,0
+RB|Jaylen Warren|10|v PIT|0,0,0,0,0,0,0
+RB|Jacory Croskey-Merritt|11|@ WAS|0,0,0,0,0,0,0
+RB|Austin Ekeler|11|@ WAS|0,0,0,0,0,0,0
+RB|Audric Estimé|12|v NO|0,0,0,0,0,0,0
+RB|Travis Etienne Jr.|12|v NO|0,0,0,0,0,0,0
+RB|Alvin Kamara|12|v NO|0,0,0,0,0,0,0
+WR|Emeka Egbuka|1|v TB|0,0,0,0,0,0,0
+WR|Chris Godwin Jr.|1|v TB|0,0,0,0,0,0,0
+WR|Ted Hurst III|1|v TB|0,0,0,0,0,0,0
+WR|Tez Johnson|1|v TB|0,0,0,0,0,0,0
+WR|Kayshon Boutte|2|@ HOU|0,0,0,0,0,0,0
+WR|Xavier Hutchinson|2|@ HOU|0,0,0,0,0,0,0
+WR|Jaylin Noel|2|@ HOU|0,0,0,0,0,0,0
+WR|Jared Wayne|2|@ HOU|0,0,0,0,0,0,0
+WR|Germie Bernard|3|@ PIT|0,0,0,0,0,0,0
+WR|DK Metcalf|3|@ PIT|0,0,0,0,0,0,0
+WR|Michael Pittman Jr.|3|@ PIT|0,0,0,0,0,0,0
+WR|Ben Skowronek|3|@ PIT|0,0,0,0,0,0,0
+WR|Roman Wilson|3|@ PIT|0,0,0,0,0,0,0
+WR|Josh Cameron|4|v JAX|0,0,0,0,0,0,0
+WR|Jakobi Meyers|4|v JAX|0,0,0,0,0,0,0
+WR|Brian Thomas Jr.|4|v JAX|0,0,0,0,0,0,0
+WR|Parker Washington|4|v JAX|0,0,0,0,0,0,0
+WR|Chris Bell|5|@ MIA|0,0,0,0,0,0,0
+WR|Kevin Coleman Jr.|5|@ MIA|0,0,0,0,0,0,0
+WR|Jalen Tolbert|5|@ MIA|0,0,0,0,0,0,0
+WR|Malik Washington|5|@ MIA|0,0,0,0,0,0,0
+WR|Rashod Bateman|7|@ BAL|0,0,0,0,0,0,0
+WR|Zay Flowers|7|@ BAL|0,0,0,0,0,0,0
+WR|Ja'Kobi Lane|7|@ BAL|0,0,0,0,0,0,0
+WR|LaJohntay Wester|7|@ BAL|0,0,0,0,0,0,0
+WR|Elic Ayomanor|8|v TEN|0,0,0,0,0,0,0
+WR|Chimere Dike|8|v TEN|0,0,0,0,0,0,0
+WR|Calvin Ridley|8|v TEN|0,0,0,0,0,0,0
+WR|Wan'Dale Robinson|8|v TEN|0,0,0,0,0,0,0
+WR|Chris Blair|9|@ ATL|0,0,0,0,0,0,0
+WR|Jahan Dotson|9|@ ATL|0,0,0,0,0,0,0
+WR|Drake London|9|@ ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|9|@ ATL|0,0,0,0,0,0,0
+WR|Germie Bernard|10|v PIT|0,0,0,0,0,0,0
+WR|DK Metcalf|10|v PIT|0,0,0,0,0,0,0
+WR|Ben Skowronek|10|v PIT|0,0,0,0,0,0,0
+WR|Brandon Smith|10|v PIT|0,0,0,0,0,0,0
+WR|Treylon Burks|11|@ WAS|0,0,0,0,0,0,0
+WR|Stefon Diggs|11|@ WAS|0,0,0,0,0,0,0
+WR|Van Jefferson|11|@ WAS|0,0,0,0,0,0,0
+WR|Antonio Williams|11|@ WAS|0,0,0,0,0,0,0
+WR|Barion Brown|12|v NO|0,0,0,0,0,0,0
+WR|Chris Olave|12|v NO|0,0,0,0,0,0,0
+WR|Jordyn Tyson|12|v NO|0,0,0,0,0,0,0
+WR|Devaughn Vele|12|v NO|0,0,0,0,0,0,0
+TE|Cade Otton|1|v TB|0,0,0,0
+TE|Foster Moreau|2|@ HOU|0,0,0,0
+TE|Dalton Schultz|2|@ HOU|0,0,0,0
+TE|Pat Freiermuth|3|@ PIT|0,0,0,0
+TE|Robert Tonyan|3|@ PIT|0,0,0,0
+TE|Darnell Washington|3|@ PIT|0,0,0,0
+TE|Nate Boerkircher|4|v JAX|0,0,0,0
+TE|Brenton Strange|4|v JAX|0,0,0,0
+TE|Greg Dulcich|5|@ MIA|0,0,0,0
+TE|Will Kacmarek|5|@ MIA|0,0,0,0
+TE|Mark Andrews|7|@ BAL|0,0,0,0
+TE|Josh Cuevas|7|@ BAL|0,0,0,0
+TE|Daniel Bellinger|8|v TEN|0,0,0,0
+TE|Gunnar Helm|8|v TEN|0,0,0,0
+TE|Kyle Pitts Sr.|9|@ ATL|0,0,0,0
+TE|Charlie Woerner|9|@ ATL|0,0,0,0
+TE|Pat Freiermuth|10|v PIT|0,0,0,0
+TE|Robert Tonyan|10|v PIT|0,0,0,0
+TE|Darnell Washington|10|v PIT|0,0,0,0
+TE|Chig Okonkwo|11|@ WAS|0,0,0,0
+TE|Oscar Delp|12|v NO|0,0,0,0
+TE|Noah Fant|12|v NO|0,0,0,0

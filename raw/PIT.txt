@@ -1,0 +1,108 @@
+QB|Cooper Rush|1|v ATL|0,0,0,0,0,0,0,0
+QB|Drake Maye|2|@ NE|0,0,0,0,0,0,0,0
+QB|Joe Burrow|3|v CIN|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|4|@ CLE|0,0,0,0,0,0,0,0
+QB|Daniel Jones|5|v IND|0,0,0,0,0,0,0,0
+QB|Jalon Daniels|6|@ TB|0,0,0,0,0,0,0,0
+QB|Tyler Shough|7|@ NO|0,0,0,0,0,0,0,0
+QB|Shedeur Sanders|8|v CLE|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|8|v CLE|0,0,0,0,0,0,0,0
+QB|Joe Burrow|10|@ CIN|0,0,0,0,0,0,0,0
+QB|Joe Milton III|11|@ PHI|0,0,0,0,0,0,0,0
+QB|Bo Nix|12|v DEN|0,0,0,0,0,0,0,0
+RB|Bijan Robinson|1|v ATL|0,0,0,0,0,0,0
+RB|Brian Robinson Jr.|1|v ATL|0,0,0,0,0,0,0
+RB|Reggie Gilliam|2|@ NE|0,0,0,0,0,0,0
+RB|TreVeyon Henderson|2|@ NE|0,0,0,0,0,0,0
+RB|Corey Kiner|2|@ NE|0,0,0,0,0,0,0
+RB|Rhamondre Stevenson|2|@ NE|0,0,0,0,0,0,0
+RB|Chase Brown|3|v CIN|0,0,0,0,0,0,0
+RB|Samaje Perine|3|v CIN|0,0,0,0,0,0,0
+RB|Quinshon Judkins|4|@ CLE|0,0,0,0,0,0,0
+RB|Jaleel McLaughlin|4|@ CLE|0,0,0,0,0,0,0
+RB|Raheim Sanders|4|@ CLE|0,0,0,0,0,0,0
+RB|Seth McGowan|5|v IND|0,0,0,0,0,0,0
+RB|Jonathan Taylor|5|v IND|0,0,0,0,0,0,0
+RB|Kenny Gainwell|6|@ TB|0,0,0,0,0,0,0
+RB|Bucky Irving|6|@ TB|0,0,0,0,0,0,0
+RB|Alvin Kamara|7|@ NO|0,0,0,0,0,0,0
+RB|Kendre Miller|7|@ NO|0,0,0,0,0,0,0
+RB|Quinshon Judkins|8|v CLE|0,0,0,0,0,0,0
+RB|Dylan Sampson|8|v CLE|0,0,0,0,0,0,0
+RB|Tahj Brooks|10|@ CIN|0,0,0,0,0,0,0
+RB|Chase Brown|10|@ CIN|0,0,0,0,0,0,0
+RB|Samaje Perine|10|@ CIN|0,0,0,0,0,0,0
+RB|Saquon Barkley|11|@ PHI|0,0,0,0,0,0,0
+RB|Will Shipley|11|@ PHI|0,0,0,0,0,0,0
+RB|Tyler Badie|12|v DEN|0,0,0,0,0,0,0
+RB|Jonah Coleman|12|v DEN|0,0,0,0,0,0,0
+RB|Adam Prentice|12|v DEN|0,0,0,0,0,0,0
+RB|Cody Schrader|12|v DEN|0,0,0,0,0,0,0
+WR|Jahan Dotson|1|v ATL|0,0,0,0,0,0,0
+WR|Drake London|1|v ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|1|v ATL|0,0,0,0,0,0,0
+WR|Efton Chism III|2|@ NE|0,0,0,0,0,0,0
+WR|Romeo Doubs|2|@ NE|0,0,0,0,0,0,0
+WR|DeMario Douglas|2|@ NE|0,0,0,0,0,0,0
+WR|Mack Hollins|2|@ NE|0,0,0,0,0,0,0
+WR|Kyle Williams|2|@ NE|0,0,0,0,0,0,0
+WR|Ja'Marr Chase|3|v CIN|0,0,0,0,0,0,0
+WR|Tee Higgins|3|v CIN|0,0,0,0,0,0,0
+WR|Dohnte Meyers|3|v CIN|0,0,0,0,0,0,0
+WR|Colbie Young|3|v CIN|0,0,0,0,0,0,0
+WR|Isaiah Bond|4|@ CLE|0,0,0,0,0,0,0
+WR|Denzel Boston|4|@ CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|4|@ CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|4|@ CLE|0,0,0,0,0,0,0
+WR|Keenan Allen|5|v IND|0,0,0,0,0,0,0
+WR|Deion Burks|5|v IND|0,0,0,0,0,0,0
+WR|Josh Downs|5|v IND|0,0,0,0,0,0,0
+WR|Laquon Treadwell|5|v IND|0,0,0,0,0,0,0
+WR|Nick Westbrook-Ikhine|5|v IND|0,0,0,0,0,0,0
+WR|Emeka Egbuka|6|@ TB|0,0,0,0,0,0,0
+WR|Chris Godwin Jr.|6|@ TB|0,0,0,0,0,0,0
+WR|Ted Hurst III|6|@ TB|0,0,0,0,0,0,0
+WR|Tez Johnson|6|@ TB|0,0,0,0,0,0,0
+WR|Barion Brown|7|@ NO|0,0,0,0,0,0,0
+WR|Bryce Lance|7|@ NO|0,0,0,0,0,0,0
+WR|Chris Olave|7|@ NO|0,0,0,0,0,0,0
+WR|Devaughn Vele|7|@ NO|0,0,0,0,0,0,0
+WR|Denzel Boston|8|v CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|8|v CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|8|v CLE|0,0,0,0,0,0,0
+WR|Tylan Wallace|8|v CLE|0,0,0,0,0,0,0
+WR|Ja'Marr Chase|10|@ CIN|0,0,0,0,0,0,0
+WR|Tee Higgins|10|@ CIN|0,0,0,0,0,0,0
+WR|Dohnte Meyers|10|@ CIN|0,0,0,0,0,0,0
+WR|Darius Cooper|11|@ PHI|0,0,0,0,0,0,0
+WR|Makai Lemon|11|@ PHI|0,0,0,0,0,0,0
+WR|DeVonta Smith|11|@ PHI|0,0,0,0,0,0,0
+WR|Pat Bryant|12|v DEN|0,0,0,0,0,0,0
+WR|Troy Franklin|12|v DEN|0,0,0,0,0,0,0
+WR|Marvin Mims Jr.|12|v DEN|0,0,0,0,0,0,0
+WR|Courtland Sutton|12|v DEN|0,0,0,0,0,0,0
+WR|Jaylen Waddle|12|v DEN|0,0,0,0,0,0,0
+TE|Kyle Pitts Sr.|1|v ATL|0,0,0,0
+TE|Hunter Henry|2|@ NE|0,0,0,0
+TE|Eli Raridon|2|@ NE|0,0,0,0
+TE|Mike Gesicki|3|v CIN|0,0,0,0
+TE|Tanner Hudson|3|v CIN|0,0,0,0
+TE|Drew Sample|3|v CIN|0,0,0,0
+TE|Harold Fannin Jr.|4|@ CLE|0,0,0,0
+TE|Mo Alie-Cox|5|v IND|0,0,0,0
+TE|Drew Ogletree|5|v IND|0,0,0,0
+TE|Tyler Warren|5|v IND|0,0,0,0
+TE|Cade Otton|6|@ TB|0,0,0,0
+TE|Bauer Sharp|6|@ TB|0,0,0,0
+TE|Oscar Delp|7|@ NO|0,0,0,0
+TE|Noah Fant|7|@ NO|0,0,0,0
+TE|Juwan Johnson|7|@ NO|0,0,0,0
+TE|Harold Fannin Jr.|8|v CLE|0,0,0,0
+TE|Blake Whiteheart|8|v CLE|0,0,0,0
+TE|Jack Endries|10|@ CIN|0,0,0,0
+TE|Mike Gesicki|10|@ CIN|0,0,0,0
+TE|Drew Sample|10|@ CIN|0,0,0,0
+TE|Dallas Goedert|11|@ PHI|0,0,0,0
+TE|Nate Adkins|12|v DEN|0,0,0,0
+TE|Evan Engram|12|v DEN|0,0,0,0
+TE|Adam Trautman|12|v DEN|0,0,0,0

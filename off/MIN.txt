@@ -1,0 +1,99 @@
+QB|Max Brosmer|9|BUF|58-0-0|0-0-0
+QB|Kirk Cousins|10|GB|207-2-1|3-11-0
+QB|Kirk Cousins|11|SF|235-0-1|1-0-0
+QB|Kirk Cousins|12|ATL|186-1-1|5--2-0
+QB|Kyler Murray|1|GB|18-0-1|2-9-0
+QB|Kyler Murray|3|TB|168-1-1|2-17-0
+QB|Kyler Murray|4|MIA|247-0-0|6-16-0
+QB|Kyler Murray|5|NO|229-1-0|10-51-0
+QB|Kyler Murray|7|IND|150-1-0|5-39-0
+QB|Kyler Murray|8|DET|210-2-1|4-35-0
+QB|Carson Wentz|1|GB|133-3-0|5--1-0
+QB|Carson Wentz|2|CHI|143-0-0|3-6-0
+QB|Carson Wentz|9|BUF|81-0-2|1-0-0
+QB|Carson Wentz|11|SF|29-0-0|0-0-0
+RB|Demond Claiborne|2|CHI|0-0-0|1-2-0
+RB|Demond Claiborne|3|TB|3-1-0|0-0-0
+RB|Demond Claiborne|4|MIA|3-12-0|0-0-0
+RB|Demond Claiborne|5|NO|0-0-0|1-6-0
+RB|DeeJay Dallas|1|GB|0-0-0|1-1-0
+RB|DeeJay Dallas|2|CHI|2-8-0|1-12-0
+RB|DeeJay Dallas|3|TB|1-2-0|0-0-0
+RB|DeeJay Dallas|4|MIA|0-0-0|1-10-0
+RB|DeeJay Dallas|5|NO|0-0-0|1-11-0
+RB|DeeJay Dallas|8|DET|1-4-0|0-0-0
+RB|DeeJay Dallas|9|BUF|0-0-0|1-2-0
+RB|DeeJay Dallas|11|SF|0-0-0|1-10-0
+RB|Aaron Jones Sr.|1|GB|12-40-1|0-0-0
+RB|Aaron Jones Sr.|2|CHI|23-105-0|0-0-0
+RB|Aaron Jones Sr.|3|TB|17-58-0|5-34-0
+RB|Aaron Jones Sr.|4|MIA|20-94-0|4-34-0
+RB|Aaron Jones Sr.|5|NO|25-113-1|3-4-0
+RB|Aaron Jones Sr.|7|IND|8-26-0|1-0-0
+RB|Aaron Jones Sr.|8|DET|5-22-0|2-18-0
+RB|Aaron Jones Sr.|9|BUF|5-16-0|1-5-0
+RB|Aaron Jones Sr.|10|GB|11-47-1|1-8-0
+RB|Aaron Jones Sr.|11|SF|8-30-1|1-13-0
+RB|Aaron Jones Sr.|12|ATL|9-40-1|3-10-0
+RB|Jordan Mason|1|GB|15-59-1|0-0-0
+RB|Jordan Mason|7|IND|15-68-0|0-0-0
+RB|Jordan Mason|8|DET|8-20-0|0-0-0
+RB|Jordan Mason|9|BUF|6-35-0|2-7-0
+RB|Jordan Mason|10|GB|16-59-0|0-0-0
+RB|Jordan Mason|11|SF|11-38-0|1--1-0
+RB|Jordan Mason|12|ATL|12-58-1|1-7-0
+WR|Jordan Addison|2|CHI|0-0-0|2-21-0
+WR|Jordan Addison|3|TB|0-0-0|5-90-1
+WR|Jordan Addison|4|MIA|1--1-0|4-52-0
+WR|Jordan Addison|7|IND|1-3-0|2-20-0
+WR|Jordan Addison|8|DET|0-0-0|3-66-0
+WR|Jordan Addison|9|BUF|0-0-0|2-28-0
+WR|Tai Felton|4|MIA|0-0-0|1-14-0
+WR|Tai Felton|5|NO|0-0-0|2-27-0
+WR|Tai Felton|10|GB|0-0-0|3-33-0
+WR|Tai Felton|11|SF|0-0-0|6-42-0
+WR|Tai Felton|12|ATL|1-11-0|0-0-0
+WR|Justin Jefferson|1|GB|0-0-0|8-92-2
+WR|Justin Jefferson|2|CHI|0-0-0|3-55-0
+WR|Justin Jefferson|3|TB|0-0-0|2-32-0
+WR|Justin Jefferson|5|NO|1--11-0|6-79-1
+WR|Justin Jefferson|7|IND|0-0-0|4-44-0
+WR|Justin Jefferson|8|DET|0-0-0|5-33-1
+WR|Justin Jefferson|9|BUF|0-0-0|3-58-0
+WR|Justin Jefferson|10|GB|0-0-0|9-74-0
+WR|Justin Jefferson|11|SF|1-1-0|7-86-0
+WR|Justin Jefferson|12|ATL|0-0-0|8-74-0
+WR|Jauan Jennings|3|TB|0-0-0|1-1-0
+WR|Jauan Jennings|4|MIA|0-0-0|1-8-0
+WR|Jauan Jennings|7|IND|0-0-0|2-34-0
+WR|Jauan Jennings|8|DET|0-0-0|2-11-0
+WR|Jauan Jennings|11|SF|0-0-0|3-20-0
+WR|Jauan Jennings|12|ATL|0-0-0|1-10-0
+WR|Jeshaun Jones|5|NO|0-0-0|1-32-0
+WR|Jeshaun Jones|11|SF|0-0-0|1-8-0
+WR|Myles Price|4|MIA|1-2-0|2-6-0
+WR|Myles Price|5|NO|0-0-0|3-20-0
+WR|Myles Price|9|BUF|0-0-0|1-6-0
+WR|Myles Price|10|GB|1-12-0|4-49-1
+WR|Myles Price|11|SF|0-0-0|2-26-0
+TE|Gavin Bartholomew|4|MIA|1-4-0|
+TE|Gavin Bartholomew|5|NO|5-33-0|
+TE|Gavin Bartholomew|7|IND|1-17-0|
+TE|Gavin Bartholomew|10|GB|3-36-1|
+TE|Gavin Bartholomew|11|SF|1-5-0|
+TE|T.J. Hockenson|1|GB|4-36-1|
+TE|T.J. Hockenson|2|CHI|3-29-0|
+TE|T.J. Hockenson|3|TB|2-11-0|
+TE|T.J. Hockenson|4|MIA|13-119-0|
+TE|T.J. Hockenson|5|NO|1-7-0|
+TE|T.J. Hockenson|7|IND|4-35-1|
+TE|T.J. Hockenson|8|DET|4-58-1|
+TE|T.J. Hockenson|9|BUF|4-33-0|
+TE|T.J. Hockenson|11|SF|6-55-0|
+TE|T.J. Hockenson|12|ATL|5-73-1|
+TE|Josh Oliver|1|GB|2-22-0|
+TE|Josh Oliver|2|CHI|1-24-0|
+TE|Ben Yurosek|5|NO|1-10-0|
+TE|Ben Yurosek|8|DET|1-24-0|
+TE|Ben Yurosek|10|GB|1-7-0|
+TE|Ben Yurosek|12|ATL|1-12-0|

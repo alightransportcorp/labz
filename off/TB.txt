@@ -1,0 +1,78 @@
+QB|Jalon Daniels|3|MIN|0-0-1|1-9-0
+QB|Jalon Daniels|4|GB|148-1-2|8-55-0
+QB|Jalon Daniels|5|DAL|189-1-0|7-23-0
+QB|Jalon Daniels|6|PIT|164-1-2|4-39-0
+QB|Jalon Daniels|7|CAR|0-0-0|2--3-0
+QB|Baker Mayfield|1|CIN|216-0-0|5-30-1
+QB|Baker Mayfield|2|CLE|182-1-1|4-29-0
+QB|Baker Mayfield|3|MIN|217-1-1|2-6-0
+QB|Baker Mayfield|7|CAR|64-1-0|1-1-0
+QB|Baker Mayfield|8|ATL|0-0-0|4-14-0
+QB|Baker Mayfield|9|CHI|243-0-2|1-0-0
+QB|Baker Mayfield|11|DET|187-2-0|6-36-0
+RB|Kenny Gainwell|1|CIN|5-15-0|1-3-0
+RB|Kenny Gainwell|2|CLE|2-10-0|3-5-0
+RB|Kenny Gainwell|3|MIN|3--4-0|2-14-0
+RB|Kenny Gainwell|4|GB|3-5-0|2-22-1
+RB|Kenny Gainwell|5|DAL|4-18-0|3-10-0
+RB|Kenny Gainwell|6|PIT|2-17-0|1-7-0
+RB|Kenny Gainwell|7|CAR|14-88-0|0-0-0
+RB|Kenny Gainwell|8|ATL|25-140-0|0-0-0
+RB|Kenny Gainwell|9|CHI|5-16-0|3-60-0
+RB|Kenny Gainwell|11|DET|4-16-0|4-43-0
+RB|Bucky Irving|1|CIN|8-45-1|7-48-0
+RB|Bucky Irving|2|CLE|17-89-0|4-1-0
+RB|Bucky Irving|3|MIN|15-46-0|2-12-0
+RB|Bucky Irving|4|GB|16-61-0|0-0-0
+RB|Bucky Irving|5|DAL|21-165-1|2-10-1
+RB|Bucky Irving|6|PIT|19-46-0|2-3-0
+RB|Bucky Irving|7|CAR|24-106-2|1-4-0
+RB|Bucky Irving|8|ATL|27-170-1|0-0-0
+RB|Bucky Irving|9|CHI|20-97-2|4-28-0
+RB|Bucky Irving|11|DET|18-68-1|3-32-0
+RB|Sean Tucker|4|GB|3-10-1|0-0-0
+RB|Sean Tucker|5|DAL|5-18-0|0-0-0
+RB|Sean Tucker|7|CAR|7-52-1|0-0-0
+WR|Emeka Egbuka|1|CIN|0-0-0|5-63-0
+WR|Emeka Egbuka|2|CLE|1--3-0|3-16-1
+WR|Emeka Egbuka|3|MIN|0-0-0|5-62-0
+WR|Emeka Egbuka|4|GB|0-0-0|2-13-0
+WR|Emeka Egbuka|5|DAL|1-14-1|6-38-0
+WR|Emeka Egbuka|6|PIT|0-0-0|7-48-1
+WR|Emeka Egbuka|9|CHI|1-1-0|3-38-0
+WR|Emeka Egbuka|11|DET|0-0-0|2-18-0
+WR|Chris Godwin Jr.|1|CIN|1-3-0|4-40-0
+WR|Chris Godwin Jr.|2|CLE|1-12-0|3-46-0
+WR|Chris Godwin Jr.|3|MIN|0-0-0|3-25-0
+WR|Chris Godwin Jr.|4|GB|0-0-0|6-31-0
+WR|Chris Godwin Jr.|5|DAL|1-3-0|3-37-0
+WR|Chris Godwin Jr.|6|PIT|0-0-0|4-37-0
+WR|Chris Godwin Jr.|7|CAR|0-0-0|4-27-0
+WR|Chris Godwin Jr.|9|CHI|1-12-0|2-16-0
+WR|Chris Godwin Jr.|11|DET|0-0-0|3-13-0
+WR|Ted Hurst III|1|CIN|0-0-0|3-36-0
+WR|Ted Hurst III|2|CLE|0-0-0|2-27-0
+WR|Ted Hurst III|3|MIN|0-0-0|1-40-1
+WR|Ted Hurst III|4|GB|0-0-0|2-25-0
+WR|Ted Hurst III|6|PIT|0-0-0|3-40-0
+WR|Ted Hurst III|11|DET|0-0-0|5-56-2
+WR|Kameron Johnson|4|GB|0-0-0|1-3-0
+WR|Tez Johnson|1|CIN|1--4-0|0-0-0
+WR|Tez Johnson|2|CLE|0-0-0|1-49-0
+WR|Tez Johnson|3|MIN|0-0-0|1-8-0
+WR|Tez Johnson|4|GB|1-10-0|2-17-0
+WR|Tez Johnson|5|DAL|0-0-0|1-64-0
+WR|Tez Johnson|6|PIT|0-0-0|2-7-0
+WR|Tez Johnson|7|CAR|1-14-0|2-33-1
+WR|Tez Johnson|9|CHI|0-0-0|2-76-0
+WR|Tez Johnson|11|DET|0-0-0|2-17-0
+TE|Payne Durham|5|DAL|1-5-0|
+TE|Cade Otton|1|CIN|3-26-0|
+TE|Cade Otton|2|CLE|5-38-0|
+TE|Cade Otton|3|MIN|3-56-0|
+TE|Cade Otton|4|GB|4-37-0|
+TE|Cade Otton|5|DAL|3-25-0|
+TE|Cade Otton|6|PIT|1-4-0|
+TE|Cade Otton|9|CHI|4-25-0|
+TE|Cade Otton|11|DET|1-8-0|
+TE|Bauer Sharp|6|PIT|1-21-0|

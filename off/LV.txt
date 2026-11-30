@@ -1,0 +1,109 @@
+QB|Kirk Cousins|1|MIA|160-3-2|5--6-0
+QB|Kirk Cousins|2|LAC|253-3-1|4-1-0
+QB|Kirk Cousins|3|NO|248-3-0|3-3-0
+QB|Kirk Cousins|4|KC|365-2-1|0-0-0
+QB|Kirk Cousins|5|NE|243-1-0|0-0-0
+QB|Kirk Cousins|6|BUF|313-2-1|0-0-0
+QB|Kirk Cousins|7|LAR|295-2-0|3-6-0
+QB|Kirk Cousins|8|NYJ|247-3-0|5-3-1
+QB|Kirk Cousins|9|SF|216-1-3|2-0-1
+QB|Fernando Mendoza|5|NE|48-0-0|1-3-0
+QB|Fernando Mendoza|10|SEA|143-0-0|6-22-1
+QB|Fernando Mendoza|11|DEN|267-3-1|4-22-0
+QB|Fernando Mendoza|12|CLE|174-1-0|8-10-0
+RB|Connor Heyward|1|MIA|1-1-0|0-0-0
+RB|Connor Heyward|2|LAC|1-1-0|0-0-0
+RB|Connor Heyward|4|KC|2--4-0|1-9-0
+RB|Connor Heyward|7|LAR|0-0-0|1-13-0
+RB|Connor Heyward|8|NYJ|1-0-0|0-0-0
+RB|Connor Heyward|10|SEA|0-0-0|2-6-0
+RB|Connor Heyward|12|CLE|1-2-0|1-8-0
+RB|Ashton Jeanty|1|MIA|23-102-0|6-45-2
+RB|Ashton Jeanty|2|LAC|21-48-0|4-15-0
+RB|Ashton Jeanty|3|NO|19-56-0|3-37-0
+RB|Ashton Jeanty|4|KC|15-58-0|6-68-0
+RB|Ashton Jeanty|5|NE|10-27-0|3-50-0
+RB|Ashton Jeanty|6|BUF|10-22-1|4-36-0
+RB|Ashton Jeanty|7|LAR|8-15-0|8-61-1
+RB|Ashton Jeanty|8|NYJ|2-9-0|3-64-0
+RB|Ashton Jeanty|9|SF|6-25-0|5--5-0
+RB|Ashton Jeanty|10|SEA|9-18-0|4-46-0
+RB|Ashton Jeanty|11|DEN|11-79-0|5-90-1
+RB|Ashton Jeanty|12|CLE|15-42-0|3-66-0
+RB|Dylan Laube|5|NE|4-9-1|3-16-0
+RB|Dylan Laube|6|BUF|1-0-0|1--1-0
+RB|Mike Washington Jr.|1|MIA|7-41-0|0-0-0
+RB|Mike Washington Jr.|2|LAC|3-7-0|0-0-0
+RB|Mike Washington Jr.|3|NO|5-54-1|0-0-0
+RB|Mike Washington Jr.|4|KC|9-18-0|1--1-0
+RB|Mike Washington Jr.|5|NE|1-5-0|1-5-0
+RB|Mike Washington Jr.|6|BUF|9-43-0|1-7-0
+RB|Mike Washington Jr.|7|LAR|6-27-0|0-0-0
+RB|Mike Washington Jr.|8|NYJ|25-83-0|0-0-0
+RB|Mike Washington Jr.|9|SF|6--3-0|0-0-0
+RB|Mike Washington Jr.|10|SEA|8-23-0|1-4-0
+RB|Mike Washington Jr.|11|DEN|9-42-0|0-0-0
+RB|Mike Washington Jr.|12|CLE|9-19-0|0-0-0
+WR|Jack Bech|1|MIA|0-0-0|3-23-1
+WR|Jack Bech|2|LAC|0-0-0|2-25-0
+WR|Jack Bech|9|SF|0-0-0|1-9-0
+WR|Jack Bech|10|SEA|0-0-0|2-10-0
+WR|Jack Bech|11|DEN|0-0-0|8-88-1
+WR|Jack Bech|12|CLE|0-0-0|1-3-0
+WR|Malik Benson|1|MIA|1--8-0|1-6-0
+WR|Malik Benson|5|NE|0-0-0|1-6-0
+WR|Jalen Nailor|1|MIA|0-0-0|3-27-0
+WR|Jalen Nailor|2|LAC|0-0-0|1-9-0
+WR|Jalen Nailor|3|NO|0-0-0|1-16-0
+WR|Jalen Nailor|6|BUF|0-0-0|1-9-0
+WR|Jalen Nailor|7|LAR|0-0-0|2-14-0
+WR|Jalen Nailor|8|NYJ|0-0-0|4-38-1
+WR|Jalen Nailor|9|SF|0-0-0|2-9-0
+WR|Jalen Nailor|10|SEA|0-0-0|1--1-0
+WR|Jalen Nailor|11|DEN|0-0-0|1-16-0
+WR|Deven Thompkins|5|NE|0-0-0|1-8-0
+WR|Tre Tucker|1|MIA|0-0-0|2-27-0
+WR|Tre Tucker|2|LAC|0-0-0|5-119-1
+WR|Tre Tucker|3|NO|0-0-0|4-43-0
+WR|Tre Tucker|4|KC|0-0-0|4-44-0
+WR|Tre Tucker|5|NE|2--6-0|4-41-0
+WR|Tre Tucker|6|BUF|0-0-0|5-97-2
+WR|Tre Tucker|7|LAR|0-0-0|5-103-1
+WR|Tre Tucker|9|SF|0-0-0|4-55-0
+WR|Tre Tucker|10|SEA|0-0-0|1-9-0
+WR|Tre Tucker|11|DEN|0-0-0|2-50-0
+WR|Tre Tucker|12|CLE|0-0-0|1-24-0
+WR|Cody White|2|LAC|0-0-0|2-24-2
+WR|Cody White|3|NO|0-0-0|1-4-1
+WR|Cody White|4|KC|0-0-0|2-36-0
+WR|Cody White|5|NE|0-0-0|2-44-0
+WR|Cody White|7|LAR|0-0-0|1-4-0
+WR|Cody White|10|SEA|0-0-0|1-22-0
+WR|Dareke Young|2|LAC|0-0-0|1-27-0
+WR|Dareke Young|4|KC|0-0-0|1-9-0
+TE|Brock Bowers|3|NO|10-116-1|
+TE|Brock Bowers|4|KC|6-86-1|
+TE|Brock Bowers|5|NE|8-110-1|
+TE|Brock Bowers|6|BUF|4-70-0|
+TE|Brock Bowers|7|LAR|6-73-0|
+TE|Brock Bowers|8|NYJ|7-92-2|
+TE|Brock Bowers|9|SF|7-111-1|
+TE|Brock Bowers|10|SEA|2-18-0|
+TE|Michael Mayer|1|MIA|6-32-0|
+TE|Michael Mayer|2|LAC|3-23-0|
+TE|Michael Mayer|3|NO|3-32-1|
+TE|Michael Mayer|4|KC|8-82-0|
+TE|Michael Mayer|5|NE|1-2-0|
+TE|Michael Mayer|6|BUF|7-95-0|
+TE|Michael Mayer|7|LAR|3-32-0|
+TE|Michael Mayer|8|NYJ|5-53-0|
+TE|Michael Mayer|9|SF|3-37-0|
+TE|Michael Mayer|10|SEA|2-16-0|
+TE|Michael Mayer|11|DEN|1-4-0|
+TE|Michael Mayer|12|CLE|5-73-1|
+TE|Ian Thomas|2|LAC|1-11-0|
+TE|Ian Thomas|4|KC|2-32-1|
+TE|Ian Thomas|5|NE|1-9-0|
+TE|Ian Thomas|7|LAR|1-8-0|
+TE|Ian Thomas|10|SEA|1-13-0|
+TE|Ian Thomas|11|DEN|1-19-1|

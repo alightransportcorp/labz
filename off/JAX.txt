@@ -1,0 +1,113 @@
+QB|Quinn Ewers|8|IND|8-0-0|0-0-0
+QB|Trevor Lawrence|1|CLE|245-4-0|2-3-0
+QB|Trevor Lawrence|2|DEN|189-0-1|2-6-0
+QB|Trevor Lawrence|3|NE|182-3-1|4-25-0
+QB|Trevor Lawrence|4|CIN|227-1-0|3-0-0
+QB|Trevor Lawrence|5|PHI|331-2-1|3-25-0
+QB|Trevor Lawrence|6|HOU|306-4-1|3-11-0
+QB|Trevor Lawrence|8|IND|210-3-0|3-10-0
+QB|Trevor Lawrence|9|BAL|242-1-0|1--1-0
+QB|Trevor Lawrence|10|TEN|352-3-1|4-27-0
+QB|Trevor Lawrence|11|NYG|301-1-2|3-7-0
+QB|Trevor Lawrence|12|TEN|258-0-0|2-1-1
+QB|Nick Mullens|1|CLE|0-0-0|3--3-0
+RB|Ameer Abdullah|1|CLE|4-32-0|1-0-0
+RB|Ameer Abdullah|2|DEN|3-11-0|1-2-0
+RB|Ameer Abdullah|3|NE|3-2-0|0-0-0
+RB|Ameer Abdullah|8|IND|6-13-0|0-0-0
+RB|Ameer Abdullah|9|BAL|7-30-0|0-0-0
+RB|Ameer Abdullah|12|TEN|8-43-0|2-22-0
+RB|LeQuint Allen Jr.|3|NE|0-0-0|2-9-0
+RB|LeQuint Allen Jr.|6|HOU|1-1-0|0-0-0
+RB|LeQuint Allen Jr.|11|NYG|0-0-0|1--1-0
+RB|LeQuint Allen Jr.|12|TEN|1-1-0|2-10-0
+RB|Chris Rodriguez Jr.|1|CLE|6-23-0|0-0-0
+RB|Chris Rodriguez Jr.|2|DEN|6-13-0|0-0-0
+RB|Chris Rodriguez Jr.|3|NE|8-37-1|0-0-0
+RB|Chris Rodriguez Jr.|4|CIN|6-35-1|0-0-0
+RB|Chris Rodriguez Jr.|5|PHI|2-5-0|1-6-0
+RB|Chris Rodriguez Jr.|6|HOU|11-55-0|0-0-0
+RB|Chris Rodriguez Jr.|8|IND|6-41-1|1-17-0
+RB|Chris Rodriguez Jr.|9|BAL|10-19-1|2-13-0
+RB|Chris Rodriguez Jr.|10|TEN|4-5-0|0-0-0
+RB|Chris Rodriguez Jr.|11|NYG|4-28-0|1-13-0
+RB|Chris Rodriguez Jr.|12|TEN|12-38-3|0-0-0
+RB|Bhayshul Tuten|1|CLE|15-66-0|1-22-0
+RB|Bhayshul Tuten|2|DEN|13-65-1|2--3-0
+RB|Bhayshul Tuten|3|NE|15-73-1|2-17-0
+RB|Bhayshul Tuten|4|CIN|17-73-0|2-18-0
+RB|Bhayshul Tuten|5|PHI|22-72-0|2-24-0
+RB|Bhayshul Tuten|6|HOU|12-39-0|4-48-2
+RB|Bhayshul Tuten|8|IND|16-104-1|2-55-1
+RB|Bhayshul Tuten|9|BAL|12-29-1|0-0-0
+RB|Bhayshul Tuten|10|TEN|26-88-1|3-25-0
+RB|Bhayshul Tuten|11|NYG|10-33-0|3-20-0
+WR|Josh Cameron|1|CLE|0-0-0|2-20-1
+WR|Josh Cameron|3|NE|0-0-0|1-12-1
+WR|Josh Cameron|4|CIN|0-0-0|2-42-0
+WR|Josh Cameron|5|PHI|0-0-0|3-43-0
+WR|Josh Cameron|9|BAL|0-0-0|1-6-0
+WR|Josh Cameron|10|TEN|0-0-0|3-67-1
+WR|Josh Cameron|11|NYG|0-0-0|3-44-0
+WR|Josh Cameron|12|TEN|0-0-0|5-58-0
+WR|Travis Hunter|1|CLE|1-3-0|1-8-0
+WR|Travis Hunter|5|PHI|0-0-0|1-9-0
+WR|Travis Hunter|6|HOU|0-0-0|4-59-1
+WR|Travis Hunter|8|IND|1-5-0|0-0-0
+WR|Travis Hunter|9|BAL|0-0-0|1--1-0
+WR|Travis Hunter|10|TEN|1-3-0|2-16-0
+WR|Travis Hunter|11|NYG|1-9-0|1-3-0
+WR|Travis Hunter|12|TEN|1-9-0|2-29-0
+WR|Jakobi Meyers|1|CLE|1-2-0|2-40-1
+WR|Jakobi Meyers|2|DEN|0-0-0|1-28-0
+WR|Jakobi Meyers|3|NE|0-0-0|7-64-1
+WR|Jakobi Meyers|4|CIN|0-0-0|3-33-0
+WR|Jakobi Meyers|5|PHI|0-0-0|2-37-0
+WR|Jakobi Meyers|6|HOU|0-0-0|5-83-0
+WR|Jakobi Meyers|8|IND|0-0-0|2-24-0
+WR|Jakobi Meyers|9|BAL|0-0-0|4-65-0
+WR|Jakobi Meyers|10|TEN|1-0-0|3-34-0
+WR|Jakobi Meyers|11|NYG|0-0-0|4-85-0
+WR|Jakobi Meyers|12|TEN|0-0-0|6-60-0
+WR|Brian Thomas Jr.|1|CLE|0-0-0|3-40-0
+WR|Brian Thomas Jr.|2|DEN|0-0-0|3-40-0
+WR|Brian Thomas Jr.|3|NE|0-0-0|1-8-0
+WR|Brian Thomas Jr.|4|CIN|0-0-0|2-17-1
+WR|Brian Thomas Jr.|8|IND|0-0-0|1-12-1
+WR|Brian Thomas Jr.|10|TEN|0-0-0|3-29-0
+WR|Brian Thomas Jr.|11|NYG|0-0-0|1-18-1
+WR|Brian Thomas Jr.|12|TEN|0-0-0|1-7-0
+WR|Parker Washington|1|CLE|0-0-0|5-83-1
+WR|Parker Washington|2|DEN|0-0-0|7-98-0
+WR|Parker Washington|3|NE|0-0-0|3-40-1
+WR|Parker Washington|4|CIN|1-3-0|1-7-0
+WR|Parker Washington|5|PHI|0-0-0|6-124-2
+WR|Parker Washington|6|HOU|0-0-0|4-64-0
+WR|Parker Washington|8|IND|1-10-0|1-16-0
+WR|Parker Washington|9|BAL|0-0-0|2-61-1
+WR|Parker Washington|10|TEN|0-0-0|7-152-1
+WR|Parker Washington|11|NYG|0-0-0|8-103-0
+WR|CJ Williams|12|TEN|0-0-0|1-11-0
+TE|Nate Boerkircher|1|CLE|1-9-0|
+TE|Nate Boerkircher|4|CIN|1-15-0|
+TE|Nate Boerkircher|5|PHI|2-20-0|
+TE|Nate Boerkircher|6|HOU|2-8-1|
+TE|Nate Boerkircher|8|IND|1-31-1|
+TE|Nate Boerkircher|9|BAL|2-61-0|
+TE|Nate Boerkircher|10|TEN|1-12-0|
+TE|Nate Boerkircher|12|TEN|1-3-0|
+TE|Tanner Koziol|8|IND|1-8-0|
+TE|Tanner Koziol|9|BAL|2-15-0|
+TE|Tanner Koziol|10|TEN|1-8-0|
+TE|Quintin Morris|2|DEN|1-7-0|
+TE|Brenton Strange|1|CLE|2-23-1|
+TE|Brenton Strange|2|DEN|2-17-0|
+TE|Brenton Strange|3|NE|3-32-0|
+TE|Brenton Strange|4|CIN|7-95-0|
+TE|Brenton Strange|5|PHI|7-68-0|
+TE|Brenton Strange|6|HOU|5-44-0|
+TE|Brenton Strange|8|IND|2-55-0|
+TE|Brenton Strange|9|BAL|2-22-0|
+TE|Brenton Strange|10|TEN|2-9-1|
+TE|Brenton Strange|11|NYG|3-16-0|
+TE|Brenton Strange|12|TEN|5-58-0|

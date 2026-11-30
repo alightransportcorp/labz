@@ -1,0 +1,118 @@
+QB|Cam Ward|1|@ TEN|0,0,0,0,0,0,0,0
+QB|Jordan Love|2|v GB|0,0,0,0,0,0,0,0
+QB|Jared Goff|3|@ DET|0,0,0,0,0,0,0,0
+QB|Tyson Bagent|4|@ CHI|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|5|v CLE|0,0,0,0,0,0,0,0
+QB|Drake Maye|6|@ NE|0,0,0,0,0,0,0,0
+QB|Malik Willis|7|v MIA|0,0,0,0,0,0,0,0
+QB|Kirk Cousins|8|v LV|0,0,0,0,0,0,0,0
+QB|Justin Fields|9|@ KC|0,0,0,0,0,0,0,0
+QB|Patrick Mahomes|9|@ KC|0,0,0,0,0,0,0,0
+QB|Josh Allen|10|v BUF|0,0,0,0,0,0,0,0
+QB|Kyle Allen|10|v BUF|0,0,0,0,0,0,0,0
+QB|Justin Herbert|11|@ LAC|0,0,0,0,0,0,0,0
+QB|Kyle McCord|12|@ MIA|0,0,0,0,0,0,0,0
+RB|Tony Pollard|1|@ TEN|0,0,0,0,0,0,0
+RB|Tyjae Spears|1|@ TEN|0,0,0,0,0,0,0
+RB|Chris Brooks|2|v GB|0,0,0,0,0,0,0
+RB|Kaleb Johnson|2|v GB|0,0,0,0,0,0,0
+RB|MarShawn Lloyd|2|v GB|0,0,0,0,0,0,0
+RB|Jahmyr Gibbs|3|@ DET|0,0,0,0,0,0,0
+RB|Sione Vaki|3|@ DET|0,0,0,0,0,0,0
+RB|Roschon Johnson|4|@ CHI|0,0,0,0,0,0,0
+RB|Kyle Monangai|4|@ CHI|0,0,0,0,0,0,0
+RB|D'Andre Swift|4|@ CHI|0,0,0,0,0,0,0
+RB|Quinshon Judkins|5|v CLE|0,0,0,0,0,0,0
+RB|Jaleel McLaughlin|5|v CLE|0,0,0,0,0,0,0
+RB|Raheim Sanders|5|v CLE|0,0,0,0,0,0,0
+RB|TreVeyon Henderson|6|@ NE|0,0,0,0,0,0,0
+RB|Corey Kiner|6|@ NE|0,0,0,0,0,0,0
+RB|Rhamondre Stevenson|6|@ NE|0,0,0,0,0,0,0
+RB|Ollie Gordon II|7|v MIA|0,0,0,0,0,0,0
+RB|Jaylen Wright|7|v MIA|0,0,0,0,0,0,0
+RB|Connor Heyward|8|v LV|0,0,0,0,0,0,0
+RB|Ashton Jeanty|8|v LV|0,0,0,0,0,0,0
+RB|Mike Washington Jr.|8|v LV|0,0,0,0,0,0,0
+RB|Emmett Johnson|9|@ KC|0,0,0,0,0,0,0
+RB|Jaydn Ott|9|@ KC|0,0,0,0,0,0,0
+RB|Kenneth Walker|9|@ KC|0,0,0,0,0,0,0
+RB|James Cook III|10|v BUF|0,0,0,0,0,0,0
+RB|Ray Davis|10|v BUF|0,0,0,0,0,0,0
+RB|Ty Johnson|10|v BUF|0,0,0,0,0,0,0
+RB|Omarion Hampton|11|@ LAC|0,0,0,0,0,0,0
+RB|Keaton Mitchell|11|@ LAC|0,0,0,0,0,0,0
+RB|Kimani Vidal|11|@ LAC|0,0,0,0,0,0,0
+RB|Ollie Gordon II|12|@ MIA|0,0,0,0,0,0,0
+RB|DJ Herman|12|@ MIA|0,0,0,0,0,0,0
+RB|Jaylen Wright|12|@ MIA|0,0,0,0,0,0,0
+WR|Elic Ayomanor|1|@ TEN|0,0,0,0,0,0,0
+WR|Chimere Dike|1|@ TEN|0,0,0,0,0,0,0
+WR|Wan'Dale Robinson|1|@ TEN|0,0,0,0,0,0,0
+WR|Carnell Tate|1|@ TEN|0,0,0,0,0,0,0
+WR|Matthew Golden|2|v GB|0,0,0,0,0,0,0
+WR|Bo Melton|2|v GB|0,0,0,0,0,0,0
+WR|Skyy Moore|2|v GB|0,0,0,0,0,0,0
+WR|Jayden Reed|2|v GB|0,0,0,0,0,0,0
+WR|Christian Watson|2|v GB|0,0,0,0,0,0,0
+WR|Amon-Ra St. Brown|3|@ DET|0,0,0,0,0,0,0
+WR|Isaac TeSlaa|3|@ DET|0,0,0,0,0,0,0
+WR|Jameson Williams|3|@ DET|0,0,0,0,0,0,0
+WR|Luther Burden III|4|@ CHI|0,0,0,0,0,0,0
+WR|Rome Odunze|4|@ CHI|0,0,0,0,0,0,0
+WR|Kalif Raymond|4|@ CHI|0,0,0,0,0,0,0
+WR|Isaiah Bond|5|v CLE|0,0,0,0,0,0,0
+WR|Denzel Boston|5|v CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|5|v CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|5|v CLE|0,0,0,0,0,0,0
+WR|A.J. Brown|6|@ NE|0,0,0,0,0,0,0
+WR|Efton Chism III|6|@ NE|0,0,0,0,0,0,0
+WR|Romeo Doubs|6|@ NE|0,0,0,0,0,0,0
+WR|DeMario Douglas|6|@ NE|0,0,0,0,0,0,0
+WR|Kyle Williams|6|@ NE|0,0,0,0,0,0,0
+WR|Chris Bell|7|v MIA|0,0,0,0,0,0,0
+WR|Kevin Coleman Jr.|7|v MIA|0,0,0,0,0,0,0
+WR|Caleb Douglas|7|v MIA|0,0,0,0,0,0,0
+WR|Malik Washington|7|v MIA|0,0,0,0,0,0,0
+WR|Jalen Nailor|8|v LV|0,0,0,0,0,0,0
+WR|Tre Tucker|8|v LV|0,0,0,0,0,0,0
+WR|Cyrus Allen|9|@ KC|0,0,0,0,0,0,0
+WR|Rashee Rice|9|@ KC|0,0,0,0,0,0,0
+WR|Jalen Royals|9|@ KC|0,0,0,0,0,0,0
+WR|Xavier Worthy|9|@ KC|0,0,0,0,0,0,0
+WR|Keon Coleman|10|v BUF|0,0,0,0,0,0,0
+WR|Greg Dortch|10|v BUF|0,0,0,0,0,0,0
+WR|DJ Moore|10|v BUF|0,0,0,0,0,0,0
+WR|Khalil Shakir|10|v BUF|0,0,0,0,0,0,0
+WR|Tre' Harris|11|@ LAC|0,0,0,0,0,0,0
+WR|Quentin Johnston|11|@ LAC|0,0,0,0,0,0,0
+WR|Ladd McConkey|11|@ LAC|0,0,0,0,0,0,0
+WR|Chris Bell|12|@ MIA|0,0,0,0,0,0,0
+WR|Kevin Coleman Jr.|12|@ MIA|0,0,0,0,0,0,0
+WR|Caleb Douglas|12|@ MIA|0,0,0,0,0,0,0
+WR|Jalen Tolbert|12|@ MIA|0,0,0,0,0,0,0
+WR|Malik Washington|12|@ MIA|0,0,0,0,0,0,0
+TE|Daniel Bellinger|1|@ TEN|0,0,0,0
+TE|Gunnar Helm|1|@ TEN|0,0,0,0
+TE|Tucker Kraft|2|v GB|0,0,0,0
+TE|Sam LaPorta|3|@ DET|0,0,0,0
+TE|Jackson Meeks|3|@ DET|0,0,0,0
+TE|Brock Wright|3|@ DET|0,0,0,0
+TE|Cole Kmet|4|@ CHI|0,0,0,0
+TE|Colston Loveland|4|@ CHI|0,0,0,0
+TE|Sam Roush|4|@ CHI|0,0,0,0
+TE|Harold Fannin Jr.|5|v CLE|0,0,0,0
+TE|Hunter Henry|6|@ NE|0,0,0,0
+TE|Eli Raridon|6|@ NE|0,0,0,0
+TE|Greg Dulcich|7|v MIA|0,0,0,0
+TE|Seydou Traore|7|v MIA|0,0,0,0
+TE|Brock Bowers|8|v LV|0,0,0,0
+TE|Michael Mayer|8|v LV|0,0,0,0
+TE|Jake Briningstool|9|@ KC|0,0,0,0
+TE|Noah Gray|9|@ KC|0,0,0,0
+TE|Travis Kelce|9|@ KC|0,0,0,0
+TE|Dalton Kincaid|10|v BUF|0,0,0,0
+TE|Dawson Knox|10|v BUF|0,0,0,0
+TE|Charlie Kolar|11|@ LAC|0,0,0,0
+TE|David Njoku|11|@ LAC|0,0,0,0
+TE|Greg Dulcich|12|@ MIA|0,0,0,0
+TE|Will Kacmarek|12|@ MIA|0,0,0,0

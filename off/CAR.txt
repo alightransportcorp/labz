@@ -1,0 +1,96 @@
+QB|Kenny Pickett|1|CHI|0-0-0|1-24-0
+QB|Kenny Pickett|2|ATL|0-0-0|1--4-0
+QB|Kenny Pickett|7|TB|47-0-0|1-15-0
+QB|Bryce Young|1|CHI|361-3-1|2-10-1
+QB|Bryce Young|2|ATL|287-3-0|1-6-0
+QB|Bryce Young|3|CLE|291-1-1|0-0-0
+QB|Bryce Young|4|DET|329-2-0|3-3-0
+QB|Bryce Young|6|PHI|281-2-0|3-6-0
+QB|Bryce Young|7|TB|163-1-2|1-9-0
+QB|Bryce Young|8|GB|209-1-1|0-0-0
+QB|Bryce Young|9|DEN|276-3-1|1-13-0
+QB|Bryce Young|10|NO|200-0-0|1-1-0
+QB|Bryce Young|11|BAL|254-2-1|2--2-0
+RB|Jonathon Brooks|1|CHI|4-14-0|1-48-0
+RB|Jonathon Brooks|2|ATL|5-16-0|1--5-0
+RB|AJ Dillon|1|CHI|5-28-0|0-0-0
+RB|AJ Dillon|2|ATL|3--3-0|0-0-0
+RB|AJ Dillon|3|CLE|4-16-0|1--2-0
+RB|AJ Dillon|4|DET|5-2-0|1-5-0
+RB|Trevor Etienne|6|PHI|1--1-0|0-0-0
+RB|Trevor Etienne|7|TB|6-8-0|2-17-0
+RB|Trevor Etienne|8|GB|1-1-0|0-0-0
+RB|Trevor Etienne|9|DEN|2-7-0|0-0-0
+RB|Trevor Etienne|10|NO|3-1-0|2-9-0
+RB|Trevor Etienne|11|BAL|6-29-0|1-7-0
+RB|Chuba Hubbard|1|CHI|10-49-1|3-38-1
+RB|Chuba Hubbard|2|ATL|12-53-0|2-11-1
+RB|Chuba Hubbard|3|CLE|19-82-0|4-28-0
+RB|Chuba Hubbard|4|DET|20-122-2|1-7-0
+RB|Chuba Hubbard|6|PHI|28-120-1|1-1-0
+RB|Chuba Hubbard|7|TB|7-33-0|4-27-0
+RB|Chuba Hubbard|8|GB|22-81-1|7-38-0
+RB|Chuba Hubbard|9|DEN|16-79-0|4-17-0
+RB|Chuba Hubbard|10|NO|27-92-2|5-80-0
+RB|Chuba Hubbard|11|BAL|27-120-2|0-0-0
+RB|Anthony Tyus III|7|TB|3-23-1|0-0-0
+WR|Jalen Coker|1|CHI|0-0-0|8-138-2
+WR|Jalen Coker|2|ATL|0-0-0|8-66-0
+WR|Jalen Coker|3|CLE|0-0-0|2-18-0
+WR|Jalen Coker|6|PHI|0-0-0|6-97-0
+WR|Jalen Coker|7|TB|0-0-0|1-9-0
+WR|Jalen Coker|8|GB|0-0-0|2-36-1
+WR|Jalen Coker|9|DEN|1--3-0|4-29-0
+WR|Jalen Coker|10|NO|1-3-0|0-0-0
+WR|Jalen Coker|11|BAL|0-0-0|4-47-0
+WR|Xavier Legette|2|ATL|0-0-0|2-64-0
+WR|Tetairoa McMillan|1|CHI|0-0-0|5-75-0
+WR|Tetairoa McMillan|2|ATL|0-0-0|5-101-0
+WR|Tetairoa McMillan|3|CLE|0-0-0|2-17-0
+WR|Tetairoa McMillan|4|DET|0-0-0|14-192-2
+WR|Tetairoa McMillan|6|PHI|0-0-0|6-86-0
+WR|Tetairoa McMillan|7|TB|0-0-0|4-40-0
+WR|Tetairoa McMillan|8|GB|0-0-0|6-58-0
+WR|Tetairoa McMillan|9|DEN|0-0-0|4-56-1
+WR|Tetairoa McMillan|10|NO|0-0-0|3-35-0
+WR|Tetairoa McMillan|11|BAL|0-0-0|6-71-1
+WR|John Metchie III|3|CLE|0-0-0|2-19-1
+WR|John Metchie III|4|DET|0-0-0|3-37-0
+WR|John Metchie III|6|PHI|0-0-0|2-24-0
+WR|John Metchie III|7|TB|0-0-0|2-20-0
+WR|John Metchie III|8|GB|0-0-0|3-14-0
+WR|John Metchie III|9|DEN|0-0-0|2-40-0
+WR|John Metchie III|10|NO|0-0-0|1-4-0
+WR|John Metchie III|11|BAL|0-0-0|1-19-0
+WR|David Moore|6|PHI|0-0-0|1-27-0
+WR|Brycen Tremayne|3|CLE|0-0-0|4-83-0
+WR|Brycen Tremayne|4|DET|0-0-0|2-32-0
+WR|Brycen Tremayne|8|GB|0-0-0|1-11-0
+WR|Brycen Tremayne|11|BAL|0-0-0|1-6-0
+TE|Mitchell Evans|1|CHI|1-9-0|
+TE|Mitchell Evans|2|ATL|1-13-0|
+TE|Mitchell Evans|3|CLE|3-36-0|
+TE|Mitchell Evans|4|DET|1-8-0|
+TE|Mitchell Evans|7|TB|2-39-0|
+TE|Mitchell Evans|8|GB|2-22-0|
+TE|Mitchell Evans|9|DEN|2-20-0|
+TE|Mitchell Evans|11|BAL|5-44-1|
+TE|Tommy Tremble|1|CHI|3-25-0|
+TE|Tommy Tremble|2|ATL|1-4-0|
+TE|Tommy Tremble|3|CLE|3-41-0|
+TE|Tommy Tremble|4|DET|4-12-0|
+TE|Tommy Tremble|6|PHI|4-46-2|
+TE|Tommy Tremble|7|TB|1-8-0|
+TE|Tommy Tremble|8|GB|1-19-0|
+TE|Tommy Tremble|9|DEN|4-24-1|
+TE|Tommy Tremble|10|NO|4-48-0|
+TE|Tommy Tremble|11|BAL|1-18-0|
+TE|Darren Waller|1|CHI|2-28-0|
+TE|Darren Waller|2|ATL|3-33-2|
+TE|Darren Waller|3|CLE|5-51-0|
+TE|Darren Waller|4|DET|3-36-0|
+TE|Darren Waller|7|TB|1-50-1|
+TE|Darren Waller|8|GB|1-11-0|
+TE|Darren Waller|9|DEN|8-90-1|
+TE|Darren Waller|10|NO|2-24-0|
+TE|Darren Waller|11|BAL|3-42-0|

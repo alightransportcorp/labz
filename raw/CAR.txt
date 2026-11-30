@@ -1,0 +1,92 @@
+QB|Caleb Williams|1|v CHI|0,0,0,0,0,0,0,0
+QB|Cooper Rush|2|@ ATL|0,0,0,0,0,0,0,0
+QB|Jack Strand|2|@ ATL|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|3|@ CLE|0,0,0,0,0,0,0,0
+QB|Jared Goff|4|v DET|0,0,0,0,0,0,0,0
+QB|Tanner McKee|6|@ PHI|0,0,0,0,0,0,0,0
+QB|Jalon Daniels|7|v TB|0,0,0,0,0,0,0,0
+QB|Baker Mayfield|7|v TB|0,0,0,0,0,0,0,0
+QB|Jordan Love|8|@ GB|0,0,0,0,0,0,0,0
+QB|Bo Nix|9|v DEN|0,0,0,0,0,0,0,0
+QB|Tyler Shough|10|@ NO|0,0,0,0,0,0,0,0
+QB|Jacoby Brissett|11|v BAL|0,0,0,0,0,0,0,0
+RB|Kyle Monangai|1|v CHI|0,0,0,0,0,0,0
+RB|D'Andre Swift|1|v CHI|0,0,0,0,0,0,0
+RB|Bijan Robinson|2|@ ATL|0,0,0,0,0,0,0
+RB|Brian Robinson Jr.|2|@ ATL|0,0,0,0,0,0,0
+RB|Michael Burton|3|@ CLE|0,0,0,0,0,0,0
+RB|Quinshon Judkins|3|@ CLE|0,0,0,0,0,0,0
+RB|Raheim Sanders|3|@ CLE|0,0,0,0,0,0,0
+RB|Jahmyr Gibbs|4|v DET|0,0,0,0,0,0,0
+RB|Sione Vaki|4|v DET|0,0,0,0,0,0,0
+RB|Dameon Pierce|6|@ PHI|0,0,0,0,0,0,0
+RB|Carson Steele|6|@ PHI|0,0,0,0,0,0,0
+RB|Kenny Gainwell|7|v TB|0,0,0,0,0,0,0
+RB|Bucky Irving|7|v TB|0,0,0,0,0,0,0
+RB|Sean Tucker|7|v TB|0,0,0,0,0,0,0
+RB|Josh Jacobs|8|@ GB|0,0,0,0,0,0,0
+RB|MarShawn Lloyd|8|@ GB|0,0,0,0,0,0,0
+RB|Pierre Strong Jr.|8|@ GB|0,0,0,0,0,0,0
+RB|Jonah Coleman|9|v DEN|0,0,0,0,0,0,0
+RB|J.K. Dobbins|9|v DEN|0,0,0,0,0,0,0
+RB|Audric Estimé|10|@ NO|0,0,0,0,0,0,0
+RB|Travis Etienne Jr.|10|@ NO|0,0,0,0,0,0,0
+RB|Alvin Kamara|10|@ NO|0,0,0,0,0,0,0
+RB|Derrick Henry|11|v BAL|0,0,0,0,0,0,0
+RB|Justice Hill|11|v BAL|0,0,0,0,0,0,0
+WR|Luther Burden III|1|v CHI|0,0,0,0,0,0,0
+WR|Rome Odunze|1|v CHI|0,0,0,0,0,0,0
+WR|Kalif Raymond|1|v CHI|0,0,0,0,0,0,0
+WR|Jahdae Walker|1|v CHI|0,0,0,0,0,0,0
+WR|Chris Blair|2|@ ATL|0,0,0,0,0,0,0
+WR|Zachariah Branch|2|@ ATL|0,0,0,0,0,0,0
+WR|Jahan Dotson|2|@ ATL|0,0,0,0,0,0,0
+WR|Drake London|2|@ ATL|0,0,0,0,0,0,0
+WR|Olamide Zaccheaus|2|@ ATL|0,0,0,0,0,0,0
+WR|Denzel Boston|3|@ CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|3|@ CLE|0,0,0,0,0,0,0
+WR|Amon-Ra St. Brown|4|v DET|0,0,0,0,0,0,0
+WR|Isaac TeSlaa|4|v DET|0,0,0,0,0,0,0
+WR|Jameson Williams|4|v DET|0,0,0,0,0,0,0
+WR|Darius Cooper|6|@ PHI|0,0,0,0,0,0,0
+WR|Makai Lemon|6|@ PHI|0,0,0,0,0,0,0
+WR|Elijah Moore|6|@ PHI|0,0,0,0,0,0,0
+WR|DeVonta Smith|6|@ PHI|0,0,0,0,0,0,0
+WR|Dontayvion Wicks|6|@ PHI|0,0,0,0,0,0,0
+WR|Chris Godwin Jr.|7|v TB|0,0,0,0,0,0,0
+WR|Ted Hurst III|7|v TB|0,0,0,0,0,0,0
+WR|Tez Johnson|7|v TB|0,0,0,0,0,0,0
+WR|Matthew Golden|8|@ GB|0,0,0,0,0,0,0
+WR|J. Michael Sturdivant|8|@ GB|0,0,0,0,0,0,0
+WR|Christian Watson|8|@ GB|0,0,0,0,0,0,0
+WR|Savion Williams|8|@ GB|0,0,0,0,0,0,0
+WR|Pat Bryant|9|v DEN|0,0,0,0,0,0,0
+WR|Troy Franklin|9|v DEN|0,0,0,0,0,0,0
+WR|Marvin Mims Jr.|9|v DEN|0,0,0,0,0,0,0
+WR|Courtland Sutton|9|v DEN|0,0,0,0,0,0,0
+WR|Jaylen Waddle|9|v DEN|0,0,0,0,0,0,0
+WR|Chris Olave|10|@ NO|0,0,0,0,0,0,0
+WR|Jordyn Tyson|10|@ NO|0,0,0,0,0,0,0
+WR|Devaughn Vele|10|@ NO|0,0,0,0,0,0,0
+WR|Rashod Bateman|11|v BAL|0,0,0,0,0,0,0
+WR|Zay Flowers|11|v BAL|0,0,0,0,0,0,0
+WR|Devontez Walker|11|v BAL|0,0,0,0,0,0,0
+TE|Cole Kmet|1|v CHI|0,0,0,0
+TE|Colston Loveland|1|v CHI|0,0,0,0
+TE|Austin Hooper|2|@ ATL|0,0,0,0
+TE|Kyle Pitts Sr.|2|@ ATL|0,0,0,0
+TE|Charlie Woerner|2|@ ATL|0,0,0,0
+TE|Harold Fannin Jr.|3|@ CLE|0,0,0,0
+TE|Sam LaPorta|4|v DET|0,0,0,0
+TE|Brock Wright|4|v DET|0,0,0,0
+TE|Dallas Goedert|6|@ PHI|0,0,0,0
+TE|Johnny Mundt|6|@ PHI|0,0,0,0
+TE|Cade Otton|7|v TB|0,0,0,0
+TE|Tucker Kraft|8|@ GB|0,0,0,0
+TE|Evan Engram|9|v DEN|0,0,0,0
+TE|Adam Trautman|9|v DEN|0,0,0,0
+TE|Noah Fant|10|@ NO|0,0,0,0
+TE|Juwan Johnson|10|@ NO|0,0,0,0
+TE|Mark Andrews|11|v BAL|0,0,0,0
+TE|Josh Cuevas|11|v BAL|0,0,0,0
+TE|Matt Hibner|11|v BAL|0,0,0,0

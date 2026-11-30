@@ -1,0 +1,109 @@
+QB|Josh Allen|1|v BUF|0,0,0,0,0,0,0,0
+QB|Joe Burrow|2|v CIN|0,0,0,0,0,0,0,0
+QB|Daniel Jones|3|@ IND|0,0,0,0,0,0,0,0
+QB|Dak Prescott|4|v DAL|0,0,0,0,0,0,0,0
+QB|Cam Ward|5|@ TEN|0,0,0,0,0,0,0,0
+QB|Trevor Lawrence|6|@ JAX|0,0,0,0,0,0,0,0
+QB|J.J. McCarthy|7|v NYG|0,0,0,0,0,0,0,0
+QB|Jameis Winston|7|v NYG|0,0,0,0,0,0,0,0
+QB|Justin Herbert|9|@ LAC|0,0,0,0,0,0,0,0
+QB|DJ Uiagalelei|9|@ LAC|0,0,0,0,0,0,0,0
+QB|Deshaun Watson|10|@ CLE|0,0,0,0,0,0,0,0
+QB|Daniel Jones|11|v IND|0,0,0,0,0,0,0,0
+QB|Anthony Richardson Sr.|11|v IND|0,0,0,0,0,0,0,0
+QB|Jacoby Brissett|12|v BAL|0,0,0,0,0,0,0,0
+RB|James Cook III|1|v BUF|0,0,0,0,0,0,0
+RB|Ray Davis|1|v BUF|0,0,0,0,0,0,0
+RB|Frank Gore Jr.|1|v BUF|0,0,0,0,0,0,0
+RB|Chase Brown|2|v CIN|0,0,0,0,0,0,0
+RB|Samaje Perine|2|v CIN|0,0,0,0,0,0,0
+RB|Seth McGowan|3|@ IND|0,0,0,0,0,0,0
+RB|Jonathan Taylor|3|@ IND|0,0,0,0,0,0,0
+RB|Tyler Goodson|4|v DAL|0,0,0,0,0,0,0
+RB|Hunter Luepke|4|v DAL|0,0,0,0,0,0,0
+RB|Javonte Williams|4|v DAL|0,0,0,0,0,0,0
+RB|Kalel Mullings|5|@ TEN|0,0,0,0,0,0,0
+RB|Tony Pollard|5|@ TEN|0,0,0,0,0,0,0
+RB|Tyjae Spears|5|@ TEN|0,0,0,0,0,0,0
+RB|LeQuint Allen Jr.|6|@ JAX|0,0,0,0,0,0,0
+RB|Chris Rodriguez Jr.|6|@ JAX|0,0,0,0,0,0,0
+RB|Bhayshul Tuten|6|@ JAX|0,0,0,0,0,0,0
+RB|Devin Singletary|7|v NYG|0,0,0,0,0,0,0
+RB|Cam Skattebo|7|v NYG|0,0,0,0,0,0,0
+RB|Tyrone Tracy Jr.|7|v NYG|0,0,0,0,0,0,0
+RB|Omarion Hampton|9|@ LAC|0,0,0,0,0,0,0
+RB|Keaton Mitchell|9|@ LAC|0,0,0,0,0,0,0
+RB|Kimani Vidal|9|@ LAC|0,0,0,0,0,0,0
+RB|Quinshon Judkins|10|@ CLE|0,0,0,0,0,0,0
+RB|Dylan Sampson|10|@ CLE|0,0,0,0,0,0,0
+RB|DJ Giddens|11|v IND|0,0,0,0,0,0,0
+RB|Seth McGowan|11|v IND|0,0,0,0,0,0,0
+RB|Jonathan Taylor|11|v IND|0,0,0,0,0,0,0
+RB|Derrick Henry|12|v BAL|0,0,0,0,0,0,0
+RB|Justice Hill|12|v BAL|0,0,0,0,0,0,0
+WR|Keon Coleman|1|v BUF|0,0,0,0,0,0,0
+WR|DJ Moore|1|v BUF|0,0,0,0,0,0,0
+WR|Joshua Palmer|1|v BUF|0,0,0,0,0,0,0
+WR|Khalil Shakir|1|v BUF|0,0,0,0,0,0,0
+WR|Ja'Marr Chase|2|v CIN|0,0,0,0,0,0,0
+WR|Tee Higgins|2|v CIN|0,0,0,0,0,0,0
+WR|Andrei Iosivas|2|v CIN|0,0,0,0,0,0,0
+WR|Dohnte Meyers|2|v CIN|0,0,0,0,0,0,0
+WR|Colbie Young|2|v CIN|0,0,0,0,0,0,0
+WR|Keenan Allen|3|@ IND|0,0,0,0,0,0,0
+WR|Josh Downs|3|@ IND|0,0,0,0,0,0,0
+WR|Laquon Treadwell|3|@ IND|0,0,0,0,0,0,0
+WR|Ryan Flournoy|4|v DAL|0,0,0,0,0,0,0
+WR|CeeDee Lamb|4|v DAL|0,0,0,0,0,0,0
+WR|Jonathan Mingo|4|v DAL|0,0,0,0,0,0,0
+WR|George Pickens|4|v DAL|0,0,0,0,0,0,0
+WR|Elic Ayomanor|5|@ TEN|0,0,0,0,0,0,0
+WR|Chimere Dike|5|@ TEN|0,0,0,0,0,0,0
+WR|Calvin Ridley|5|@ TEN|0,0,0,0,0,0,0
+WR|Wan'Dale Robinson|5|@ TEN|0,0,0,0,0,0,0
+WR|Carnell Tate|5|@ TEN|0,0,0,0,0,0,0
+WR|Travis Hunter|6|@ JAX|0,0,0,0,0,0,0
+WR|Jakobi Meyers|6|@ JAX|0,0,0,0,0,0,0
+WR|Brian Thomas Jr.|6|@ JAX|0,0,0,0,0,0,0
+WR|Parker Washington|6|@ JAX|0,0,0,0,0,0,0
+WR|Malachi Fields|7|v NYG|0,0,0,0,0,0,0
+WR|Darnell Mooney|7|v NYG|0,0,0,0,0,0,0
+WR|Malik Nabers|7|v NYG|0,0,0,0,0,0,0
+WR|Derius Davis|9|@ LAC|0,0,0,0,0,0,0
+WR|Tre' Harris|9|@ LAC|0,0,0,0,0,0,0
+WR|Quentin Johnston|9|@ LAC|0,0,0,0,0,0,0
+WR|Keandre Lambert-Smith|9|@ LAC|0,0,0,0,0,0,0
+WR|Denzel Boston|10|@ CLE|0,0,0,0,0,0,0
+WR|KC Concepcion Jr.|10|@ CLE|0,0,0,0,0,0,0
+WR|Malachi Corley|10|@ CLE|0,0,0,0,0,0,0
+WR|Jerry Jeudy|10|@ CLE|0,0,0,0,0,0,0
+WR|Tylan Wallace|10|@ CLE|0,0,0,0,0,0,0
+WR|Deion Burks|11|v IND|0,0,0,0,0,0,0
+WR|Ashton Dulin|11|v IND|0,0,0,0,0,0,0
+WR|Anthony Gould|11|v IND|0,0,0,0,0,0,0
+WR|Laquon Treadwell|11|v IND|0,0,0,0,0,0,0
+WR|Quez Watkins|11|v IND|0,0,0,0,0,0,0
+WR|Rashod Bateman|12|v BAL|0,0,0,0,0,0,0
+WR|Zay Flowers|12|v BAL|0,0,0,0,0,0,0
+WR|Devontez Walker|12|v BAL|0,0,0,0,0,0,0
+TE|Dalton Kincaid|1|v BUF|0,0,0,0
+TE|Dawson Knox|1|v BUF|0,0,0,0
+TE|Erick All Jr.|2|v CIN|0,0,0,0
+TE|Mo Alie-Cox|3|@ IND|0,0,0,0
+TE|Tyler Warren|3|@ IND|0,0,0,0
+TE|Jake Ferguson|4|v DAL|0,0,0,0
+TE|Brevyn Spann-Ford|4|v DAL|0,0,0,0
+TE|Daniel Bellinger|5|@ TEN|0,0,0,0
+TE|Kylen Granson|5|@ TEN|0,0,0,0
+TE|Gunnar Helm|5|@ TEN|0,0,0,0
+TE|Nate Boerkircher|6|@ JAX|0,0,0,0
+TE|Brenton Strange|6|@ JAX|0,0,0,0
+TE|Thomas Fidone II|7|v NYG|0,0,0,0
+TE|Isaiah Likely|7|v NYG|0,0,0,0
+TE|Oronde Gadsden|9|@ LAC|0,0,0,0
+TE|Charlie Kolar|9|@ LAC|0,0,0,0
+TE|Harold Fannin Jr.|10|@ CLE|0,0,0,0
+TE|Blake Whiteheart|10|@ CLE|0,0,0,0
+TE|Tyler Warren|11|v IND|0,0,0,0
+TE|Mark Andrews|12|v BAL|0,0,0,0
+TE|Matt Hibner|12|v BAL|0,0,0,0

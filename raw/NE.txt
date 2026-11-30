@@ -1,0 +1,111 @@
+QB|Sam Darnold|1|@ SEA|0,0,0,0,0,0,0,0
+QB|Drew Lock|1|@ SEA|0,0,0,0,0,0,0,0
+QB|Aaron Rodgers|2|v PIT|0,0,0,0,0,0,0,0
+QB|Mason Rudolph|2|v PIT|0,0,0,0,0,0,0,0
+QB|Trevor Lawrence|3|@ JAX|0,0,0,0,0,0,0,0
+QB|Josh Allen|4|@ BUF|0,0,0,0,0,0,0,0
+QB|Kirk Cousins|5|v LV|0,0,0,0,0,0,0,0
+QB|Fernando Mendoza|5|v LV|0,0,0,0,0,0,0,0
+QB|Geno Smith|6|v NYJ|0,0,0,0,0,0,0,0
+QB|Caleb Williams|7|@ CHI|0,0,0,0,0,0,0,0
+QB|Malik Willis|8|@ MIA|0,0,0,0,0,0,0,0
+QB|Jordan Love|9|v GB|0,0,0,0,0,0,0,0
+QB|Joshua Dobbs|10|@ DET|0,0,0,0,0,0,0,0
+QB|Jared Goff|10|@ DET|0,0,0,0,0,0,0,0
+QB|DJ Uiagalelei|12|@ LAC|0,0,0,0,0,0,0,0
+RB|George Holani|1|@ SEA|0,0,0,0,0,0,0
+RB|Jadarian Price|1|@ SEA|0,0,0,0,0,0,0
+RB|Brady Russell|1|@ SEA|0,0,0,0,0,0,0
+RB|Emanuel Wilson|1|@ SEA|0,0,0,0,0,0,0
+RB|Rico Dowdle|2|v PIT|0,0,0,0,0,0,0
+RB|Travis Homer|2|v PIT|0,0,0,0,0,0,0
+RB|Jaylen Warren|2|v PIT|0,0,0,0,0,0,0
+RB|Ameer Abdullah|3|@ JAX|0,0,0,0,0,0,0
+RB|LeQuint Allen Jr.|3|@ JAX|0,0,0,0,0,0,0
+RB|Chris Rodriguez Jr.|3|@ JAX|0,0,0,0,0,0,0
+RB|Bhayshul Tuten|3|@ JAX|0,0,0,0,0,0,0
+RB|James Cook III|4|@ BUF|0,0,0,0,0,0,0
+RB|Ray Davis|4|@ BUF|0,0,0,0,0,0,0
+RB|Ty Johnson|4|@ BUF|0,0,0,0,0,0,0
+RB|Ashton Jeanty|5|v LV|0,0,0,0,0,0,0
+RB|Dylan Laube|5|v LV|0,0,0,0,0,0,0
+RB|Mike Washington Jr.|5|v LV|0,0,0,0,0,0,0
+RB|Braelon Allen|6|v NYJ|0,0,0,0,0,0,0
+RB|Isaiah Davis|6|v NYJ|0,0,0,0,0,0,0
+RB|Roschon Johnson|7|@ CHI|0,0,0,0,0,0,0
+RB|D'Andre Swift|7|@ CHI|0,0,0,0,0,0,0
+RB|Ollie Gordon II|8|@ MIA|0,0,0,0,0,0,0
+RB|Jaylen Wright|8|@ MIA|0,0,0,0,0,0,0
+RB|Josh Jacobs|9|v GB|0,0,0,0,0,0,0
+RB|Kaleb Johnson|9|v GB|0,0,0,0,0,0,0
+RB|Pierre Strong Jr.|9|v GB|0,0,0,0,0,0,0
+RB|Jahmyr Gibbs|10|@ DET|0,0,0,0,0,0,0
+RB|Jacob Saylors|10|@ DET|0,0,0,0,0,0,0
+RB|Sione Vaki|10|@ DET|0,0,0,0,0,0,0
+RB|Omarion Hampton|12|@ LAC|0,0,0,0,0,0,0
+RB|Kimani Vidal|12|@ LAC|0,0,0,0,0,0,0
+WR|Cooper Kupp|1|@ SEA|0,0,0,0,0,0,0
+WR|Rashid Shaheed|1|@ SEA|0,0,0,0,0,0,0
+WR|Jaxon Smith-Njigba|1|@ SEA|0,0,0,0,0,0,0
+WR|Germie Bernard|2|v PIT|0,0,0,0,0,0,0
+WR|DK Metcalf|2|v PIT|0,0,0,0,0,0,0
+WR|Ben Skowronek|2|v PIT|0,0,0,0,0,0,0
+WR|Roman Wilson|2|v PIT|0,0,0,0,0,0,0
+WR|Josh Cameron|3|@ JAX|0,0,0,0,0,0,0
+WR|Jakobi Meyers|3|@ JAX|0,0,0,0,0,0,0
+WR|Brian Thomas Jr.|3|@ JAX|0,0,0,0,0,0,0
+WR|Parker Washington|3|@ JAX|0,0,0,0,0,0,0
+WR|Keon Coleman|4|@ BUF|0,0,0,0,0,0,0
+WR|DJ Moore|4|@ BUF|0,0,0,0,0,0,0
+WR|Joshua Palmer|4|@ BUF|0,0,0,0,0,0,0
+WR|Khalil Shakir|4|@ BUF|0,0,0,0,0,0,0
+WR|Malik Benson|5|v LV|0,0,0,0,0,0,0
+WR|Deven Thompkins|5|v LV|0,0,0,0,0,0,0
+WR|Tre Tucker|5|v LV|0,0,0,0,0,0,0
+WR|Cody White|5|v LV|0,0,0,0,0,0,0
+WR|Omar Cooper Jr.|6|v NYJ|0,0,0,0,0,0,0
+WR|Tim Patrick|6|v NYJ|0,0,0,0,0,0,0
+WR|Isaiah Williams|6|v NYJ|0,0,0,0,0,0,0
+WR|Garrett Wilson|6|v NYJ|0,0,0,0,0,0,0
+WR|Luther Burden III|7|@ CHI|0,0,0,0,0,0,0
+WR|Rome Odunze|7|@ CHI|0,0,0,0,0,0,0
+WR|Kalif Raymond|7|@ CHI|0,0,0,0,0,0,0
+WR|Chris Bell|8|@ MIA|0,0,0,0,0,0,0
+WR|Kevin Coleman Jr.|8|@ MIA|0,0,0,0,0,0,0
+WR|Caleb Douglas|8|@ MIA|0,0,0,0,0,0,0
+WR|Jalen Tolbert|8|@ MIA|0,0,0,0,0,0,0
+WR|Malik Washington|8|@ MIA|0,0,0,0,0,0,0
+WR|Matthew Golden|9|v GB|0,0,0,0,0,0,0
+WR|Christian Watson|9|v GB|0,0,0,0,0,0,0
+WR|Savion Williams|9|v GB|0,0,0,0,0,0,0
+WR|Amon-Ra St. Brown|10|@ DET|0,0,0,0,0,0,0
+WR|Isaac TeSlaa|10|@ DET|0,0,0,0,0,0,0
+WR|Jameson Williams|10|@ DET|0,0,0,0,0,0,0
+WR|Derius Davis|12|@ LAC|0,0,0,0,0,0,0
+WR|Tre' Harris|12|@ LAC|0,0,0,0,0,0,0
+WR|Quentin Johnston|12|@ LAC|0,0,0,0,0,0,0
+WR|Keandre Lambert-Smith|12|@ LAC|0,0,0,0,0,0,0
+WR|Ladd McConkey|12|@ LAC|0,0,0,0,0,0,0
+TE|AJ Barner|1|@ SEA|0,0,0,0
+TE|Pat Freiermuth|2|v PIT|0,0,0,0
+TE|Darnell Washington|2|v PIT|0,0,0,0
+TE|Nate Boerkircher|3|@ JAX|0,0,0,0
+TE|Brenton Strange|3|@ JAX|0,0,0,0
+TE|Dalton Kincaid|4|@ BUF|0,0,0,0
+TE|Dawson Knox|4|@ BUF|0,0,0,0
+TE|Brock Bowers|5|v LV|0,0,0,0
+TE|Michael Mayer|5|v LV|0,0,0,0
+TE|Ian Thomas|5|v LV|0,0,0,0
+TE|Kenyon Sadiq|6|v NYJ|0,0,0,0
+TE|Mason Taylor|6|v NYJ|0,0,0,0
+TE|Jelani Woods|6|v NYJ|0,0,0,0
+TE|Cole Kmet|7|@ CHI|0,0,0,0
+TE|Colston Loveland|7|@ CHI|0,0,0,0
+TE|Greg Dulcich|8|@ MIA|0,0,0,0
+TE|Will Kacmarek|8|@ MIA|0,0,0,0
+TE|Tucker Kraft|9|v GB|0,0,0,0
+TE|Sam LaPorta|10|@ DET|0,0,0,0
+TE|Brock Wright|10|@ DET|0,0,0,0
+TE|Oronde Gadsden|12|@ LAC|0,0,0,0
+TE|Charlie Kolar|12|@ LAC|0,0,0,0
+TE|David Njoku|12|@ LAC|0,0,0,0
