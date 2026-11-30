@@ -1,105 +1,105 @@
-QB|Baker Mayfield|1|v TB|0,0,0,0,0,0,0,0
-QB|C.J. Stroud|2|@ HOU|0,0,0,0,0,0,0,0
-QB|Aaron Rodgers|3|@ PIT|0,0,0,0,0,0,0,0
-QB|Trevor Lawrence|4|v JAX|0,0,0,0,0,0,0,0
-QB|Malik Willis|5|@ MIA|0,0,0,0,0,0,0,0
-QB|Tyler Huntley|7|@ BAL|0,0,0,0,0,0,0,0
-QB|Cam Ward|8|v TEN|0,0,0,0,0,0,0,0
-QB|Michael Penix Jr.|9|@ ATL|0,0,0,0,0,0,0,0
-QB|Aaron Rodgers|10|v PIT|0,0,0,0,0,0,0,0
-QB|Mason Rudolph|10|v PIT|0,0,0,0,0,0,0,0
-QB|Jayden Daniels|11|@ WAS|0,0,0,0,0,0,0,0
-QB|Tyler Shough|12|v NO|0,0,0,0,0,0,0,0
-RB|Kenny Gainwell|1|v TB|0,0,0,0,0,0,0
-RB|Bucky Irving|1|v TB|0,0,0,0,0,0,0
-RB|Woody Marks|2|@ HOU|0,0,0,0,0,0,0
-RB|David Montgomery|2|@ HOU|0,0,0,0,0,0,0
-RB|Travis Homer|3|@ PIT|0,0,0,0,0,0,0
-RB|Lew Nichols|3|@ PIT|0,0,0,0,0,0,0
-RB|Jaylen Warren|3|@ PIT|0,0,0,0,0,0,0
-RB|Chris Rodriguez Jr.|4|v JAX|0,0,0,0,0,0,0
-RB|Bhayshul Tuten|4|v JAX|0,0,0,0,0,0,0
-RB|Ollie Gordon II|5|@ MIA|0,0,0,0,0,0,0
-RB|Jaylen Wright|5|@ MIA|0,0,0,0,0,0,0
-RB|Rasheen Ali|7|@ BAL|0,0,0,0,0,0,0
-RB|Derrick Henry|7|@ BAL|0,0,0,0,0,0,0
-RB|Justice Hill|7|@ BAL|0,0,0,0,0,0,0
-RB|Tony Pollard|8|v TEN|0,0,0,0,0,0,0
-RB|Khalil Herbert|9|@ ATL|0,0,0,0,0,0,0
-RB|Bijan Robinson|9|@ ATL|0,0,0,0,0,0,0
-RB|Rico Dowdle|10|v PIT|0,0,0,0,0,0,0
-RB|Travis Homer|10|v PIT|0,0,0,0,0,0,0
-RB|Lew Nichols|10|v PIT|0,0,0,0,0,0,0
-RB|Jaylen Warren|10|v PIT|0,0,0,0,0,0,0
-RB|Jacory Croskey-Merritt|11|@ WAS|0,0,0,0,0,0,0
-RB|Austin Ekeler|11|@ WAS|0,0,0,0,0,0,0
-RB|Audric Estimé|12|v NO|0,0,0,0,0,0,0
-RB|Travis Etienne Jr.|12|v NO|0,0,0,0,0,0,0
-RB|Alvin Kamara|12|v NO|0,0,0,0,0,0,0
-WR|Emeka Egbuka|1|v TB|0,0,0,0,0,0,0
-WR|Chris Godwin Jr.|1|v TB|0,0,0,0,0,0,0
-WR|Ted Hurst III|1|v TB|0,0,0,0,0,0,0
-WR|Tez Johnson|1|v TB|0,0,0,0,0,0,0
-WR|Kayshon Boutte|2|@ HOU|0,0,0,0,0,0,0
-WR|Xavier Hutchinson|2|@ HOU|0,0,0,0,0,0,0
-WR|Jaylin Noel|2|@ HOU|0,0,0,0,0,0,0
-WR|Jared Wayne|2|@ HOU|0,0,0,0,0,0,0
-WR|Germie Bernard|3|@ PIT|0,0,0,0,0,0,0
-WR|DK Metcalf|3|@ PIT|0,0,0,0,0,0,0
-WR|Michael Pittman Jr.|3|@ PIT|0,0,0,0,0,0,0
-WR|Ben Skowronek|3|@ PIT|0,0,0,0,0,0,0
-WR|Roman Wilson|3|@ PIT|0,0,0,0,0,0,0
-WR|Josh Cameron|4|v JAX|0,0,0,0,0,0,0
-WR|Jakobi Meyers|4|v JAX|0,0,0,0,0,0,0
-WR|Brian Thomas Jr.|4|v JAX|0,0,0,0,0,0,0
-WR|Parker Washington|4|v JAX|0,0,0,0,0,0,0
-WR|Chris Bell|5|@ MIA|0,0,0,0,0,0,0
-WR|Kevin Coleman Jr.|5|@ MIA|0,0,0,0,0,0,0
-WR|Jalen Tolbert|5|@ MIA|0,0,0,0,0,0,0
-WR|Malik Washington|5|@ MIA|0,0,0,0,0,0,0
-WR|Rashod Bateman|7|@ BAL|0,0,0,0,0,0,0
-WR|Zay Flowers|7|@ BAL|0,0,0,0,0,0,0
-WR|Ja'Kobi Lane|7|@ BAL|0,0,0,0,0,0,0
-WR|LaJohntay Wester|7|@ BAL|0,0,0,0,0,0,0
-WR|Elic Ayomanor|8|v TEN|0,0,0,0,0,0,0
-WR|Chimere Dike|8|v TEN|0,0,0,0,0,0,0
-WR|Calvin Ridley|8|v TEN|0,0,0,0,0,0,0
-WR|Wan'Dale Robinson|8|v TEN|0,0,0,0,0,0,0
-WR|Chris Blair|9|@ ATL|0,0,0,0,0,0,0
-WR|Jahan Dotson|9|@ ATL|0,0,0,0,0,0,0
-WR|Drake London|9|@ ATL|0,0,0,0,0,0,0
-WR|Olamide Zaccheaus|9|@ ATL|0,0,0,0,0,0,0
-WR|Germie Bernard|10|v PIT|0,0,0,0,0,0,0
-WR|DK Metcalf|10|v PIT|0,0,0,0,0,0,0
-WR|Ben Skowronek|10|v PIT|0,0,0,0,0,0,0
-WR|Brandon Smith|10|v PIT|0,0,0,0,0,0,0
-WR|Treylon Burks|11|@ WAS|0,0,0,0,0,0,0
-WR|Stefon Diggs|11|@ WAS|0,0,0,0,0,0,0
-WR|Van Jefferson|11|@ WAS|0,0,0,0,0,0,0
-WR|Antonio Williams|11|@ WAS|0,0,0,0,0,0,0
-WR|Barion Brown|12|v NO|0,0,0,0,0,0,0
-WR|Chris Olave|12|v NO|0,0,0,0,0,0,0
-WR|Jordyn Tyson|12|v NO|0,0,0,0,0,0,0
-WR|Devaughn Vele|12|v NO|0,0,0,0,0,0,0
-TE|Cade Otton|1|v TB|0,0,0,0
-TE|Foster Moreau|2|@ HOU|0,0,0,0
-TE|Dalton Schultz|2|@ HOU|0,0,0,0
-TE|Pat Freiermuth|3|@ PIT|0,0,0,0
-TE|Robert Tonyan|3|@ PIT|0,0,0,0
-TE|Darnell Washington|3|@ PIT|0,0,0,0
-TE|Nate Boerkircher|4|v JAX|0,0,0,0
-TE|Brenton Strange|4|v JAX|0,0,0,0
-TE|Greg Dulcich|5|@ MIA|0,0,0,0
-TE|Will Kacmarek|5|@ MIA|0,0,0,0
-TE|Mark Andrews|7|@ BAL|0,0,0,0
-TE|Josh Cuevas|7|@ BAL|0,0,0,0
-TE|Daniel Bellinger|8|v TEN|0,0,0,0
-TE|Gunnar Helm|8|v TEN|0,0,0,0
-TE|Kyle Pitts Sr.|9|@ ATL|0,0,0,0
-TE|Charlie Woerner|9|@ ATL|0,0,0,0
-TE|Pat Freiermuth|10|v PIT|0,0,0,0
-TE|Robert Tonyan|10|v PIT|0,0,0,0
-TE|Darnell Washington|10|v PIT|0,0,0,0
-TE|Chig Okonkwo|11|@ WAS|0,0,0,0
-TE|Oscar Delp|12|v NO|0,0,0,0
-TE|Noah Fant|12|v NO|0,0,0,0
+QB|Baker Mayfield|1|v TB|23,28,216,0,0,5,30,1
+QB|C.J. Stroud|2|@ HOU|30,55,353,0,0,3,29,0
+QB|Aaron Rodgers|3|@ PIT|19,34,292,3,1,3,10,0
+QB|Trevor Lawrence|4|v JAX|18,23,227,1,0,3,0,0
+QB|Malik Willis|5|@ MIA|15,27,137,1,2,8,74,1
+QB|Tyler Huntley|7|@ BAL|23,34,298,1,1,3,12,0
+QB|Cam Ward|8|v TEN|26,40,304,2,0,7,41,0
+QB|Michael Penix Jr.|9|@ ATL|20,31,162,1,1,3,50,0
+QB|Aaron Rodgers|10|v PIT|15,29,143,2,0,2,-1,0
+QB|Mason Rudolph|10|v PIT|1,3,2,0,0,1,9,0
+QB|Jayden Daniels|11|@ WAS|23,35,289,0,0,6,55,0
+QB|Tyler Shough|12|v NO|20,38,238,1,1,4,17,0
+RB|Kenny Gainwell|1|v TB|5,15,0,1,1,3,0
+RB|Bucky Irving|1|v TB|8,45,1,7,7,48,0
+RB|Woody Marks|2|@ HOU|8,8,0,6,5,27,0
+RB|David Montgomery|2|@ HOU|6,10,0,2,2,14,0
+RB|Travis Homer|3|@ PIT|1,0,0,0,0,0,0
+RB|Lew Nichols|3|@ PIT|1,0,0,0,0,0,0
+RB|Jaylen Warren|3|@ PIT|17,127,0,4,3,49,0
+RB|Chris Rodriguez Jr.|4|v JAX|6,35,1,0,0,0,0
+RB|Bhayshul Tuten|4|v JAX|17,73,0,2,2,18,0
+RB|Ollie Gordon II|5|@ MIA|18,88,1,0,0,0,0
+RB|Jaylen Wright|5|@ MIA|6,11,0,0,0,0,0
+RB|Rasheen Ali|7|@ BAL|4,19,0,0,0,0,0
+RB|Derrick Henry|7|@ BAL|17,45,0,2,1,4,0
+RB|Justice Hill|7|@ BAL|3,7,0,4,3,26,0
+RB|Tony Pollard|8|v TEN|21,117,2,5,3,20,0
+RB|Khalil Herbert|9|@ ATL|1,7,0,3,2,2,0
+RB|Bijan Robinson|9|@ ATL|19,100,1,7,6,47,0
+RB|Rico Dowdle|10|v PIT|5,26,0,2,2,8,0
+RB|Travis Homer|10|v PIT|1,0,0,0,0,0,0
+RB|Lew Nichols|10|v PIT|6,43,0,1,1,2,0
+RB|Jaylen Warren|10|v PIT|7,15,0,6,5,26,0
+RB|Jacory Croskey-Merritt|11|@ WAS|13,54,1,3,2,23,0
+RB|Austin Ekeler|11|@ WAS|7,41,0,3,2,3,0
+RB|Audric Estimé|12|v NO|6,21,0,0,0,0,0
+RB|Travis Etienne Jr.|12|v NO|15,47,0,5,5,22,0
+RB|Alvin Kamara|12|v NO|0,0,0,2,1,13,0
+WR|Emeka Egbuka|1|v TB|0,0,0,6,5,63,0
+WR|Chris Godwin Jr.|1|v TB|1,3,0,4,4,40,0
+WR|Ted Hurst III|1|v TB|0,0,0,3,3,36,0
+WR|Tez Johnson|1|v TB|1,-4,0,1,0,0,0
+WR|Kayshon Boutte|2|@ HOU|0,0,0,5,3,37,0
+WR|Xavier Hutchinson|2|@ HOU|0,0,0,9,3,37,0
+WR|Jaylin Noel|2|@ HOU|1,13,0,5,1,31,0
+WR|Jared Wayne|2|@ HOU|0,0,0,7,2,33,0
+WR|Germie Bernard|3|@ PIT|0,0,0,1,1,14,0
+WR|DK Metcalf|3|@ PIT|0,0,0,5,3,31,1
+WR|Michael Pittman Jr.|3|@ PIT|0,0,0,5,2,16,0
+WR|Ben Skowronek|3|@ PIT|0,0,0,1,1,23,1
+WR|Roman Wilson|3|@ PIT|0,0,0,6,3,60,1
+WR|Josh Cameron|4|v JAX|0,0,0,2,2,42,0
+WR|Jakobi Meyers|4|v JAX|0,0,0,4,3,33,0
+WR|Brian Thomas Jr.|4|v JAX|0,0,0,2,2,17,1
+WR|Parker Washington|4|v JAX|1,3,0,3,1,7,0
+WR|Chris Bell|5|@ MIA|1,26,0,2,0,0,0
+WR|Kevin Coleman Jr.|5|@ MIA|0,0,0,7,3,30,1
+WR|Jalen Tolbert|5|@ MIA|0,0,0,2,1,22,0
+WR|Malik Washington|5|@ MIA|1,18,0,8,6,43,0
+WR|Rashod Bateman|7|@ BAL|0,0,0,4,2,33,0
+WR|Zay Flowers|7|@ BAL|0,0,0,11,8,137,1
+WR|Ja'Kobi Lane|7|@ BAL|0,0,0,5,3,25,0
+WR|LaJohntay Wester|7|@ BAL|0,0,0,1,1,15,0
+WR|Elic Ayomanor|8|v TEN|0,0,0,5,3,34,0
+WR|Chimere Dike|8|v TEN|0,0,0,6,5,71,1
+WR|Calvin Ridley|8|v TEN|0,0,0,3,1,10,0
+WR|Wan'Dale Robinson|8|v TEN|0,0,0,7,6,57,1
+WR|Chris Blair|9|@ ATL|0,0,0,1,0,0,0
+WR|Jahan Dotson|9|@ ATL|0,0,0,2,2,16,0
+WR|Drake London|9|@ ATL|0,0,0,5,5,68,0
+WR|Olamide Zaccheaus|9|@ ATL|0,0,0,3,1,5,0
+WR|Germie Bernard|10|v PIT|1,10,0,3,0,0,0
+WR|DK Metcalf|10|v PIT|0,0,0,6,2,54,1
+WR|Ben Skowronek|10|v PIT|0,0,0,1,1,0,0
+WR|Brandon Smith|10|v PIT|0,0,0,3,2,15,0
+WR|Treylon Burks|11|@ WAS|0,0,0,3,2,30,0
+WR|Stefon Diggs|11|@ WAS|0,0,0,6,4,45,0
+WR|Van Jefferson|11|@ WAS|0,0,0,1,0,0,0
+WR|Antonio Williams|11|@ WAS|0,0,0,11,9,122,0
+WR|Barion Brown|12|v NO|1,2,0,0,0,0,0
+WR|Chris Olave|12|v NO|0,0,0,11,7,129,0
+WR|Jordyn Tyson|12|v NO|0,0,0,7,3,38,0
+WR|Devaughn Vele|12|v NO|0,0,0,8,3,27,1
+TE|Cade Otton|1|v TB|5,3,26,0
+TE|Foster Moreau|2|@ HOU|2,2,34,0
+TE|Dalton Schultz|2|@ HOU|14,12,140,0
+TE|Pat Freiermuth|3|@ PIT|4,2,30,0
+TE|Robert Tonyan|3|@ PIT|1,1,2,0
+TE|Darnell Washington|3|@ PIT|4,3,67,0
+TE|Nate Boerkircher|4|v JAX|2,1,15,0
+TE|Brenton Strange|4|v JAX|8,7,95,0
+TE|Greg Dulcich|5|@ MIA|5,4,37,0
+TE|Will Kacmarek|5|@ MIA|2,1,5,0
+TE|Mark Andrews|7|@ BAL|4,3,23,0
+TE|Josh Cuevas|7|@ BAL|3,2,35,0
+TE|Daniel Bellinger|8|v TEN|4,3,36,0
+TE|Gunnar Helm|8|v TEN|9,5,76,0
+TE|Kyle Pitts Sr.|9|@ ATL|5,3,23,0
+TE|Charlie Woerner|9|@ ATL|1,1,1,1
+TE|Pat Freiermuth|10|v PIT|3,2,35,1
+TE|Robert Tonyan|10|v PIT|1,0,0,0
+TE|Darnell Washington|10|v PIT|3,1,5,0
+TE|Chig Okonkwo|11|@ WAS|5,4,66,0
+TE|Oscar Delp|12|v NO|1,0,0,0
+TE|Noah Fant|12|v NO|4,1,9,0

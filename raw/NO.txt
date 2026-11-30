@@ -1,105 +1,105 @@
-QB|Jared Goff|1|@ DET|0,0,0,0,0,0,0,0
-QB|Lamar Jackson|2|@ BAL|0,0,0,0,0,0,0,0
-QB|Kirk Cousins|3|v LV|0,0,0,0,0,0,0,0
-QB|Michael Penix Jr.|4|v ATL|0,0,0,0,0,0,0,0
-QB|Kyler Murray|5|v MIN|0,0,0,0,0,0,0,0
-QB|J.J. McCarthy|6|@ NYG|0,0,0,0,0,0,0,0
-QB|Jameis Winston|6|@ NYG|0,0,0,0,0,0,0,0
-QB|Aaron Rodgers|7|v PIT|0,0,0,0,0,0,0,0
-QB|Shedeur Sanders|9|v CLE|0,0,0,0,0,0,0,0
-QB|Bryce Young|10|v CAR|0,0,0,0,0,0,0,0
-QB|Caleb Williams|11|@ CHI|0,0,0,0,0,0,0,0
-QB|Joe Burrow|12|@ CIN|0,0,0,0,0,0,0,0
-RB|Jahmyr Gibbs|1|@ DET|0,0,0,0,0,0,0
-RB|Sione Vaki|1|@ DET|0,0,0,0,0,0,0
-RB|Derrick Henry|2|@ BAL|0,0,0,0,0,0,0
-RB|Justice Hill|2|@ BAL|0,0,0,0,0,0,0
-RB|Ashton Jeanty|3|v LV|0,0,0,0,0,0,0
-RB|Mike Washington Jr.|3|v LV|0,0,0,0,0,0,0
-RB|Bijan Robinson|4|v ATL|0,0,0,0,0,0,0
-RB|Brian Robinson Jr.|4|v ATL|0,0,0,0,0,0,0
-RB|Demond Claiborne|5|v MIN|0,0,0,0,0,0,0
-RB|DeeJay Dallas|5|v MIN|0,0,0,0,0,0,0
-RB|Aaron Jones Sr.|5|v MIN|0,0,0,0,0,0,0
-RB|Najee Harris|6|@ NYG|0,0,0,0,0,0,0
-RB|Devin Singletary|6|@ NYG|0,0,0,0,0,0,0
-RB|Tyrone Tracy Jr.|6|@ NYG|0,0,0,0,0,0,0
-RB|Rico Dowdle|7|v PIT|0,0,0,0,0,0,0
-RB|Jaylen Warren|7|v PIT|0,0,0,0,0,0,0
-RB|Quinshon Judkins|9|v CLE|0,0,0,0,0,0,0
-RB|Dylan Sampson|9|v CLE|0,0,0,0,0,0,0
-RB|Trevor Etienne|10|v CAR|0,0,0,0,0,0,0
-RB|Chuba Hubbard|10|v CAR|0,0,0,0,0,0,0
-RB|Salvon Ahmed|11|@ CHI|0,0,0,0,0,0,0
-RB|Kyle Monangai|11|@ CHI|0,0,0,0,0,0,0
-RB|D'Andre Swift|11|@ CHI|0,0,0,0,0,0,0
-RB|Chase Brown|12|@ CIN|0,0,0,0,0,0,0
-RB|Samaje Perine|12|@ CIN|0,0,0,0,0,0,0
-WR|Amon-Ra St. Brown|1|@ DET|0,0,0,0,0,0,0
-WR|Isaac TeSlaa|1|@ DET|0,0,0,0,0,0,0
-WR|Jameson Williams|1|@ DET|0,0,0,0,0,0,0
-WR|Rashod Bateman|2|@ BAL|0,0,0,0,0,0,0
-WR|Chris Moore|2|@ BAL|0,0,0,0,0,0,0
-WR|Devontez Walker|2|@ BAL|0,0,0,0,0,0,0
-WR|LaJohntay Wester|2|@ BAL|0,0,0,0,0,0,0
-WR|Malik Benson|3|v LV|0,0,0,0,0,0,0
-WR|Jalen Nailor|3|v LV|0,0,0,0,0,0,0
-WR|Tre Tucker|3|v LV|0,0,0,0,0,0,0
-WR|Cody White|3|v LV|0,0,0,0,0,0,0
-WR|Zachariah Branch|4|v ATL|0,0,0,0,0,0,0
-WR|Jahan Dotson|4|v ATL|0,0,0,0,0,0,0
-WR|Drake London|4|v ATL|0,0,0,0,0,0,0
-WR|Olamide Zaccheaus|4|v ATL|0,0,0,0,0,0,0
-WR|Tai Felton|5|v MIN|0,0,0,0,0,0,0
-WR|Justin Jefferson|5|v MIN|0,0,0,0,0,0,0
-WR|Jauan Jennings|5|v MIN|0,0,0,0,0,0,0
-WR|Jeshaun Jones|5|v MIN|0,0,0,0,0,0,0
-WR|Myles Price|5|v MIN|0,0,0,0,0,0,0
-WR|Malachi Fields|6|@ NYG|0,0,0,0,0,0,0
-WR|Charlie Jones|6|@ NYG|0,0,0,0,0,0,0
-WR|Darnell Mooney|6|@ NYG|0,0,0,0,0,0,0
-WR|Malik Nabers|6|@ NYG|0,0,0,0,0,0,0
-WR|Germie Bernard|7|v PIT|0,0,0,0,0,0,0
-WR|DK Metcalf|7|v PIT|0,0,0,0,0,0,0
-WR|Brandon Smith|7|v PIT|0,0,0,0,0,0,0
-WR|Denzel Boston|9|v CLE|0,0,0,0,0,0,0
-WR|KC Concepcion Jr.|9|v CLE|0,0,0,0,0,0,0
-WR|Malachi Corley|9|v CLE|0,0,0,0,0,0,0
-WR|Jerry Jeudy|9|v CLE|0,0,0,0,0,0,0
-WR|Tylan Wallace|9|v CLE|0,0,0,0,0,0,0
-WR|Jalen Coker|10|v CAR|0,0,0,0,0,0,0
-WR|Tetairoa McMillan|10|v CAR|0,0,0,0,0,0,0
-WR|John Metchie III|10|v CAR|0,0,0,0,0,0,0
-WR|Luther Burden III|11|@ CHI|0,0,0,0,0,0,0
-WR|Rome Odunze|11|@ CHI|0,0,0,0,0,0,0
-WR|Kalif Raymond|11|@ CHI|0,0,0,0,0,0,0
-WR|Zavion Thomas|11|@ CHI|0,0,0,0,0,0,0
-WR|Ja'Marr Chase|12|@ CIN|0,0,0,0,0,0,0
-WR|Andrei Iosivas|12|@ CIN|0,0,0,0,0,0,0
-WR|Dohnte Meyers|12|@ CIN|0,0,0,0,0,0,0
-WR|Colbie Young|12|@ CIN|0,0,0,0,0,0,0
-TE|Sam LaPorta|1|@ DET|0,0,0,0
-TE|Brock Wright|1|@ DET|0,0,0,0
-TE|Mark Andrews|2|@ BAL|0,0,0,0
-TE|Durham Smythe|2|@ BAL|0,0,0,0
-TE|Brock Bowers|3|v LV|0,0,0,0
-TE|Michael Mayer|3|v LV|0,0,0,0
-TE|Austin Hooper|4|v ATL|0,0,0,0
-TE|Kyle Pitts Sr.|4|v ATL|0,0,0,0
-TE|Charlie Woerner|4|v ATL|0,0,0,0
-TE|Gavin Bartholomew|5|v MIN|0,0,0,0
-TE|T.J. Hockenson|5|v MIN|0,0,0,0
-TE|Ben Yurosek|5|v MIN|0,0,0,0
-TE|Isaiah Likely|6|@ NYG|0,0,0,0
-TE|Pat Freiermuth|7|v PIT|0,0,0,0
-TE|Darnell Washington|7|v PIT|0,0,0,0
-TE|Harold Fannin Jr.|9|v CLE|0,0,0,0
-TE|Blake Whiteheart|9|v CLE|0,0,0,0
-TE|Mitchell Evans|10|v CAR|0,0,0,0
-TE|Tommy Tremble|10|v CAR|0,0,0,0
-TE|Darren Waller|10|v CAR|0,0,0,0
-TE|Colston Loveland|11|@ CHI|0,0,0,0
-TE|Sam Roush|11|@ CHI|0,0,0,0
-TE|Jack Endries|12|@ CIN|0,0,0,0
-TE|Mike Gesicki|12|@ CIN|0,0,0,0
-TE|Drew Sample|12|@ CIN|0,0,0,0
+QB|Jared Goff|1|@ DET|26,39,206,2,0,2,2,0
+QB|Lamar Jackson|2|@ BAL|21,31,235,1,1,4,34,0
+QB|Kirk Cousins|3|v LV|22,33,248,3,0,3,3,0
+QB|Michael Penix Jr.|4|v ATL|15,20,223,1,0,2,-2,0
+QB|Kyler Murray|5|v MIN|24,30,229,1,0,10,51,0
+QB|J.J. McCarthy|6|@ NYG|11,21,243,1,1,2,26,0
+QB|Jameis Winston|6|@ NYG|14,26,152,1,2,3,4,0
+QB|Aaron Rodgers|7|v PIT|19,30,212,1,0,3,6,0
+QB|Shedeur Sanders|9|v CLE|19,31,297,2,0,10,28,0
+QB|Bryce Young|10|v CAR|17,30,200,0,0,1,1,0
+QB|Caleb Williams|11|@ CHI|15,23,181,2,1,4,11,0
+QB|Joe Burrow|12|@ CIN|11,19,141,1,0,8,35,1
+RB|Jahmyr Gibbs|1|@ DET|29,156,2,5,5,30,0
+RB|Sione Vaki|1|@ DET|2,7,0,1,1,11,0
+RB|Derrick Henry|2|@ BAL|16,68,1,3,3,19,0
+RB|Justice Hill|2|@ BAL|2,6,0,2,2,12,0
+RB|Ashton Jeanty|3|v LV|19,56,0,3,3,37,0
+RB|Mike Washington Jr.|3|v LV|5,54,1,0,0,0,0
+RB|Bijan Robinson|4|v ATL|19,145,2,2,1,2,0
+RB|Brian Robinson Jr.|4|v ATL|14,62,3,1,1,5,0
+RB|Demond Claiborne|5|v MIN|0,0,0,1,1,6,0
+RB|DeeJay Dallas|5|v MIN|0,0,0,1,1,11,0
+RB|Aaron Jones Sr.|5|v MIN|25,113,1,3,3,4,0
+RB|Najee Harris|6|@ NYG|4,2,0,0,0,0,0
+RB|Devin Singletary|6|@ NYG|4,14,0,1,1,19,0
+RB|Tyrone Tracy Jr.|6|@ NYG|6,18,1,3,2,27,1
+RB|Rico Dowdle|7|v PIT|9,41,0,6,6,45,0
+RB|Jaylen Warren|7|v PIT|18,101,0,4,3,36,0
+RB|Quinshon Judkins|9|v CLE|15,43,0,1,1,2,0
+RB|Dylan Sampson|9|v CLE|8,21,0,6,3,27,0
+RB|Trevor Etienne|10|v CAR|3,1,0,2,2,9,0
+RB|Chuba Hubbard|10|v CAR|27,92,2,5,5,80,0
+RB|Salvon Ahmed|11|@ CHI|6,33,0,0,0,0,0
+RB|Kyle Monangai|11|@ CHI|8,18,0,1,0,0,0
+RB|D'Andre Swift|11|@ CHI|13,51,0,2,2,8,1
+RB|Chase Brown|12|@ CIN|12,27,0,2,1,3,0
+RB|Samaje Perine|12|@ CIN|14,64,0,0,0,0,0
+WR|Amon-Ra St. Brown|1|@ DET|0,0,0,14,10,67,2
+WR|Isaac TeSlaa|1|@ DET|0,0,0,1,0,0,0
+WR|Jameson Williams|1|@ DET|0,0,0,9,4,45,0
+WR|Rashod Bateman|2|@ BAL|0,0,0,9,7,88,1
+WR|Chris Moore|2|@ BAL|0,0,0,3,1,6,0
+WR|Devontez Walker|2|@ BAL|0,0,0,2,1,47,0
+WR|LaJohntay Wester|2|@ BAL|0,0,0,2,1,14,0
+WR|Malik Benson|3|v LV|0,0,0,1,0,0,0
+WR|Jalen Nailor|3|v LV|0,0,0,3,1,16,0
+WR|Tre Tucker|3|v LV|0,0,0,4,4,43,0
+WR|Cody White|3|v LV|0,0,0,3,1,4,1
+WR|Zachariah Branch|4|v ATL|0,0,0,2,2,10,0
+WR|Jahan Dotson|4|v ATL|0,0,0,3,2,54,1
+WR|Drake London|4|v ATL|0,0,0,6,5,96,0
+WR|Olamide Zaccheaus|4|v ATL|0,0,0,1,0,0,0
+WR|Tai Felton|5|v MIN|0,0,0,3,2,27,0
+WR|Justin Jefferson|5|v MIN|1,-11,0,7,6,79,1
+WR|Jauan Jennings|5|v MIN|0,0,0,1,0,0,0
+WR|Jeshaun Jones|5|v MIN|0,0,0,1,1,32,0
+WR|Myles Price|5|v MIN|0,0,0,4,3,20,0
+WR|Malachi Fields|6|@ NYG|0,0,0,8,2,19,0
+WR|Charlie Jones|6|@ NYG|0,0,0,3,2,66,0
+WR|Darnell Mooney|6|@ NYG|1,20,0,2,0,0,0
+WR|Malik Nabers|6|@ NYG|0,0,0,15,12,165,0
+WR|Germie Bernard|7|v PIT|0,0,0,5,3,27,0
+WR|DK Metcalf|7|v PIT|0,0,0,6,2,56,0
+WR|Brandon Smith|7|v PIT|0,0,0,2,2,24,0
+WR|Denzel Boston|9|v CLE|0,0,0,7,6,98,0
+WR|KC Concepcion Jr.|9|v CLE|1,3,0,6,4,85,1
+WR|Malachi Corley|9|v CLE|0,0,0,1,0,0,0
+WR|Jerry Jeudy|9|v CLE|0,0,0,4,2,37,0
+WR|Tylan Wallace|9|v CLE|0,0,0,1,1,6,0
+WR|Jalen Coker|10|v CAR|1,3,0,4,0,0,0
+WR|Tetairoa McMillan|10|v CAR|0,0,0,7,3,35,0
+WR|John Metchie III|10|v CAR|0,0,0,1,1,4,0
+WR|Luther Burden III|11|@ CHI|1,3,0,3,2,10,0
+WR|Rome Odunze|11|@ CHI|0,0,0,4,4,45,0
+WR|Kalif Raymond|11|@ CHI|0,0,0,4,1,14,0
+WR|Zavion Thomas|11|@ CHI|1,30,0,3,2,56,0
+WR|Ja'Marr Chase|12|@ CIN|0,0,0,5,1,15,0
+WR|Andrei Iosivas|12|@ CIN|0,0,0,3,2,51,0
+WR|Dohnte Meyers|12|@ CIN|0,0,0,1,1,13,0
+WR|Colbie Young|12|@ CIN|0,0,0,1,1,1,1
+TE|Sam LaPorta|1|@ DET|8,5,48,0
+TE|Brock Wright|1|@ DET|1,1,5,0
+TE|Mark Andrews|2|@ BAL|7,6,49,0
+TE|Durham Smythe|2|@ BAL|1,0,0,0
+TE|Brock Bowers|3|v LV|14,10,116,1
+TE|Michael Mayer|3|v LV|3,3,32,1
+TE|Austin Hooper|4|v ATL|1,1,9,0
+TE|Kyle Pitts Sr.|4|v ATL|3,3,47,0
+TE|Charlie Woerner|4|v ATL|1,0,0,0
+TE|Gavin Bartholomew|5|v MIN|6,5,33,0
+TE|T.J. Hockenson|5|v MIN|1,1,7,0
+TE|Ben Yurosek|5|v MIN|1,1,10,0
+TE|Isaiah Likely|6|@ NYG|11,6,99,1
+TE|Pat Freiermuth|7|v PIT|4,2,20,0
+TE|Darnell Washington|7|v PIT|1,1,4,1
+TE|Harold Fannin Jr.|9|v CLE|2,2,42,1
+TE|Blake Whiteheart|9|v CLE|1,0,0,0
+TE|Mitchell Evans|10|v CAR|1,0,0,0
+TE|Tommy Tremble|10|v CAR|5,4,48,0
+TE|Darren Waller|10|v CAR|4,2,24,0
+TE|Colston Loveland|11|@ CHI|3,3,29,1
+TE|Sam Roush|11|@ CHI|1,1,19,0
+TE|Jack Endries|12|@ CIN|3,3,45,0
+TE|Mike Gesicki|12|@ CIN|2,1,11,0
+TE|Drew Sample|12|@ CIN|1,1,2,0

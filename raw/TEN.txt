@@ -1,107 +1,107 @@
-QB|Geno Smith|1|v NYJ|0,0,0,0,0,0,0,0
-QB|Jalen Hurts|2|v PHI|0,0,0,0,0,0,0,0
-QB|Jameis Winston|3|@ NYG|0,0,0,0,0,0,0,0
-QB|Tyler Huntley|4|@ BAL|0,0,0,0,0,0,0,0
-QB|Lamar Jackson|4|@ BAL|0,0,0,0,0,0,0,0
-QB|C.J. Stroud|5|v HOU|0,0,0,0,0,0,0,0
-QB|Daniel Jones|6|@ IND|0,0,0,0,0,0,0,0
-QB|Deshaun Watson|7|v CLE|0,0,0,0,0,0,0,0
-QB|Joe Burrow|8|@ CIN|0,0,0,0,0,0,0,0
-QB|Trevor Lawrence|10|v JAX|0,0,0,0,0,0,0,0
-QB|Dak Prescott|11|@ DAL|0,0,0,0,0,0,0,0
-QB|Trevor Lawrence|12|@ JAX|0,0,0,0,0,0,0,0
-RB|Braelon Allen|1|v NYJ|0,0,0,0,0,0,0
-RB|Breece Hall|1|v NYJ|0,0,0,0,0,0,0
-RB|Saquon Barkley|2|v PHI|0,0,0,0,0,0,0
-RB|Tank Bigsby|2|v PHI|0,0,0,0,0,0,0
-RB|Will Shipley|2|v PHI|0,0,0,0,0,0,0
-RB|Najee Harris|3|@ NYG|0,0,0,0,0,0,0
-RB|Cam Skattebo|3|@ NYG|0,0,0,0,0,0,0
-RB|Tyrone Tracy Jr.|3|@ NYG|0,0,0,0,0,0,0
-RB|Derrick Henry|4|@ BAL|0,0,0,0,0,0,0
-RB|Justice Hill|4|@ BAL|0,0,0,0,0,0,0
-RB|Woody Marks|5|v HOU|0,0,0,0,0,0,0
-RB|David Montgomery|5|v HOU|0,0,0,0,0,0,0
-RB|Seth McGowan|6|@ IND|0,0,0,0,0,0,0
-RB|Jonathan Taylor|6|@ IND|0,0,0,0,0,0,0
-RB|Quinshon Judkins|7|v CLE|0,0,0,0,0,0,0
-RB|Dylan Sampson|7|v CLE|0,0,0,0,0,0,0
-RB|Chase Brown|8|@ CIN|0,0,0,0,0,0,0
-RB|Samaje Perine|8|@ CIN|0,0,0,0,0,0,0
-RB|Chris Rodriguez Jr.|10|v JAX|0,0,0,0,0,0,0
-RB|Bhayshul Tuten|10|v JAX|0,0,0,0,0,0,0
-RB|Jashaun Corbin|11|@ DAL|0,0,0,0,0,0,0
-RB|Javonte Williams|11|@ DAL|0,0,0,0,0,0,0
-RB|Ameer Abdullah|12|@ JAX|0,0,0,0,0,0,0
-RB|LeQuint Allen Jr.|12|@ JAX|0,0,0,0,0,0,0
-RB|Chris Rodriguez Jr.|12|@ JAX|0,0,0,0,0,0,0
-WR|Omar Cooper Jr.|1|v NYJ|0,0,0,0,0,0,0
-WR|Adonai Mitchell|1|v NYJ|0,0,0,0,0,0,0
-WR|Arian Smith|1|v NYJ|0,0,0,0,0,0,0
-WR|Isaiah Williams|1|v NYJ|0,0,0,0,0,0,0
-WR|Garrett Wilson|1|v NYJ|0,0,0,0,0,0,0
-WR|Hollywood Brown|2|v PHI|0,0,0,0,0,0,0
-WR|Darius Cooper|2|v PHI|0,0,0,0,0,0,0
-WR|Makai Lemon|2|v PHI|0,0,0,0,0,0,0
-WR|DeVonta Smith|2|v PHI|0,0,0,0,0,0,0
-WR|Dontayvion Wicks|2|v PHI|0,0,0,0,0,0,0
-WR|Odell Beckham Jr.|3|@ NYG|0,0,0,0,0,0,0
-WR|Malachi Fields|3|@ NYG|0,0,0,0,0,0,0
-WR|Darnell Mooney|3|@ NYG|0,0,0,0,0,0,0
-WR|Malik Nabers|3|@ NYG|0,0,0,0,0,0,0
-WR|Rashod Bateman|4|@ BAL|0,0,0,0,0,0,0
-WR|Zay Flowers|4|@ BAL|0,0,0,0,0,0,0
-WR|Elijah Sarratt|4|@ BAL|0,0,0,0,0,0,0
-WR|Devontez Walker|4|@ BAL|0,0,0,0,0,0,0
-WR|Kayshon Boutte|5|v HOU|0,0,0,0,0,0,0
-WR|Nico Collins|5|v HOU|0,0,0,0,0,0,0
-WR|Xavier Hutchinson|5|v HOU|0,0,0,0,0,0,0
-WR|Jaylin Noel|5|v HOU|0,0,0,0,0,0,0
-WR|Keenan Allen|6|@ IND|0,0,0,0,0,0,0
-WR|Deion Burks|6|@ IND|0,0,0,0,0,0,0
-WR|Josh Downs|6|@ IND|0,0,0,0,0,0,0
-WR|Laquon Treadwell|6|@ IND|0,0,0,0,0,0,0
-WR|Denzel Boston|7|v CLE|0,0,0,0,0,0,0
-WR|KC Concepcion Jr.|7|v CLE|0,0,0,0,0,0,0
-WR|Jerry Jeudy|7|v CLE|0,0,0,0,0,0,0
-WR|Ja'Marr Chase|8|@ CIN|0,0,0,0,0,0,0
-WR|Tee Higgins|8|@ CIN|0,0,0,0,0,0,0
-WR|Dohnte Meyers|8|@ CIN|0,0,0,0,0,0,0
-WR|Josh Cameron|10|v JAX|0,0,0,0,0,0,0
-WR|Travis Hunter|10|v JAX|0,0,0,0,0,0,0
-WR|Jakobi Meyers|10|v JAX|0,0,0,0,0,0,0
-WR|Brian Thomas Jr.|10|v JAX|0,0,0,0,0,0,0
-WR|Parker Washington|10|v JAX|0,0,0,0,0,0,0
-WR|Ryan Flournoy|11|@ DAL|0,0,0,0,0,0,0
-WR|CeeDee Lamb|11|@ DAL|0,0,0,0,0,0,0
-WR|George Pickens|11|@ DAL|0,0,0,0,0,0,0
-WR|KaVontae Turpin|11|@ DAL|0,0,0,0,0,0,0
-WR|Josh Cameron|12|@ JAX|0,0,0,0,0,0,0
-WR|Travis Hunter|12|@ JAX|0,0,0,0,0,0,0
-WR|Jakobi Meyers|12|@ JAX|0,0,0,0,0,0,0
-WR|Brian Thomas Jr.|12|@ JAX|0,0,0,0,0,0,0
-WR|CJ Williams|12|@ JAX|0,0,0,0,0,0,0
-TE|Jeremy Ruckert|1|v NYJ|0,0,0,0
-TE|Kenyon Sadiq|1|v NYJ|0,0,0,0
-TE|Mason Taylor|1|v NYJ|0,0,0,0
-TE|Dallas Goedert|2|v PHI|0,0,0,0
-TE|Johnny Mundt|2|v PHI|0,0,0,0
-TE|Isaiah Likely|3|@ NYG|0,0,0,0
-TE|Mark Andrews|4|@ BAL|0,0,0,0
-TE|Matt Hibner|4|@ BAL|0,0,0,0
-TE|Foster Moreau|5|v HOU|0,0,0,0
-TE|Dalton Schultz|5|v HOU|0,0,0,0
-TE|Mo Alie-Cox|6|@ IND|0,0,0,0
-TE|Pharaoh Brown|6|@ IND|0,0,0,0
-TE|Will Mallory|6|@ IND|0,0,0,0
-TE|Harold Fannin Jr.|7|v CLE|0,0,0,0
-TE|Jack Endries|8|@ CIN|0,0,0,0
-TE|Mike Gesicki|8|@ CIN|0,0,0,0
-TE|Nate Boerkircher|10|v JAX|0,0,0,0
-TE|Tanner Koziol|10|v JAX|0,0,0,0
-TE|Brenton Strange|10|v JAX|0,0,0,0
-TE|James Mitchell|11|@ DAL|0,0,0,0
-TE|Luke Schoonmaker|11|@ DAL|0,0,0,0
-TE|Brevyn Spann-Ford|11|@ DAL|0,0,0,0
-TE|Nate Boerkircher|12|@ JAX|0,0,0,0
-TE|Brenton Strange|12|@ JAX|0,0,0,0
+QB|Geno Smith|1|v NYJ|19,24,215,0,0,6,7,0
+QB|Jalen Hurts|2|v PHI|26,37,264,2,2,5,16,0
+QB|Jameis Winston|3|@ NYG|14,22,118,0,0,2,14,0
+QB|Tyler Huntley|4|@ BAL|8,9,63,0,0,4,16,0
+QB|Lamar Jackson|4|@ BAL|15,20,222,2,0,2,20,0
+QB|C.J. Stroud|5|v HOU|26,34,261,1,0,6,5,1
+QB|Daniel Jones|6|@ IND|22,42,269,1,2,3,30,0
+QB|Deshaun Watson|7|v CLE|25,36,308,0,1,3,19,1
+QB|Joe Burrow|8|@ CIN|38,48,462,5,3,3,10,1
+QB|Trevor Lawrence|10|v JAX|25,35,352,3,1,4,27,0
+QB|Dak Prescott|11|@ DAL|28,33,325,4,0,4,9,1
+QB|Trevor Lawrence|12|@ JAX|25,31,258,0,0,2,1,1
+RB|Braelon Allen|1|v NYJ|10,40,0,1,0,0,0
+RB|Breece Hall|1|v NYJ|22,102,1,2,2,16,0
+RB|Saquon Barkley|2|v PHI|4,9,0,2,1,11,0
+RB|Tank Bigsby|2|v PHI|13,33,1,2,2,5,0
+RB|Will Shipley|2|v PHI|7,24,0,2,2,5,0
+RB|Najee Harris|3|@ NYG|9,52,0,0,0,0,0
+RB|Cam Skattebo|3|@ NYG|20,60,0,4,3,40,0
+RB|Tyrone Tracy Jr.|3|@ NYG|1,3,0,0,0,0,0
+RB|Derrick Henry|4|@ BAL|23,73,1,2,2,6,0
+RB|Justice Hill|4|@ BAL|1,3,0,3,2,22,0
+RB|Woody Marks|5|v HOU|15,62,0,4,4,23,0
+RB|David Montgomery|5|v HOU|5,11,0,0,0,0,0
+RB|Seth McGowan|6|@ IND|4,27,0,0,0,0,0
+RB|Jonathan Taylor|6|@ IND|21,94,1,4,2,57,0
+RB|Quinshon Judkins|7|v CLE|17,96,2,1,1,8,0
+RB|Dylan Sampson|7|v CLE|6,45,0,3,3,32,0
+RB|Chase Brown|8|@ CIN|12,55,0,9,8,46,0
+RB|Samaje Perine|8|@ CIN|4,10,0,1,1,9,0
+RB|Chris Rodriguez Jr.|10|v JAX|4,5,0,0,0,0,0
+RB|Bhayshul Tuten|10|v JAX|26,88,1,4,3,25,0
+RB|Jashaun Corbin|11|@ DAL|5,32,0,1,1,5,0
+RB|Javonte Williams|11|@ DAL|18,67,1,3,3,24,1
+RB|Ameer Abdullah|12|@ JAX|8,43,0,2,2,22,0
+RB|LeQuint Allen Jr.|12|@ JAX|1,1,0,2,2,10,0
+RB|Chris Rodriguez Jr.|12|@ JAX|12,38,3,1,0,0,0
+WR|Omar Cooper Jr.|1|v NYJ|0,0,0,1,1,30,0
+WR|Adonai Mitchell|1|v NYJ|0,0,0,3,3,60,0
+WR|Arian Smith|1|v NYJ|0,0,0,1,0,0,0
+WR|Isaiah Williams|1|v NYJ|0,0,0,1,1,7,0
+WR|Garrett Wilson|1|v NYJ|0,0,0,7,6,79,0
+WR|Hollywood Brown|2|v PHI|2,12,0,0,0,0,0
+WR|Darius Cooper|2|v PHI|0,0,0,3,2,26,1
+WR|Makai Lemon|2|v PHI|1,-5,0,1,1,14,0
+WR|DeVonta Smith|2|v PHI|0,0,0,13,10,117,1
+WR|Dontayvion Wicks|2|v PHI|0,0,0,6,5,74,0
+WR|Odell Beckham Jr.|3|@ NYG|0,0,0,1,0,0,0
+WR|Malachi Fields|3|@ NYG|0,0,0,2,2,19,0
+WR|Darnell Mooney|3|@ NYG|1,9,0,3,2,20,0
+WR|Malik Nabers|3|@ NYG|0,0,0,6,5,26,0
+WR|Rashod Bateman|4|@ BAL|0,0,0,2,2,46,0
+WR|Zay Flowers|4|@ BAL|0,0,0,10,8,118,1
+WR|Elijah Sarratt|4|@ BAL|0,0,0,2,1,13,0
+WR|Devontez Walker|4|@ BAL|0,0,0,2,1,19,0
+WR|Kayshon Boutte|5|v HOU|0,0,0,5,3,38,0
+WR|Nico Collins|5|v HOU|0,0,0,7,5,56,0
+WR|Xavier Hutchinson|5|v HOU|0,0,0,5,4,65,0
+WR|Jaylin Noel|5|v HOU|1,1,0,5,5,41,1
+WR|Keenan Allen|6|@ IND|0,0,0,11,8,82,0
+WR|Deion Burks|6|@ IND|1,7,0,2,2,41,0
+WR|Josh Downs|6|@ IND|1,7,0,8,4,40,0
+WR|Laquon Treadwell|6|@ IND|0,0,0,5,2,21,0
+WR|Denzel Boston|7|v CLE|0,0,0,8,3,27,0
+WR|KC Concepcion Jr.|7|v CLE|3,23,0,10,8,129,0
+WR|Jerry Jeudy|7|v CLE|0,0,0,4,4,21,0
+WR|Ja'Marr Chase|8|@ CIN|0,0,0,16,11,141,1
+WR|Tee Higgins|8|@ CIN|0,0,0,11,10,155,2
+WR|Dohnte Meyers|8|@ CIN|0,0,0,3,3,34,0
+WR|Josh Cameron|10|v JAX|0,0,0,3,3,67,1
+WR|Travis Hunter|10|v JAX|1,3,0,2,2,16,0
+WR|Jakobi Meyers|10|v JAX|1,0,0,6,3,34,0
+WR|Brian Thomas Jr.|10|v JAX|0,0,0,4,3,29,0
+WR|Parker Washington|10|v JAX|0,0,0,9,7,152,1
+WR|Ryan Flournoy|11|@ DAL|0,0,0,1,1,11,0
+WR|CeeDee Lamb|11|@ DAL|0,0,0,12,11,132,1
+WR|George Pickens|11|@ DAL|1,6,0,10,7,102,1
+WR|KaVontae Turpin|11|@ DAL|2,41,1,1,0,0,0
+WR|Josh Cameron|12|@ JAX|0,0,0,6,5,58,0
+WR|Travis Hunter|12|@ JAX|1,9,0,2,2,29,0
+WR|Jakobi Meyers|12|@ JAX|0,0,0,8,6,60,0
+WR|Brian Thomas Jr.|12|@ JAX|0,0,0,2,1,7,0
+WR|CJ Williams|12|@ JAX|0,0,0,1,1,11,0
+TE|Jeremy Ruckert|1|v NYJ|1,1,4,0
+TE|Kenyon Sadiq|1|v NYJ|3,3,21,0
+TE|Mason Taylor|1|v NYJ|3,2,-2,0
+TE|Dallas Goedert|2|v PHI|2,1,4,0
+TE|Johnny Mundt|2|v PHI|3,2,8,0
+TE|Isaiah Likely|3|@ NYG|5,2,13,0
+TE|Mark Andrews|4|@ BAL|6,5,27,1
+TE|Matt Hibner|4|@ BAL|2,2,34,0
+TE|Foster Moreau|5|v HOU|3,2,8,0
+TE|Dalton Schultz|5|v HOU|4,3,30,0
+TE|Mo Alie-Cox|6|@ IND|1,1,1,1
+TE|Pharaoh Brown|6|@ IND|1,1,7,0
+TE|Will Mallory|6|@ IND|6,2,20,0
+TE|Harold Fannin Jr.|7|v CLE|9,6,91,0
+TE|Jack Endries|8|@ CIN|1,1,1,1
+TE|Mike Gesicki|8|@ CIN|6,4,76,1
+TE|Nate Boerkircher|10|v JAX|2,1,12,0
+TE|Tanner Koziol|10|v JAX|1,1,8,0
+TE|Brenton Strange|10|v JAX|3,2,9,1
+TE|James Mitchell|11|@ DAL|2,2,40,0
+TE|Luke Schoonmaker|11|@ DAL|1,1,6,0
+TE|Brevyn Spann-Ford|11|@ DAL|2,2,5,1
+TE|Nate Boerkircher|12|@ JAX|1,1,3,0
+TE|Brenton Strange|12|@ JAX|5,5,58,0

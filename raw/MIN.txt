@@ -1,108 +1,108 @@
-QB|Jordan Love|1|v GB|0,0,0,0,0,0,0,0
-QB|Tyson Bagent|2|@ CHI|0,0,0,0,0,0,0,0
-QB|Caleb Williams|2|@ CHI|0,0,0,0,0,0,0,0
-QB|Jalon Daniels|3|@ TB|0,0,0,0,0,0,0,0
-QB|Baker Mayfield|3|@ TB|0,0,0,0,0,0,0,0
-QB|Malik Willis|4|v MIA|0,0,0,0,0,0,0,0
-QB|Tyler Shough|5|@ NO|0,0,0,0,0,0,0,0
-QB|Daniel Jones|7|v IND|0,0,0,0,0,0,0,0
-QB|Jared Goff|8|@ DET|0,0,0,0,0,0,0,0
-QB|Josh Allen|9|v BUF|0,0,0,0,0,0,0,0
-QB|Kyle Allen|9|v BUF|0,0,0,0,0,0,0,0
-QB|Jordan Love|10|@ GB|0,0,0,0,0,0,0,0
-QB|Tyrod Taylor|10|@ GB|0,0,0,0,0,0,0,0
-QB|Mac Jones|11|@ SF|0,0,0,0,0,0,0,0
-QB|Brock Purdy|11|@ SF|0,0,0,0,0,0,0,0
-QB|Michael Penix Jr.|12|v ATL|0,0,0,0,0,0,0,0
-RB|Chris Brooks|1|v GB|0,0,0,0,0,0,0
-RB|MarShawn Lloyd|1|v GB|0,0,0,0,0,0,0
-RB|Kyle Monangai|2|@ CHI|0,0,0,0,0,0,0
-RB|D'Andre Swift|2|@ CHI|0,0,0,0,0,0,0
-RB|Kenny Gainwell|3|@ TB|0,0,0,0,0,0,0
-RB|Bucky Irving|3|@ TB|0,0,0,0,0,0,0
-RB|Ollie Gordon II|4|v MIA|0,0,0,0,0,0,0
-RB|Jaylen Wright|4|v MIA|0,0,0,0,0,0,0
-RB|CJ Donaldson|5|@ NO|0,0,0,0,0,0,0
-RB|Alvin Kamara|5|@ NO|0,0,0,0,0,0,0
-RB|Kendre Miller|5|@ NO|0,0,0,0,0,0,0
-RB|Seth McGowan|7|v IND|0,0,0,0,0,0,0
-RB|Jonathan Taylor|7|v IND|0,0,0,0,0,0,0
-RB|Jahmyr Gibbs|8|@ DET|0,0,0,0,0,0,0
-RB|Sione Vaki|8|@ DET|0,0,0,0,0,0,0
-RB|James Cook III|9|v BUF|0,0,0,0,0,0,0
-RB|Ray Davis|9|v BUF|0,0,0,0,0,0,0
-RB|Ty Johnson|9|v BUF|0,0,0,0,0,0,0
-RB|Chris Brooks|10|@ GB|0,0,0,0,0,0,0
-RB|Kaleb Johnson|10|@ GB|0,0,0,0,0,0,0
-RB|MarShawn Lloyd|10|@ GB|0,0,0,0,0,0,0
-RB|Kaelon Black|11|@ SF|0,0,0,0,0,0,0
-RB|Jordan James|11|@ SF|0,0,0,0,0,0,0
-RB|Kyle Juszczyk|11|@ SF|0,0,0,0,0,0,0
-RB|Christian McCaffrey|11|@ SF|0,0,0,0,0,0,0
-RB|Jam Miller|12|v ATL|0,0,0,0,0,0,0
-RB|Bijan Robinson|12|v ATL|0,0,0,0,0,0,0
-WR|Matthew Golden|1|v GB|0,0,0,0,0,0,0
-WR|Bo Melton|1|v GB|0,0,0,0,0,0,0
-WR|Skyy Moore|1|v GB|0,0,0,0,0,0,0
-WR|Jayden Reed|1|v GB|0,0,0,0,0,0,0
-WR|Christian Watson|1|v GB|0,0,0,0,0,0,0
-WR|Luther Burden III|2|@ CHI|0,0,0,0,0,0,0
-WR|Rome Odunze|2|@ CHI|0,0,0,0,0,0,0
-WR|Kalif Raymond|2|@ CHI|0,0,0,0,0,0,0
-WR|Emeka Egbuka|3|@ TB|0,0,0,0,0,0,0
-WR|Chris Godwin Jr.|3|@ TB|0,0,0,0,0,0,0
-WR|Ted Hurst III|3|@ TB|0,0,0,0,0,0,0
-WR|Tez Johnson|3|@ TB|0,0,0,0,0,0,0
-WR|Jalen McMillan|3|@ TB|0,0,0,0,0,0,0
-WR|Chris Bell|4|v MIA|0,0,0,0,0,0,0
-WR|Kevin Coleman Jr.|4|v MIA|0,0,0,0,0,0,0
-WR|Jalen Tolbert|4|v MIA|0,0,0,0,0,0,0
-WR|Malik Washington|4|v MIA|0,0,0,0,0,0,0
-WR|Bryce Lance|5|@ NO|0,0,0,0,0,0,0
-WR|Chris Olave|5|@ NO|0,0,0,0,0,0,0
-WR|Devaughn Vele|5|@ NO|0,0,0,0,0,0,0
-WR|Keenan Allen|7|v IND|0,0,0,0,0,0,0
-WR|Deion Burks|7|v IND|0,0,0,0,0,0,0
-WR|Josh Downs|7|v IND|0,0,0,0,0,0,0
-WR|Laquon Treadwell|7|v IND|0,0,0,0,0,0,0
-WR|Amon-Ra St. Brown|8|@ DET|0,0,0,0,0,0,0
-WR|Jameson Williams|8|@ DET|0,0,0,0,0,0,0
-WR|Keon Coleman|9|v BUF|0,0,0,0,0,0,0
-WR|DJ Moore|9|v BUF|0,0,0,0,0,0,0
-WR|Khalil Shakir|9|v BUF|0,0,0,0,0,0,0
-WR|Matthew Golden|10|@ GB|0,0,0,0,0,0,0
-WR|J. Michael Sturdivant|10|@ GB|0,0,0,0,0,0,0
-WR|Christian Watson|10|@ GB|0,0,0,0,0,0,0
-WR|Savion Williams|10|@ GB|0,0,0,0,0,0,0
-WR|Keenan Allen|11|@ SF|0,0,0,0,0,0,0
-WR|Mike Evans|11|@ SF|0,0,0,0,0,0,0
-WR|Deebo Samuel Sr.|11|@ SF|0,0,0,0,0,0,0
-WR|Jordan Watkins|11|@ SF|0,0,0,0,0,0,0
-WR|Beaux Collins|12|v ATL|0,0,0,0,0,0,0
-WR|Drake London|12|v ATL|0,0,0,0,0,0,0
-WR|Olamide Zaccheaus|12|v ATL|0,0,0,0,0,0,0
-TE|Tucker Kraft|1|v GB|0,0,0,0
-TE|Jonnu Smith|1|v GB|0,0,0,0
-TE|Cole Kmet|2|@ CHI|0,0,0,0
-TE|Colston Loveland|2|@ CHI|0,0,0,0
-TE|Sam Roush|2|@ CHI|0,0,0,0
-TE|Payne Durham|3|@ TB|0,0,0,0
-TE|Cade Otton|3|@ TB|0,0,0,0
-TE|Will Kacmarek|4|v MIA|0,0,0,0
-TE|Noah Fant|5|@ NO|0,0,0,0
-TE|Juwan Johnson|5|@ NO|0,0,0,0
-TE|Mo Alie-Cox|7|v IND|0,0,0,0
-TE|Will Mallory|7|v IND|0,0,0,0
-TE|Drew Ogletree|7|v IND|0,0,0,0
-TE|Tyler Conklin|8|@ DET|0,0,0,0
-TE|Sam LaPorta|8|@ DET|0,0,0,0
-TE|Jackson Hawes|9|v BUF|0,0,0,0
-TE|Dalton Kincaid|9|v BUF|0,0,0,0
-TE|Dawson Knox|9|v BUF|0,0,0,0
-TE|Keleki Latu|9|v BUF|0,0,0,0
-TE|Tucker Kraft|10|@ GB|0,0,0,0
-TE|Mark Redman|10|@ GB|0,0,0,0
-TE|Luke Farrell|11|@ SF|0,0,0,0
-TE|George Kittle|11|@ SF|0,0,0,0
-TE|Kyle Pitts Sr.|12|v ATL|0,0,0,0
-TE|Charlie Woerner|12|v ATL|0,0,0,0
+QB|Jordan Love|1|v GB|21,42,387,2,1,1,0,0
+QB|Tyson Bagent|2|@ CHI|5,9,54,0,0,0,0,0
+QB|Caleb Williams|2|@ CHI|15,26,138,0,1,5,42,0
+QB|Jalon Daniels|3|@ TB|0,3,0,0,1,1,9,0
+QB|Baker Mayfield|3|@ TB|17,34,217,1,1,2,6,0
+QB|Malik Willis|4|v MIA|9,17,85,0,0,2,11,0
+QB|Tyler Shough|5|@ NO|16,25,96,0,2,0,0,0
+QB|Daniel Jones|7|v IND|13,22,108,0,1,4,13,0
+QB|Jared Goff|8|@ DET|18,25,176,1,1,3,0,0
+QB|Josh Allen|9|v BUF|21,31,234,1,1,6,15,0
+QB|Kyle Allen|9|v BUF|0,0,0,0,0,3,-2,0
+QB|Jordan Love|10|@ GB|17,27,220,1,1,1,0,0
+QB|Tyrod Taylor|10|@ GB|1,2,3,0,0,0,0,0
+QB|Mac Jones|11|@ SF|1,1,5,0,0,3,-1,0
+QB|Brock Purdy|11|@ SF|21,26,255,3,0,0,0,0
+QB|Michael Penix Jr.|12|v ATL|14,21,175,0,3,6,17,1
+RB|Chris Brooks|1|v GB|7,29,0,1,0,0,0
+RB|MarShawn Lloyd|1|v GB|13,37,0,1,0,0,0
+RB|Kyle Monangai|2|@ CHI|10,47,0,2,2,11,0
+RB|D'Andre Swift|2|@ CHI|16,45,0,5,5,54,0
+RB|Kenny Gainwell|3|@ TB|3,-4,0,5,2,14,0
+RB|Bucky Irving|3|@ TB|15,46,0,4,2,12,0
+RB|Ollie Gordon II|4|v MIA|9,100,1,2,2,0,0
+RB|Jaylen Wright|4|v MIA|5,7,0,0,0,0,0
+RB|CJ Donaldson|5|@ NO|4,13,0,1,1,7,0
+RB|Alvin Kamara|5|@ NO|3,12,0,2,2,-6,0
+RB|Kendre Miller|5|@ NO|10,30,1,0,0,0,0
+RB|Seth McGowan|7|v IND|11,46,0,1,1,2,0
+RB|Jonathan Taylor|7|v IND|18,95,1,3,2,15,0
+RB|Jahmyr Gibbs|8|@ DET|23,153,1,4,2,15,0
+RB|Sione Vaki|8|@ DET|11,65,0,1,1,5,0
+RB|James Cook III|9|v BUF|31,107,1,1,0,0,0
+RB|Ray Davis|9|v BUF|2,2,0,1,0,0,0
+RB|Ty Johnson|9|v BUF|1,1,0,2,2,36,0
+RB|Chris Brooks|10|@ GB|2,1,0,1,1,2,0
+RB|Kaleb Johnson|10|@ GB|10,42,0,0,0,0,0
+RB|MarShawn Lloyd|10|@ GB|4,13,0,3,3,26,0
+RB|Kaelon Black|11|@ SF|6,8,0,1,1,7,0
+RB|Jordan James|11|@ SF|2,7,0,0,0,0,0
+RB|Kyle Juszczyk|11|@ SF|0,0,0,2,2,13,0
+RB|Christian McCaffrey|11|@ SF|12,49,1,3,2,13,0
+RB|Jam Miller|12|v ATL|4,18,0,0,0,0,0
+RB|Bijan Robinson|12|v ATL|27,151,1,2,2,32,0
+WR|Matthew Golden|1|v GB|0,0,0,12,6,95,0
+WR|Bo Melton|1|v GB|0,0,0,1,1,10,0
+WR|Skyy Moore|1|v GB|0,0,0,1,0,0,0
+WR|Jayden Reed|1|v GB|0,0,0,7,3,20,0
+WR|Christian Watson|1|v GB|0,0,0,8,6,147,2
+WR|Luther Burden III|2|@ CHI|0,0,0,7,3,32,0
+WR|Rome Odunze|2|@ CHI|0,0,0,4,3,43,0
+WR|Kalif Raymond|2|@ CHI|0,0,0,5,5,40,0
+WR|Emeka Egbuka|3|@ TB|0,0,0,9,5,62,0
+WR|Chris Godwin Jr.|3|@ TB|0,0,0,4,3,25,0
+WR|Ted Hurst III|3|@ TB|0,0,0,3,1,40,1
+WR|Tez Johnson|3|@ TB|0,0,0,2,1,8,0
+WR|Jalen McMillan|3|@ TB|0,0,0,1,0,0,0
+WR|Chris Bell|4|v MIA|0,0,0,3,0,0,0
+WR|Kevin Coleman Jr.|4|v MIA|0,0,0,4,1,3,0
+WR|Jalen Tolbert|4|v MIA|0,0,0,1,0,0,0
+WR|Malik Washington|4|v MIA|2,3,0,5,5,67,0
+WR|Bryce Lance|5|@ NO|0,0,0,3,0,0,0
+WR|Chris Olave|5|@ NO|0,0,0,6,4,46,0
+WR|Devaughn Vele|5|@ NO|0,0,0,6,4,26,0
+WR|Keenan Allen|7|v IND|0,0,0,3,3,31,0
+WR|Deion Burks|7|v IND|0,0,0,1,1,11,0
+WR|Josh Downs|7|v IND|0,0,0,4,2,18,0
+WR|Laquon Treadwell|7|v IND|0,0,0,2,2,19,0
+WR|Amon-Ra St. Brown|8|@ DET|1,10,0,8,7,46,0
+WR|Jameson Williams|8|@ DET|0,0,0,6,4,70,1
+WR|Keon Coleman|9|v BUF|0,0,0,6,3,17,0
+WR|DJ Moore|9|v BUF|1,11,0,5,3,25,0
+WR|Khalil Shakir|9|v BUF|0,0,0,4,4,58,0
+WR|Matthew Golden|10|@ GB|0,0,0,9,5,70,0
+WR|J. Michael Sturdivant|10|@ GB|0,0,0,4,2,37,1
+WR|Christian Watson|10|@ GB|0,0,0,5,3,37,0
+WR|Savion Williams|10|@ GB|0,0,0,2,2,27,0
+WR|Keenan Allen|11|@ SF|0,0,0,4,3,38,0
+WR|Mike Evans|11|@ SF|0,0,0,7,6,109,1
+WR|Deebo Samuel Sr.|11|@ SF|2,27,0,4,3,20,0
+WR|Jordan Watkins|11|@ SF|0,0,0,1,1,19,0
+WR|Beaux Collins|12|v ATL|0,0,0,1,1,6,0
+WR|Drake London|12|v ATL|0,0,0,10,6,108,0
+WR|Olamide Zaccheaus|12|v ATL|0,0,0,1,0,0,0
+TE|Tucker Kraft|1|v GB|6,3,65,0
+TE|Jonnu Smith|1|v GB|3,2,50,0
+TE|Cole Kmet|2|@ CHI|1,0,0,0
+TE|Colston Loveland|2|@ CHI|3,1,3,0
+TE|Sam Roush|2|@ CHI|3,1,9,0
+TE|Payne Durham|3|@ TB|1,0,0,0
+TE|Cade Otton|3|@ TB|6,3,56,0
+TE|Will Kacmarek|4|v MIA|2,1,15,0
+TE|Noah Fant|5|@ NO|1,1,7,0
+TE|Juwan Johnson|5|@ NO|5,4,16,0
+TE|Mo Alie-Cox|7|v IND|2,0,0,0
+TE|Will Mallory|7|v IND|3,0,0,0
+TE|Drew Ogletree|7|v IND|2,2,12,0
+TE|Tyler Conklin|8|@ DET|1,1,7,0
+TE|Sam LaPorta|8|@ DET|5,3,33,0
+TE|Jackson Hawes|9|v BUF|1,1,8,0
+TE|Dalton Kincaid|9|v BUF|3,3,28,0
+TE|Dawson Knox|9|v BUF|5,4,37,0
+TE|Keleki Latu|9|v BUF|1,1,25,1
+TE|Tucker Kraft|10|@ GB|4,1,19,0
+TE|Mark Redman|10|@ GB|1,1,5,0
+TE|Luke Farrell|11|@ SF|1,1,7,0
+TE|George Kittle|11|@ SF|3,3,34,2
+TE|Kyle Pitts Sr.|12|v ATL|5,3,19,0
+TE|Charlie Woerner|12|v ATL|2,2,10,0

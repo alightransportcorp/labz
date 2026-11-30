@@ -1,110 +1,110 @@
-QB|Tyler Shough|1|v NO|0,0,0,0,0,0,0,0
-QB|Josh Allen|2|@ BUF|0,0,0,0,0,0,0,0
-QB|Geno Smith|3|v NYJ|0,0,0,0,0,0,0,0
-QB|Bryce Young|4|@ CAR|0,0,0,0,0,0,0,0
-QB|Jacoby Brissett|5|@ ARI|0,0,0,0,0,0,0,0
-QB|Jordan Love|7|v GB|0,0,0,0,0,0,0,0
-QB|Kyler Murray|8|v MIN|0,0,0,0,0,0,0,0
-QB|Malik Willis|9|@ MIA|0,0,0,0,0,0,0,0
-QB|Tommy DeVito|10|v NE|0,0,0,0,0,0,0,0
-QB|Drake Maye|10|v NE|0,0,0,0,0,0,0,0
-QB|Baker Mayfield|11|v TB|0,0,0,0,0,0,0,0
-QB|Caleb Williams|12|v CHI|0,0,0,0,0,0,0,0
-RB|CJ Donaldson|1|v NO|0,0,0,0,0,0,0
-RB|Travis Etienne Jr.|1|v NO|0,0,0,0,0,0,0
-RB|Kendre Miller|1|v NO|0,0,0,0,0,0,0
-RB|James Cook III|2|@ BUF|0,0,0,0,0,0,0
-RB|Braelon Allen|3|v NYJ|0,0,0,0,0,0,0
-RB|Breece Hall|3|v NYJ|0,0,0,0,0,0,0
-RB|AJ Dillon|4|@ CAR|0,0,0,0,0,0,0
-RB|Chuba Hubbard|4|@ CAR|0,0,0,0,0,0,0
-RB|Tyler Allgeier|5|@ ARI|0,0,0,0,0,0,0
-RB|Bam Knight|5|@ ARI|0,0,0,0,0,0,0
-RB|Jeremiyah Love|5|@ ARI|0,0,0,0,0,0,0
-RB|Josh Jacobs|7|v GB|0,0,0,0,0,0,0
-RB|MarShawn Lloyd|7|v GB|0,0,0,0,0,0,0
-RB|DeeJay Dallas|8|v MIN|0,0,0,0,0,0,0
-RB|Aaron Jones Sr.|8|v MIN|0,0,0,0,0,0,0
-RB|Jordan Mason|8|v MIN|0,0,0,0,0,0,0
-RB|Kaytron Allen|9|@ MIA|0,0,0,0,0,0,0
-RB|Ollie Gordon II|9|@ MIA|0,0,0,0,0,0,0
-RB|Carlos Washington Jr.|9|@ MIA|0,0,0,0,0,0,0
-RB|Reggie Gilliam|10|v NE|0,0,0,0,0,0,0
-RB|Corey Kiner|10|v NE|0,0,0,0,0,0,0
-RB|Lan Larison|10|v NE|0,0,0,0,0,0,0
-RB|Rhamondre Stevenson|10|v NE|0,0,0,0,0,0,0
-RB|Kenny Gainwell|11|v TB|0,0,0,0,0,0,0
-RB|Bucky Irving|11|v TB|0,0,0,0,0,0,0
-RB|Salvon Ahmed|12|v CHI|0,0,0,0,0,0,0
-RB|Kyle Monangai|12|v CHI|0,0,0,0,0,0,0
-RB|D'Andre Swift|12|v CHI|0,0,0,0,0,0,0
-WR|Barion Brown|1|v NO|0,0,0,0,0,0,0
-WR|Bryce Lance|1|v NO|0,0,0,0,0,0,0
-WR|Chris Olave|1|v NO|0,0,0,0,0,0,0
-WR|Devaughn Vele|1|v NO|0,0,0,0,0,0,0
-WR|Keon Coleman|2|@ BUF|0,0,0,0,0,0,0
-WR|DJ Moore|2|@ BUF|0,0,0,0,0,0,0
-WR|Joshua Palmer|2|@ BUF|0,0,0,0,0,0,0
-WR|Khalil Shakir|2|@ BUF|0,0,0,0,0,0,0
-WR|Sterling Shepard|3|v NYJ|0,0,0,0,0,0,0
-WR|Isaiah Williams|3|v NYJ|0,0,0,0,0,0,0
-WR|Garrett Wilson|3|v NYJ|0,0,0,0,0,0,0
-WR|Tetairoa McMillan|4|@ CAR|0,0,0,0,0,0,0
-WR|John Metchie III|4|@ CAR|0,0,0,0,0,0,0
-WR|Ja'Seem Reed|4|@ CAR|0,0,0,0,0,0,0
-WR|Brycen Tremayne|4|@ CAR|0,0,0,0,0,0,0
-WR|Kendrick Bourne|5|@ ARI|0,0,0,0,0,0,0
-WR|Jalen Brooks|5|@ ARI|0,0,0,0,0,0,0
-WR|Reggie Virgil|5|@ ARI|0,0,0,0,0,0,0
-WR|Michael Wilson|5|@ ARI|0,0,0,0,0,0,0
-WR|Matthew Golden|7|v GB|0,0,0,0,0,0,0
-WR|Bo Melton|7|v GB|0,0,0,0,0,0,0
-WR|Christian Watson|7|v GB|0,0,0,0,0,0,0
-WR|Savion Williams|7|v GB|0,0,0,0,0,0,0
-WR|Jordan Addison|8|v MIN|0,0,0,0,0,0,0
-WR|Justin Jefferson|8|v MIN|0,0,0,0,0,0,0
-WR|Jauan Jennings|8|v MIN|0,0,0,0,0,0,0
-WR|Chris Bell|9|@ MIA|0,0,0,0,0,0,0
-WR|Kevin Coleman Jr.|9|@ MIA|0,0,0,0,0,0,0
-WR|Caleb Douglas|9|@ MIA|0,0,0,0,0,0,0
-WR|Malik Washington|9|@ MIA|0,0,0,0,0,0,0
-WR|A.J. Brown|10|v NE|0,0,0,0,0,0,0
-WR|Efton Chism III|10|v NE|0,0,0,0,0,0,0
-WR|DeMario Douglas|10|v NE|0,0,0,0,0,0,0
-WR|Mack Hollins|10|v NE|0,0,0,0,0,0,0
-WR|Kyle Williams|10|v NE|0,0,0,0,0,0,0
-WR|Emeka Egbuka|11|v TB|0,0,0,0,0,0,0
-WR|Chris Godwin Jr.|11|v TB|0,0,0,0,0,0,0
-WR|Ted Hurst III|11|v TB|0,0,0,0,0,0,0
-WR|Tez Johnson|11|v TB|0,0,0,0,0,0,0
-WR|Luther Burden III|12|v CHI|0,0,0,0,0,0,0
-WR|Rome Odunze|12|v CHI|0,0,0,0,0,0,0
-WR|Kalif Raymond|12|v CHI|0,0,0,0,0,0,0
-WR|Jahdae Walker|12|v CHI|0,0,0,0,0,0,0
-TE|Noah Fant|1|v NO|0,0,0,0
-TE|Juwan Johnson|1|v NO|0,0,0,0
-TE|Dalton Kincaid|2|@ BUF|0,0,0,0
-TE|Dawson Knox|2|@ BUF|0,0,0,0
-TE|Jeremy Ruckert|3|v NYJ|0,0,0,0
-TE|Kenyon Sadiq|3|v NYJ|0,0,0,0
-TE|Jelani Woods|3|v NYJ|0,0,0,0
-TE|Mitchell Evans|4|@ CAR|0,0,0,0
-TE|Tommy Tremble|4|@ CAR|0,0,0,0
-TE|Darren Waller|4|@ CAR|0,0,0,0
-TE|Elijah Higgins|5|@ ARI|0,0,0,0
-TE|Trey McBride|5|@ ARI|0,0,0,0
-TE|Teagan Quitoriano|5|@ ARI|0,0,0,0
-TE|Tucker Kraft|7|v GB|0,0,0,0
-TE|Mark Redman|7|v GB|0,0,0,0
-TE|Jonnu Smith|7|v GB|0,0,0,0
-TE|T.J. Hockenson|8|v MIN|0,0,0,0
-TE|Ben Yurosek|8|v MIN|0,0,0,0
-TE|Greg Dulcich|9|@ MIA|0,0,0,0
-TE|Will Kacmarek|9|@ MIA|0,0,0,0
-TE|Hunter Henry|10|v NE|0,0,0,0
-TE|Eli Raridon|10|v NE|0,0,0,0
-TE|Cade Otton|11|v TB|0,0,0,0
-TE|Bauer Sharp|11|v TB|0,0,0,0
-TE|Stephen Carlson|12|v CHI|0,0,0,0
-TE|Colston Loveland|12|v CHI|0,0,0,0
-TE|Sam Roush|12|v CHI|0,0,0,0
+QB|Tyler Shough|1|v NO|35,56,410,3,2,4,8,0
+QB|Josh Allen|2|@ BUF|20,31,248,3,0,14,69,2
+QB|Geno Smith|3|v NYJ|31,37,321,3,0,2,12,0
+QB|Bryce Young|4|@ CAR|29,41,329,2,0,3,3,0
+QB|Jacoby Brissett|5|@ ARI|29,47,292,3,1,2,19,0
+QB|Jordan Love|7|v GB|27,45,274,2,1,0,0,0
+QB|Kyler Murray|8|v MIN|17,29,210,2,1,4,35,0
+QB|Malik Willis|9|@ MIA|13,25,128,0,1,2,7,0
+QB|Tommy DeVito|10|v NE|12,24,81,1,1,4,19,0
+QB|Drake Maye|10|v NE|3,4,48,0,0,1,11,0
+QB|Baker Mayfield|11|v TB|20,33,187,2,0,6,36,0
+QB|Caleb Williams|12|v CHI|30,44,345,2,0,3,15,0
+RB|CJ Donaldson|1|v NO|2,4,0,2,1,-2,0
+RB|Travis Etienne Jr.|1|v NO|9,46,0,9,7,32,0
+RB|Kendre Miller|1|v NO|9,30,1,0,0,0,0
+RB|James Cook III|2|@ BUF|21,135,1,3,1,4,0
+RB|Braelon Allen|3|v NYJ|4,14,0,3,3,3,0
+RB|Breece Hall|3|v NYJ|13,32,0,3,3,23,0
+RB|AJ Dillon|4|@ CAR|5,2,0,1,1,5,0
+RB|Chuba Hubbard|4|@ CAR|20,122,2,2,1,7,0
+RB|Tyler Allgeier|5|@ ARI|3,7,0,2,2,9,0
+RB|Bam Knight|5|@ ARI|1,8,0,0,0,0,0
+RB|Jeremiyah Love|5|@ ARI|12,22,0,1,0,0,0
+RB|Josh Jacobs|7|v GB|11,36,0,7,5,55,1
+RB|MarShawn Lloyd|7|v GB|6,20,0,2,2,15,0
+RB|DeeJay Dallas|8|v MIN|1,4,0,0,0,0,0
+RB|Aaron Jones Sr.|8|v MIN|5,22,0,2,2,18,0
+RB|Jordan Mason|8|v MIN|8,20,0,0,0,0,0
+RB|Kaytron Allen|9|@ MIA|1,-1,0,1,1,46,0
+RB|Ollie Gordon II|9|@ MIA|16,55,0,1,1,9,0
+RB|Carlos Washington Jr.|9|@ MIA|0,0,0,1,1,8,0
+RB|Reggie Gilliam|10|v NE|0,0,0,1,1,6,0
+RB|Corey Kiner|10|v NE|10,25,0,0,0,0,0
+RB|Lan Larison|10|v NE|1,2,0,3,2,15,1
+RB|Rhamondre Stevenson|10|v NE|6,4,0,1,1,1,0
+RB|Kenny Gainwell|11|v TB|4,16,0,5,4,43,0
+RB|Bucky Irving|11|v TB|18,68,1,4,3,32,0
+RB|Salvon Ahmed|12|v CHI|3,50,0,2,2,17,0
+RB|Kyle Monangai|12|v CHI|8,15,2,2,1,14,0
+RB|D'Andre Swift|12|v CHI|9,65,1,8,7,97,0
+WR|Barion Brown|1|v NO|1,3,0,0,0,0,0
+WR|Bryce Lance|1|v NO|0,0,0,4,3,42,0
+WR|Chris Olave|1|v NO|0,0,0,13,10,182,0
+WR|Devaughn Vele|1|v NO|0,0,0,9,7,69,1
+WR|Keon Coleman|2|@ BUF|0,0,0,6,6,63,0
+WR|DJ Moore|2|@ BUF|1,-1,0,0,0,0,0
+WR|Joshua Palmer|2|@ BUF|0,0,0,3,1,43,1
+WR|Khalil Shakir|2|@ BUF|0,0,0,6,3,38,0
+WR|Sterling Shepard|3|v NYJ|0,0,0,1,1,3,0
+WR|Isaiah Williams|3|v NYJ|0,0,0,2,1,21,0
+WR|Garrett Wilson|3|v NYJ|0,0,0,13,10,107,1
+WR|Tetairoa McMillan|4|@ CAR|0,0,0,16,14,192,2
+WR|John Metchie III|4|@ CAR|0,0,0,5,3,37,0
+WR|Ja'Seem Reed|4|@ CAR|0,0,0,1,0,0,0
+WR|Brycen Tremayne|4|@ CAR|0,0,0,3,2,32,0
+WR|Kendrick Bourne|5|@ ARI|0,0,0,8,5,70,0
+WR|Jalen Brooks|5|@ ARI|0,0,0,7,2,16,0
+WR|Reggie Virgil|5|@ ARI|0,0,0,5,2,29,0
+WR|Michael Wilson|5|@ ARI|0,0,0,7,4,30,0
+WR|Matthew Golden|7|v GB|0,0,0,12,6,39,0
+WR|Bo Melton|7|v GB|0,0,0,2,1,4,0
+WR|Christian Watson|7|v GB|0,0,0,8,5,57,0
+WR|Savion Williams|7|v GB|2,4,0,3,3,47,0
+WR|Jordan Addison|8|v MIN|0,0,0,8,3,66,0
+WR|Justin Jefferson|8|v MIN|0,0,0,9,5,33,1
+WR|Jauan Jennings|8|v MIN|0,0,0,2,2,11,0
+WR|Chris Bell|9|@ MIA|0,0,0,1,0,0,0
+WR|Kevin Coleman Jr.|9|@ MIA|1,16,0,0,0,0,0
+WR|Caleb Douglas|9|@ MIA|0,0,0,8,6,70,0
+WR|Malik Washington|9|@ MIA|1,0,0,3,2,21,0
+WR|A.J. Brown|10|v NE|0,0,0,6,2,27,0
+WR|Efton Chism III|10|v NE|0,0,0,1,0,0,0
+WR|DeMario Douglas|10|v NE|0,0,0,3,1,4,0
+WR|Mack Hollins|10|v NE|0,0,0,6,5,48,0
+WR|Kyle Williams|10|v NE|0,0,0,1,0,0,0
+WR|Emeka Egbuka|11|v TB|0,0,0,5,2,18,0
+WR|Chris Godwin Jr.|11|v TB|0,0,0,3,3,13,0
+WR|Ted Hurst III|11|v TB|0,0,0,7,5,56,2
+WR|Tez Johnson|11|v TB|0,0,0,3,2,17,0
+WR|Luther Burden III|12|v CHI|1,1,0,7,3,44,0
+WR|Rome Odunze|12|v CHI|0,0,0,9,6,87,2
+WR|Kalif Raymond|12|v CHI|0,0,0,5,3,20,0
+WR|Jahdae Walker|12|v CHI|0,0,0,1,0,0,0
+TE|Noah Fant|1|v NO|8,4,33,1
+TE|Juwan Johnson|1|v NO|7,3,54,1
+TE|Dalton Kincaid|2|@ BUF|8,7,95,1
+TE|Dawson Knox|2|@ BUF|2,2,5,1
+TE|Jeremy Ruckert|3|v NYJ|5,5,39,1
+TE|Kenyon Sadiq|3|v NYJ|8,7,105,1
+TE|Jelani Woods|3|v NYJ|1,1,20,0
+TE|Mitchell Evans|4|@ CAR|1,1,8,0
+TE|Tommy Tremble|4|@ CAR|4,4,12,0
+TE|Darren Waller|4|@ CAR|6,3,36,0
+TE|Elijah Higgins|5|@ ARI|3,3,57,0
+TE|Trey McBride|5|@ ARI|10,9,66,1
+TE|Teagan Quitoriano|5|@ ARI|2,2,15,2
+TE|Tucker Kraft|7|v GB|6,4,48,1
+TE|Mark Redman|7|v GB|1,0,0,0
+TE|Jonnu Smith|7|v GB|1,1,9,0
+TE|T.J. Hockenson|8|v MIN|5,4,58,1
+TE|Ben Yurosek|8|v MIN|2,1,24,0
+TE|Greg Dulcich|9|@ MIA|4,2,14,0
+TE|Will Kacmarek|9|@ MIA|2,1,6,0
+TE|Hunter Henry|10|v NE|3,2,22,0
+TE|Eli Raridon|10|v NE|1,1,6,0
+TE|Cade Otton|11|v TB|3,1,8,0
+TE|Bauer Sharp|11|v TB|1,0,0,0
+TE|Stephen Carlson|12|v CHI|4,2,30,0
+TE|Colston Loveland|12|v CHI|1,1,5,0
+TE|Sam Roush|12|v CHI|5,5,31,0
