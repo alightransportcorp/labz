@@ -63,6 +63,8 @@ class Tables(HTMLParser):
         elif tag == "tr":
             self.row = []
         elif tag in ("td", "th"):
+            if self.row is None:  # header cells written without a <tr>
+                self.row = []
             self.cell = []
         elif tag == "br" and self.cell is not None:
             self.cell.append("|")
@@ -73,7 +75,7 @@ class Tables(HTMLParser):
         if tag in ("td", "th") and self.cell is not None and self.row is not None:
             self.row.append(re.sub(r"\s+", " ", "".join(self.cell)).strip())
             self.cell = None
-        elif tag == "tr" and self.row is not None:
+        elif tag in ("tr", "thead", "tbody") and self.row is not None:
             (self.t["head"] if self.sec == "thead" else self.t["body"]).append(self.row)
             self.row = None
         elif tag == "table":
