@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -23,11 +23,13 @@
    LAYOUT top app bar, slate strip, content cards, floating pill tab bar at the bottom */
 :root{color-scheme:dark;--bg:#07110c;--panel:#0f1c15;--raise:#16271e;--line:rgba(214,240,224,.09);--ink:#eef5ef;--mute:#8da394;--go:#3ee08a;--no:#ff6b5e;--gold:#f5c451;--chip:#18291f}
 *{box-sizing:border-box;min-width:0}
-html{background:var(--bg)}
+html{background:var(--bg);touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none}
+body{overscroll-behavior:none}
+button,a,input,select,summary,label{touch-action:manipulation}
 body{background:radial-gradient(1200px 500px at 50% -200px,rgba(62,224,138,.13),transparent 70%),var(--bg);color:var(--ink);font:15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0;min-height:100svh;-webkit-tap-highlight-color:transparent}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 h1,h2,h3,.num,.big{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em}
-.appbar{position:sticky;top:0;z-index:9;padding-top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.appbar{position:sticky;top:0;z-index:9;padding-top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line)}
 .appbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
 .brand{display:flex;align-items:center;gap:10px}
 .logo{width:46px;height:46px;border-radius:12px;display:block;flex:none;filter:drop-shadow(0 0 8px rgba(62,224,138,.35))}
@@ -45,9 +47,9 @@ select:focus,input:focus{border-color:var(--go)}
 .games{display:flex;gap:6px;flex:none}
 .games button{font:600 13px Barlow,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:0 13px;cursor:pointer;min-height:38px;white-space:nowrap}
 .games button.on{background:color-mix(in srgb,var(--go) 16%,transparent);border-color:color-mix(in srgb,var(--go) 55%,transparent);color:var(--go)}
-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;width:min(460px,calc(100% - 24px));border-radius:24px;background:rgba(20,36,27,.86);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(214,240,224,.12);box-shadow:0 12px 32px rgba(0,0,0,.45);padding:6px}
+nav{position:fixed;left:0;right:0;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;width:min(460px,calc(100% - 24px));border-radius:24px;background:#14241b;border:1px solid rgba(214,240,224,.12);box-shadow:0 12px 32px rgba(0,0,0,.45);padding:6px}
 nav .bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
-.tab{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11.5px Barlow,sans-serif;border:0;background:none;color:var(--mute);min-height:54px;border-radius:18px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.tab{position:relative;-webkit-user-select:none;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11.5px Barlow,sans-serif;border:0;background:none;color:var(--mute);min-height:54px;border-radius:18px;cursor:pointer;white-space:nowrap;}
 .tab svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tab:hover{color:var(--ink)}
 .tab.on{color:var(--go);background:color-mix(in srgb,var(--go) 15%,transparent)}
@@ -159,6 +161,8 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--raise)}
 <main class="wrap" id="main"></main>
 
 <script>
+['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1)e.preventDefault()},{passive:false});
 {
 const S={d:null,slate:null,win:4,tab:'plays',game:null,sel:null,line:null,dSort:{pos:'WR',key:'fp',dir:-1},dTeam:null,slip:[]};
 const F={cmp:3,att:4,pyd:5,ptd:6,int:7,rsh:8,rshyd:9,rshtd:10,targ:11,rec:12,recyd:13,rectd:14,fp:15};
@@ -221,7 +225,10 @@ function shell(){
   $('slate').value=S.slate.id;
   $('win').innerHTML=WINS.map(w=>`<button data-w="${w}" class="${w===S.win?'on':''}">${w?'L'+w:'Season'}</button>`).join('');
   const IC={plays:'<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',check:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',def:'<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/>',slip:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'};
-  $('tabs').innerHTML=[['plays','Top plays'],['check','Player'],['def','Defense'],['slip','Wager']].map(([k,n])=>`<button class="tab ${S.tab===k?'on':''}" data-t="${k}" aria-current="${S.tab===k?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${esc(n)}${k==='slip'&&S.slip.length?`<span class="badge">${S.slip.length}</span>`:''}</button>`).join('');
+  const tb=$('tabs');
+  if(!tb.dataset.built){tb.innerHTML=[['plays','Top plays'],['check','Player'],['def','Defense'],['slip','Wager']].map(([k,n])=>`<button class="tab" data-t="${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${esc(n)}${k==='slip'?'<span class="badge" hidden></span>':''}</button>`).join('');tb.dataset.built='1'}
+  tb.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.t===S.tab;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
+  const bd=tb.querySelector('.badge');bd.hidden=!S.slip.length;bd.textContent=S.slip.length;
   $('game').innerHTML=`<option value="">All games (${S.slate.games.length})</option>`+S.slate.games.map((g,i)=>`<option value="${i}">${esc(g.a)} @ ${esc(g.h)} · ${esc(g.t)}</option>`).join('');$('game').value=S.game==null?'':String(S.game);
   $('sub').textContent=`Stats thru ${S.d.thru}`;
   render();
