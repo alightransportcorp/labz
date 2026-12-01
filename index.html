@@ -41,7 +41,7 @@ select:focus,input:focus{border-color:var(--go)}
 .seg button.on{background:var(--go);color:#062312}
 .strip{display:flex;gap:8px;align-items:center;padding-block:12px 4px;overflow-x:auto;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
-.strip select{flex:none;border-radius:99px;font-weight:600;font-size:15px;padding-right:30px}
+.strip select{flex:none;max-width:100%;border-radius:99px;font-weight:600;font-size:15px;padding-right:30px}
 .games{display:flex;gap:6px;flex:none}
 .games button{font:600 13px Barlow,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:0 13px;cursor:pointer;min-height:38px;white-space:nowrap}
 .games button.on{background:color-mix(in srgb,var(--go) 16%,transparent);border-color:color-mix(in srgb,var(--go) 55%,transparent);color:var(--go)}
@@ -130,6 +130,10 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--raise)}
 .pfr .vs{display:block;font-size:11px;color:var(--go);font-weight:600}
 .pfr tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--raise) 45%,var(--panel))}
 .pfr tr.sel td{background:color-mix(in srgb,var(--go) 10%,var(--panel))}
+.ptitle{font-size:20px;margin:18px 0 8px}
+.pfr tr.old td{opacity:.45}
+.pfr tr.totrow td{background:var(--raise)!important;border-top:2px solid var(--line)}
+#dteam{min-width:0;max-width:100%}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head><body>
@@ -140,7 +144,7 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--raise)}
   <div><h1>Labz</h1><div class="sub" id="sub">Loading data…</div></div></div>
   <div class="seg" id="win" role="group" aria-label="Recent window"></div>
 </div></header>
-<div class="wrap strip"><select id="slate" aria-label="Slate"></select><div class="games" id="games"></div></div>
+<div class="wrap strip"><select id="slate" aria-label="Slate"></select><select id="game" aria-label="Matchup"></select></div>
 <nav aria-label="Sections"><div class="bar" id="tabs"></div></nav>
 <main class="wrap" id="main"></main>
 
@@ -208,7 +212,7 @@ function shell(){
   $('win').innerHTML=WINS.map(w=>`<button data-w="${w}" class="${w===S.win?'on':''}">${w?'L'+w:'Season'}</button>`).join('');
   const IC={plays:'<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',check:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/><path d="M8.5 11h5"/>',def:'<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/>',slip:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'};
   $('tabs').innerHTML=[['plays','Top plays'],['check','Checker'],['def','Defense'],['slip','Wager']].map(([k,n])=>`<button class="tab ${S.tab===k?'on':''}" data-t="${k}" aria-current="${S.tab===k?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${esc(n)}${k==='slip'&&S.slip.length?`<span class="badge">${S.slip.length}</span>`:''}</button>`).join('');
-  $('games').innerHTML=`<button data-g="" class="${S.game?'':'on'}">All games</button>`+S.slate.games.map((g,i)=>`<button data-g="${i}" class="${S.game===i?'on':''}">${esc(g.a)} @ ${esc(g.h)} <span style="opacity:.6;font-weight:500">${esc(g.t)}</span></button>`).join('');
+  $('game').innerHTML=`<option value="">All games (${S.slate.games.length})</option>`+S.slate.games.map((g,i)=>`<option value="${i}">${esc(g.a)} @ ${esc(g.h)} · ${esc(g.t)}</option>`).join('');$('game').value=S.game==null?'':String(S.game);
   $('sub').textContent=`Stats thru ${S.d.thru}`;
   render();
 }
@@ -311,27 +315,47 @@ function defense(){
   const teams=Object.keys(S.d.defense),onSlate=slateTeams();
   const rows=teams.map(t=>{const w=lastN(S.d.defense[t].filter(r=>r[pos]),n);const v={};cols.forEach(([k])=>{const xs=w.map(r=>fv(r[pos],k)).filter(x=>x!=null);v[k]=xs.length?(mode==='pg'?xs.reduce((a,b)=>a+b,0)/xs.length:xs.reduce((a,b)=>a+b,0)):null});return {t,g:w.length,v,pg:mean(w.map(r=>fv(r[pos],'ppr')))}});
   [...rows].sort((a,b)=>b.pg-a.pg).forEach((r,i)=>r.rk=i+1);
+  const pick=S.game!=null?new Set([S.slate.games[S.game].a,S.slate.games[S.game].h]):null;
   const k=S.dSort.key==='fp'?'ppr':S.dSort.key;rows.sort((a,b)=>k==='rk'?S.dSort.dir*-(a.rk-b.rk):S.dSort.dir*((a.v[k]??-1e9)-(b.v[k]??-1e9)));
   const fr=['std','half','ppr'],ranges=Object.fromEntries(fr.map(c=>{const a=rows.map(r=>r.v[c]).filter(x=>x!=null);return [c,[Math.min(...a),Math.max(...a)]]}));
   const heat=(c,v)=>{if(!ranges[c]||v==null)return '';const [lo,hi]=ranges[c],f=hi>lo?(v-lo)/(hi-lo):.5;return `background:color-mix(in srgb,var(${f>.5?'--go':'--no'}) ${Math.round(Math.abs(f-.5)*70)}%,transparent)`};
   const fmt=(c,v)=>v==null?'–':mode==='pg'||fr.includes(c)?r1(v):Math.round(v);
   const arrow=c=>k===c?(S.dSort.dir<0?' ▾':' ▴'):'';
-  $('main').innerHTML=`<div class="panel"><div class="dhead"><div><h2>Fantasy points allowed vs ${pos}</h2><p class="hint" style="margin:0">${n?'Last '+n+' games each defense played':'Full season'} · ${mode==='pg'?'per game':'totals'} · ranked by PPR per game (1 = gives up the most). Tap a column to sort, a team for its game log.</p></div>
+  $('main').innerHTML=`<div class="panel"><div class="dhead"><div><h2>Fantasy points allowed vs ${pos}</h2><p class="hint" style="margin:0">${n?'Last '+n+' games each defense played':'Full season'} · ${mode==='pg'?'per game':'totals'} · ranked by PPR per game (1 = gives up the most)${pick?' · showing this matchup, ranks are vs all 32':''}. Tap a column to sort, a team to see every player's game against them.</p></div>
    <div class="dctl"><div class="seg" id="dpos">${['QB','RB','WR','TE'].map(p=>`<button data-p="${p}" class="${p===pos?'on':''}">${p}</button>`).join('')}</div>
    <div class="seg" id="dmode"><button data-m="pg" class="${mode==='pg'?'on':''}">Per game</button><button data-m="tot" class="${mode==='tot'?'on':''}">Totals</button></div></div></div>
    <div class="scroll pfr"><table><thead><tr class="grp"><th colspan="3"></th>${G.map(([g,c])=>`<th colspan="${c.length}">${g}</th>`).join('')}</tr>
    <tr><th data-k="rk">Rk${arrow('rk')}</th><th>Tm</th><th>G</th>${G.map(([g,c],gi)=>c.map(([ck,l],ci)=>`<th data-k="${ck}" class="${ci===0?'gs':''}">${l}${arrow(ck)}</th>`).join('')).join('')}</tr></thead>
-   <tbody>${rows.map(r=>`<tr data-t="${esc(r.t)}" class="${S.dTeam===r.t?'sel':''}"><td>${r.rk}</td><td><b>${esc(r.t)}</b>${onSlate.has(r.t)?'<span class="vs">vs '+esc(oppOf(r.t))+'</span>':''}</td><td>${r.g}</td>${G.map(([g,c])=>c.map(([ck],ci)=>`<td class="${ci===0?'gs':''}"><span class="heat" style="${heat(ck,r.v[ck])}">${fmt(ck,r.v[ck])}</span></td>`).join('')).join('')}</tr>`).join('')}</tbody></table></div>
+   <tbody>${rows.filter(r=>!pick||pick.has(r.t)).map(r=>`<tr data-t="${esc(r.t)}" class="${S.dTeam===r.t?'sel':''}"><td>${r.rk}</td><td><b>${esc(r.t)}</b>${onSlate.has(r.t)?'<span class="vs">vs '+esc(oppOf(r.t))+'</span>':''}</td><td>${r.g}</td>${G.map(([g,c])=>c.map(([ck],ci)=>`<td class="${ci===0?'gs':''}"><span class="heat" style="${heat(ck,r.v[ck])}">${fmt(ck,r.v[ck])}</span></td>`).join('')).join('')}</tr>`).join('')}</tbody></table></div>
    <p class="note">Same layout as Pro Football Reference's fantasy-points-against pages, built from Footballguys game logs. Std / Half / PPR use Sleeper scoring (4-pt pass TD, -1 INT). Tgt, Cmp and Att are missing for a few games, so those columns can read a little low. G = games logged.</p></div>
    <div class="panel" id="dlog" style="margin-top:16px"></div>`;
   dlog();
 }
 function dlog(){
-  const t=S.dTeam||[...slateTeams()][0]||'NO',pos=S.dSort.pos,rows=[...(S.d.defense[t]||[])].reverse();
-  const opps=new Map();S.d.players.forEach(p=>p.pos===pos&&p.logs.forEach(l=>{if(l[1]===t){const a=opps.get(l[0])||[];a.push([p.n,l]);opps.set(l[0],a)}}));
-  $('dlog').innerHTML=`<h2>${esc(S.d.teams[t]||t)} D vs ${pos}s</h2><p class="hint">Week by week, newest first, with who did the damage.</p>
-  ${rows.map(r=>{const a=r[pos];const who=(opps.get(r.w)||[]).sort((x,y)=>y[1][15]-x[1][15]).slice(0,2).map(([n,l])=>`${esc(n)} ${pos==='QB'?l[F.pyd]+' pyd':pos==='RB'?l[F.rshyd]+' ru / '+l[F.rec]+'-'+l[F.recyd]:l[F.rec]+'-'+l[F.recyd]}${(l[F.rshtd]+l[F.rectd]+(pos==='QB'?l[F.ptd]:0))?' · '+(l[F.rshtd]+l[F.rectd]+(pos==='QB'?l[F.ptd]:0))+' TD':''}`).join('<br>');
-    return `<div class="leg"><div><b>W${r.w} vs ${esc(r.vs)}</b><div class="pm">${who||'–'}</div></div><span></span><div class="num">${r1(dval(a,'fp'))}</div></div>`}).join('')}`;
+  const teams=Object.keys(S.d.defense).sort();
+  const t=S.dTeam&&S.d.defense[S.dTeam]?S.dTeam:([...slateTeams()][0]||teams[0]);S.dTeam=t;
+  const n=S.win||0,recent=new Set(lastN(S.d.defense[t]||[],n||99).map(r=>r.w));
+  const COLS={QB:[['cmp','Cmp'],['att','Att'],['pyd','Pass yd'],['ptd','Pass TD'],['int','Int'],['rsh','Rush'],['rshyd','Rush yd'],['rshtd','Rush TD']],
+    RB:[['rsh','Rush'],['rshyd','Rush yd'],['rshtd','Rush TD'],['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD']],
+    WR:[['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD'],['rsh','Rush'],['rshyd','Rush yd']],
+    TE:[['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD']]};
+  const order=[S.dSort.pos,...['QB','RB','WR','TE'].filter(p=>p!==S.dSort.pos)];
+  const opp=oppOf(t);
+  const tbl=pos=>{const rows=[];S.d.players.forEach(p=>{if(p.pos!==pos)return;p.logs.forEach(l=>{if(l[1]===t)rows.push([p,l])})});
+    rows.sort((x,y)=>y[1][0]-x[1][0]||y[1][15]-x[1][15]);
+    const cols=COLS[pos];
+    const tot=cols.map(([c])=>rows.filter(([,l])=>!n||recent.has(l[0])).reduce((a,[,l])=>a+(l[F[c]]??0),0));
+    const gp=recent.size||1;
+    return `<h3 class="ptitle">${pos}s vs ${esc(t)} <span class="pm">${rows.length} player games</span></h3>
+    <div class="scroll pfr"><table><thead><tr><th>Player</th><th>Wk</th><th>Tm</th>${cols.map(([,l])=>`<th>${l}</th>`).join('')}<th>PPR</th></tr></thead><tbody>
+    ${rows.map(([p,l])=>`<tr class="${n&&!recent.has(l[0])?'old':''}"><td><b>${esc(p.n)}</b></td><td>${l[0]}</td><td>${esc(p.tm)}</td>${cols.map(([c])=>`<td>${l[F[c]]??'–'}</td>`).join('')}<td><b>${r1(l[15])}</b></td></tr>`).join('')||`<tr><td colspan="${cols.length+4}" class="pm">No games logged.</td></tr>`}
+    <tr class="totrow"><td><b>${n?'Last '+n+' avg':'Season avg'}</b></td><td></td><td></td>${tot.map(v=>`<td><b>${r1(v/gp)}</b></td>`).join('')}<td><b>${r1(rows.filter(([,l])=>!n||recent.has(l[0])).reduce((a,[,l])=>a+l[15],0)/gp)}</b></td></tr></tbody></table></div>`};
+  $('dlog').innerHTML=`<div class="dhead"><div><h2>Player game logs vs ${esc(S.d.teams[t]||t)}</h2><p class="hint" style="margin:0">Every player who faced this defense, newest week first${opp?' · this week vs '+esc(S.d.teams[opp]||opp):''}.${n?' Faded rows are outside the last '+n+' games.':''}</p></div>
+   <select id="dteam" aria-label="Defense">${teams.map(x=>`<option value="${x}" ${x===t?'selected':''}>${esc(x)} · ${esc(S.d.teams[x]||'')} D</option>`).join('')}</select></div>
+   ${S.game!=null?`<div class="seg" id="dside" style="margin-bottom:10px">${[S.slate.games[S.game].a,S.slate.games[S.game].h].map(x=>`<button data-side="${x}" class="${x===t?'on':''}">${esc(x)} defense</button>`).join('')}</div>`:''}
+   ${order.map(tbl).join('')}`;
+  $('dteam').onchange=e=>{S.dTeam=e.target.value;dlog()};
+  document.querySelectorAll('#dside [data-side]').forEach(b=>b.onclick=()=>{S.dTeam=b.dataset.side;dlog()});
 }
 
 /* ---------- wager (multi-book) ---------- */
@@ -388,6 +412,7 @@ document.addEventListener('click',e=>{
   if(b.matches('tr[data-t]')){S.dTeam=b.dataset.t;document.querySelectorAll('tr[data-t]').forEach(x=>x.classList.toggle('sel',x===b));dlog();return $('dlog').scrollIntoView({behavior:'smooth',block:'start'})}
   if(b.matches('.row[data-p]')){const p=S.d.players.find(x=>x.n===b.dataset.p);if(p){pick(p,b.dataset.s,false);if(S.tab==='plays')plays();else document.querySelectorAll('#pl .row').forEach(r=>r.classList.toggle('sel',r===b));card();if(innerWidth<860)$('card').scrollIntoView({behavior:'smooth'})}}
 });
+$('game').onchange=e=>{S.game=e.target.value===''?null:+e.target.value;S.sel=null;if(S.game!=null){const g=S.slate.games[S.game];S.dTeam=g.h}shell()};
 $('slate').onchange=e=>{S.slate=S.d.slates.find(s=>s.id===e.target.value);S.game=null;S.sel=null;shell()};
 
 fetch('data.json').then(r=>r.json()).then(d=>{S.d=d;S.slate=d.slates[0];shell()}).catch(()=>{$('sub').textContent='Could not load data.json.'});
