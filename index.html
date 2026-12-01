@@ -134,6 +134,16 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--raise)}
 .pfr tr.old td{opacity:.45}
 .pfr tr.totrow td{background:var(--raise)!important;border-top:2px solid var(--line)}
 #dteam{min-width:0;max-width:100%}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.why{line-height:1.35;margin-top:2px}
+.psearch input{width:100%;font-size:17px;min-height:50px}
+.pchips{display:flex;flex-wrap:wrap;gap:6px}
+.row.pchip{display:inline-flex;gap:6px;margin:0;padding:8px 12px;border:1px solid var(--line);border-radius:99px;background:var(--raise);color:var(--ink);font:15px Barlow,sans-serif;box-shadow:none}
+.rchips{display:flex;flex-wrap:wrap;gap:6px}
+.pfr td.hl{color:var(--go);font-weight:700}
+#pview{margin-top:16px}
+#pview .card{order:0}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head><body>
@@ -210,8 +220,8 @@ function shell(){
   $('slate').innerHTML=S.d.slates.map(s=>`<option value="${esc(s.id)}">${esc(s.label)}</option>`).join('');
   $('slate').value=S.slate.id;
   $('win').innerHTML=WINS.map(w=>`<button data-w="${w}" class="${w===S.win?'on':''}">${w?'L'+w:'Season'}</button>`).join('');
-  const IC={plays:'<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',check:'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/><path d="M8.5 11h5"/>',def:'<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/>',slip:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'};
-  $('tabs').innerHTML=[['plays','Top plays'],['check','Checker'],['def','Defense'],['slip','Wager']].map(([k,n])=>`<button class="tab ${S.tab===k?'on':''}" data-t="${k}" aria-current="${S.tab===k?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${esc(n)}${k==='slip'&&S.slip.length?`<span class="badge">${S.slip.length}</span>`:''}</button>`).join('');
+  const IC={plays:'<path d="M4 18 9 12l4 3 7-9"/><path d="M15 6h5v5"/>',check:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',def:'<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/>',slip:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>'};
+  $('tabs').innerHTML=[['plays','Top plays'],['check','Player'],['def','Defense'],['slip','Wager']].map(([k,n])=>`<button class="tab ${S.tab===k?'on':''}" data-t="${k}" aria-current="${S.tab===k?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${esc(n)}${k==='slip'&&S.slip.length?`<span class="badge">${S.slip.length}</span>`:''}</button>`).join('');
   $('game').innerHTML=`<option value="">All games (${S.slate.games.length})</option>`+S.slate.games.map((g,i)=>`<option value="${i}">${esc(g.a)} @ ${esc(g.h)} · ${esc(g.t)}</option>`).join('');$('game').value=S.game==null?'':String(S.game);
   $('sub').textContent=`Stats thru ${S.d.thru}`;
   render();
@@ -220,8 +230,8 @@ function slateTeams(){const gs=S.game!=null?[S.slate.games[S.game]]:S.slate.game
 
 function render(){
   const m=$('main');
-  if(S.tab==='plays')return m.innerHTML=`<div class="grid"><div class="lists" id="lists"></div><div class="panel card sticky" id="card"></div></div>`,plays(),card();
-  if(S.tab==='check')return m.innerHTML=`<div class="grid"><div class="panel" id="plist"></div><div class="panel card sticky" id="card"></div></div>`,plist(),card();
+  if(S.tab==='plays')return m.innerHTML=`<div class="grid2" id="lists"></div>`,plays();
+  if(S.tab==='check')return playerTab();
   if(S.tab==='def')return defense();
   slip();
 }
@@ -240,29 +250,55 @@ function candidates(){
   }
   return out;
 }
+const ORD=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
+const RK=R=>R===1?'the most':R===32?'the fewest':R<=16?'the '+ORD(R)+' most':'the '+ORD(33-R)+' fewest';
+const UNIT={pyd:'pass yds',rshyd:'rush yds',rec:'catches',recyd:'rec yds',rr:'rush+rec yds',fp:'PPR pts',ptd:'pass TDs',rsh:'carries',td:'TDs'};
+function why(x){const r=x.pr,n=S.win,u=UNIT[x.st],pos=x.p.pos;
+  const form=n?`Last ${n}: ${r1(r.rc)} ${u}/game (season ${r1(r.ytd)})`:`Season: ${r1(r.ytd)} ${u}/game`;
+  const R=r.rank,soft=R<=10,tough=R>=23;
+  const m=`${esc(r.opp)} allows ${RK(R)} ${u} to ${pos}s${n?' lately':''}`;
+  return `${form} · <span class="${soft?'up':tough?'dn':''}">${m}</span>`}
 function plays(){
   PLAYS=candidates();
   const ov=[...PLAYS].sort((a,b)=>b.z-a.z).slice(0,12),un=[...PLAYS].sort((a,b)=>a.z-b.z).slice(0,8);
-  if(!S.sel&&ov[0])pick(ov[0].p,ov[0].st,false);
-  const list=(arr,kind)=>arr.map(x=>{const r=x.pr,tag=r.rank<=8?'cg':r.rank>=25?'cr':'cn';
-    return `<div class="row ${S.sel&&S.sel.p===x.p&&S.sel.st===x.st?'sel':''}" data-p="${esc(x.p.n)}" data-s="${x.st}">
-      <span class="tb">${esc(x.p.tm)}</span><div><div class="pn">${esc(x.p.n)} <span class="pm">${esc(x.p.pos)} · ${esc(x.p.tm)} vs ${esc(r.opp)}</span></div>
-      <div class="pm">${esc(STATS[x.st].n)} · L${S.win||'all'} ${r1(r.rc)} · season ${r1(r.ytd)} ${r.trend>.12?'<span class="up">▲ trending up</span>':r.trend<-.12?'<span class="dn">▼ cooling</span>':''}</div></div>
-      <span class="chipc ${tag}">${r.rank? '#'+r.rank+' D':'–'}</span>
-      <div class="num ${kind==='o'?'up':'dn'}">${r1(r.proj)}</div></div>`}).join('')||'<div class="empty">No qualifying players on this slate.</div>';
-  $('lists').innerHTML=`<div class="panel"><h2>Best overs</h2><p class="hint">Recent form and a soft defense both point up. Big number = projection; chip = how much that defense allows (#1 = most).</p>${list(ov,'o')}</div>
-  <div class="panel"><h2>Best unders</h2><p class="hint">Tough matchup or a player cooling off.</p>${list(un,'u')}</div>`;
+  const list=(arr,kind)=>arr.map(x=>`<div class="row" data-p="${esc(x.p.n)}" data-s="${x.st}" data-go="1">
+      <span class="tb">${esc(x.p.tm)}</span><div><div class="pn">${esc(x.p.n)} <span class="pm">${esc(x.p.pos)} vs ${esc(x.pr.opp)} · ${esc(STATS[x.st].n)}</span></div>
+      <div class="pm why">${why(x)}</div></div><span></span>
+      <div class="num ${kind==='o'?'up':'dn'}">${r1(x.pr.proj)}<div class="pm" style="font:12px Barlow">proj</div></div></div>`).join('')||'<div class="empty">No qualifying players on this slate.</div>';
+  $('lists').innerHTML=`<div class="panel"><h2>Best overs</h2><p class="hint">Hot lately and facing a defense that gives up a lot to his position. Tap a player to check it against your book's line.</p>${list(ov,'o')}</div>
+  <div class="panel"><h2>Best unders</h2><p class="hint">Cooling off, a tough defense, or both.</p>${list(un,'u')}</div>`;
 }
 
-/* ---------- player list for checker ---------- */
-function plist(){
-  const teams=slateTeams();const ps=S.d.players.filter(p=>teams.has(p.tm)&&p.logs.length>=2).sort((a,b)=>mean(b.logs.map(l=>l[15]))-mean(a.logs.map(l=>l[15])));
-  $('plist').innerHTML=`<h2>Players on this slate</h2><p class="hint">Tap anyone, then type the book's line on the right.</p>
-  <input id="q" placeholder="Search player or team" style="width:100%;margin-bottom:8px">
-  <div id="pl">${ps.map(p=>{const st=p.pos==='QB'?'pyd':p.pos==='RB'?'rshyd':'recyd';return `<div class="row ${S.sel&&S.sel.p===p?'sel':''}" data-p="${esc(p.n)}" data-s="${st}" data-q="${esc((p.n+' '+p.tm).toLowerCase())}">
-    <span class="tb">${esc(p.tm)}</span><div><div class="pn">${esc(p.n)}</div><div class="pm">${esc(p.pos)} · ${esc(p.tm)} vs ${esc(oppOf(p.tm))} · ${p.logs.length} games</div></div>
-    <span class="chipc cn">${esc(p.pos)}</span><div class="num" style="font-size:20px">${r1(mean(lastN(p.logs,4).map(l=>l[15])))}<div class="pm" style="font:12px Barlow">fp L4</div></div></div>`}).join('')}</div>`;
-  $('q').oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('#pl .row').forEach(r=>r.hidden=!r.dataset.q.includes(q))};
+/* ---------- player tab ---------- */
+const mainStat=p=>p.pos==='QB'?'pyd':p.pos==='RB'?'rshyd':'recyd';
+function playerTab(){
+  const teams=slateTeams();
+  const top=S.d.players.filter(p=>teams.has(p.tm)&&p.logs.length>=3).sort((a,b)=>mean(lastN(b.logs,4).map(l=>l[15]))-mean(lastN(a.logs,4).map(l=>l[15]))).slice(0,16);
+  $('main').innerHTML=`<div class="panel psearch"><input id="q" type="search" placeholder="Search any player" autocomplete="off" value="${esc(S.q||'')}"><div id="qres"></div>
+   ${S.sel?'':`<p class="hint" style="margin:12px 0 8px">Top fantasy scorers on this slate, last 4 games</p><div class="pchips">${top.map(p=>`<button class="row pchip" data-p="${esc(p.n)}" data-s="${mainStat(p)}"><b>${esc(p.n)}</b> <span class="pm">${esc(p.pos)} · ${esc(p.tm)}</span></button>`).join('')}</div>`}</div>
+   <div id="pview"></div>`;
+  const q=$('q'),res=$('qres');
+  const find=()=>{const t=q.value.trim().toLowerCase();S.q=q.value;if(t.length<2){res.innerHTML='';return}
+    const hits=S.d.players.filter(p=>(p.n+' '+p.tm).toLowerCase().includes(t)).sort((a,b)=>(teams.has(b.tm)-teams.has(a.tm))||b.logs.length-a.logs.length).slice(0,8);
+    res.innerHTML=hits.map(p=>`<div class="row" data-p="${esc(p.n)}" data-s="${mainStat(p)}"><span class="tb">${esc(p.tm)}</span><div><div class="pn">${esc(p.n)}</div><div class="pm">${esc(p.pos)} · ${p.logs.length} games${oppOf(p.tm)?' · vs '+esc(oppOf(p.tm))+' this week':''}</div></div><span></span><span></span></div>`).join('')||'<div class="pm" style="padding:10px">No player found.</div>'};
+  q.oninput=find;find();
+  if(S.sel)playerView();
+}
+function playerView(){
+  const {p}=S.sel,opp=oppOf(p.tm),g=S.slate.games.find(g=>g.a===p.tm||g.h===p.tm);
+  const stats=Object.keys(STATS).filter(k=>STATS[k].pos.includes(p.pos)&&k!=='td');
+  const rankChips=stats.filter(k=>k!=='fp'&&k!=='rr').map(k=>{const R=opp?rank(opp,p.pos,k,S.win||0):0;return R?`<span class="chipc ${R<=10?'cg':R>=23?'cr':'cn'}">${esc(STATS[k].n)}: ${RK(R).replace('the ','')}</span>`:''}).join('');
+  const W=[3,4,6,0];
+  const avgRows=stats.map(k=>`<tr><td>${esc(STATS[k].n)}</td>${W.map(n=>`<td class="${(S.win||0)===n?'hl':''}">${r1(mean(lastN(p.logs,n||99).map(l=>val(l,k))))}</td>`).join('')}</tr>`).join('');
+  const LC={QB:[['pyd','Pass yd'],['ptd','TD'],['int','Int'],['rsh','Rush'],['rshyd','Rush yd'],['rshtd','Rush TD']],RB:[['rsh','Rush'],['rshyd','Rush yd'],['rshtd','Rush TD'],['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD']],WR:[['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD'],['rshyd','Rush yd']],TE:[['targ','Tgt'],['rec','Rec'],['recyd','Rec yd'],['rectd','Rec TD']]}[p.pos];
+  $('pview').innerHTML=`<div class="grid">
+   <div class="lists"><div class="panel"><h3 class="ptitle" style="margin-top:0">${esc(p.n)}</h3><div class="pm">${esc(p.pos)} · ${esc(S.d.teams[p.tm]||p.tm)}${opp?` · this week ${g&&g.h===p.tm?'vs':'@'} ${esc(S.d.teams[opp]||opp)}, ${esc(g.t)}`:' · not on this slate'}</div>
+     ${opp?`<p class="hint" style="margin:12px 0 6px">${esc(opp)} defense vs ${esc(p.pos)}s${S.win?', last '+S.win+' games':''} (green = soft)</p><div class="rchips">${rankChips}</div>`:''}
+     <h3 class="ptitle">Averages</h3><div class="scroll pfr"><table><thead><tr><th>Per game</th><th>L3</th><th>L4</th><th>L6</th><th>Season</th></tr></thead><tbody>${avgRows}</tbody></table></div></div>
+    <div class="panel"><h3 class="ptitle" style="margin-top:0">Game log</h3><div class="scroll pfr"><table><thead><tr><th>Wk</th><th>Opp</th>${LC.map(([,l])=>`<th>${l}</th>`).join('')}<th>PPR</th></tr></thead><tbody>
+     ${[...p.logs].reverse().map(l=>`<tr><td>${l[0]}</td><td>${l[2]===0?'@':''}${esc(l[1])}</td>${LC.map(([c])=>`<td>${l[F[c]]??'–'}</td>`).join('')}<td><b>${r1(l[15])}</b></td></tr>`).join('')}</tbody></table></div></div></div>
+   <div class="panel card sticky" id="card"></div></div>`;
+  card();
 }
 
 /* ---------- prop card (the picture) ---------- */
@@ -273,15 +309,15 @@ function card(){
   const line=S.line,po=pr?pOver(pr.proj,pr.s,line):null,n=S.win||0;
   const [h5,t5]=hitRate(p,st,line,n||p.logs.length),[hs,ts]=hitRate(p,st,line,0);
   const lean=po==null?null:po>=.5?'OVER':'UNDER',conf=po==null?0:Math.abs(po-.5);
-  c.innerHTML=`<h3>${esc(p.n)}</h3><div class="pm">${esc(p.pos)} · ${esc(S.d.teams[p.tm]||p.tm)} vs ${esc(S.d.teams[pr?.opp]||pr?.opp||'–')}</div>
+  c.innerHTML=`<h2>Check a line</h2><p class="hint" style="margin:0">Pick the prop and type the line your book shows.</p>
   <div class="form"><div class="pick"><label for="st">Prop</label><select id="st">${stats.map(k=>`<option value="${k}" ${k===st?'selected':''}>${esc(STATS[k].n)}</option>`).join('')}</select></div>
   <div><label for="ln">Book line</label><input id="ln" type="number" inputmode="decimal" step=".5" value="${line}"></div>
   <div><label>&nbsp;</label><button class="btn" id="add" style="width:100%">Add</button></div></div>
   <div class="fig" id="fig"></div>
   <div class="kpis">
    <div class="kpi"><b>${r1(pr?.proj)}</b><span>Projection</span></div>
-   <div class="kpi"><b>${h5}/${t5}</b><span>Hit ${n?'last '+n:'season'}</span></div>
-   <div class="kpi"><b>${hs}/${ts}</b><span>Hit season</span></div>
+   <div class="kpi"><b>${h5}/${t5}</b><span>Went over, ${n?'last '+n:'season'}</span></div>
+   <div class="kpi"><b>${hs}/${ts}</b><span>Went over, season</span></div>
    <div class="kpi"><b>${pr?.rank?'#'+pr.rank:'–'}</b><span>${esc(pr?.opp||'')} D allows (of 32)</span></div>
   </div>
   <div class="verdict" style="background:color-mix(in srgb,var(${lean==='OVER'?'--go':'--no'}) 14%,transparent)">
@@ -298,8 +334,8 @@ function card(){
       if(bw>22||i%2===0)s+=`<text x="${x+w/2}" y="${H-mb+14}" text-anchor="middle">${esc(l[1])}</text><text x="${x+w/2}" y="${H-mb+28}" text-anchor="middle" font-size="11">W${l[0]}</text>`});
     s+=`<line x1="${ml}" x2="${W}" y1="${ly}" y2="${ly}" stroke="var(--gold)" stroke-width="2.5" stroke-dasharray="6 4"/><text x="${ml+2}" y="${ly-6}" style="fill:var(--gold);font-weight:600">line ${line}</text></svg>`;fig.innerHTML=s};
   draw();new ResizeObserver(draw).observe(fig);
-  $('st').onchange=e=>pick(p,e.target.value);
-  $('ln').onchange=e=>{const v=parseFloat(e.target.value);if(!isNaN(v)){S.line=v;render()}};
+  $('st').onchange=e=>{pick(p,e.target.value,false);card()};
+  $('ln').onchange=e=>{const v=parseFloat(e.target.value);if(!isNaN(v)){S.line=v;card()}};
   $('add').onclick=()=>{S.slip.push({n:p.n,pos:p.pos,st,line,side:lean||'OVER',odds:{}});S.over={};saveB();save();$('add').textContent='Added';setTimeout(shell,500)};
 }
 
@@ -410,7 +446,7 @@ document.addEventListener('click',e=>{
   if(b.closest('#dmode')){S.dMode=b.dataset.m;return defense()}
   if(b.closest('#dpos')){S.dSort.pos=b.dataset.p;S.dSort.key='fp';return defense()}
   if(b.matches('tr[data-t]')){S.dTeam=b.dataset.t;document.querySelectorAll('tr[data-t]').forEach(x=>x.classList.toggle('sel',x===b));dlog();return $('dlog').scrollIntoView({behavior:'smooth',block:'start'})}
-  if(b.matches('.row[data-p]')){const p=S.d.players.find(x=>x.n===b.dataset.p);if(p){pick(p,b.dataset.s,false);if(S.tab==='plays')plays();else document.querySelectorAll('#pl .row').forEach(r=>r.classList.toggle('sel',r===b));card();if(innerWidth<860)$('card').scrollIntoView({behavior:'smooth'})}}
+  if(b.matches('.row[data-p]')){const p=S.d.players.find(x=>x.n===b.dataset.p);if(p){pick(p,b.dataset.s,false);S.q='';S.tab='check';shell();scrollTo(0,0)}}
 });
 $('game').onchange=e=>{S.game=e.target.value===''?null:+e.target.value;S.sel=null;if(S.game!=null){const g=S.slate.games[S.game];S.dTeam=g.h}shell()};
 $('slate').onchange=e=>{S.slate=S.d.slates.find(s=>s.id===e.target.value);S.game=null;S.sel=null;shell()};
