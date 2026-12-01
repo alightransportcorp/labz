@@ -24,12 +24,15 @@
 :root{color-scheme:dark;--bg:#07110c;--panel:#0f1c15;--raise:#16271e;--line:rgba(214,240,224,.09);--ink:#eef5ef;--mute:#8da394;--go:#3ee08a;--no:#ff6b5e;--gold:#f5c451;--chip:#18291f}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none}
-body{overscroll-behavior:none}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{display:flex;flex-direction:column;height:100dvh}
+#scroller{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-x pan-y}
+.appbar{flex:none}
 button,a,input,select,summary,label{touch-action:manipulation}
 body{background:radial-gradient(1200px 500px at 50% -200px,rgba(62,224,138,.13),transparent 70%),var(--bg);color:var(--ink);font:15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0;min-height:100svh;-webkit-tap-highlight-color:transparent}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 h1,h2,h3,.num,.big{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em}
-.appbar{position:sticky;top:0;z-index:9;padding-top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line)}
+.appbar{position:relative;z-index:9;padding-top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line)}
 .appbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
 .brand{display:flex;align-items:center;gap:10px}
 .logo{width:46px;height:46px;border-radius:12px;display:block;flex:none;filter:drop-shadow(0 0 8px rgba(62,224,138,.35))}
@@ -47,17 +50,17 @@ select:focus,input:focus{border-color:var(--go)}
 .games{display:flex;gap:6px;flex:none}
 .games button{font:600 13px Barlow,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:0 13px;cursor:pointer;min-height:38px;white-space:nowrap}
 .games button.on{background:color-mix(in srgb,var(--go) 16%,transparent);border-color:color-mix(in srgb,var(--go) 55%,transparent);color:var(--go)}
-nav{position:fixed;left:0;right:0;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:10;width:min(460px,calc(100% - 24px));border-radius:24px;background:#14241b;border:1px solid rgba(214,240,224,.12);box-shadow:0 12px 32px rgba(0,0,0,.45);padding:6px}
+nav{position:relative;flex:none;margin:0 auto calc(10px + env(safe-area-inset-bottom,0px));z-index:10;width:min(460px,calc(100% - 24px));border-radius:24px;background:#14241b;border:1px solid rgba(214,240,224,.12);box-shadow:0 12px 32px rgba(0,0,0,.45);padding:6px}
 nav .bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
 .tab{position:relative;-webkit-user-select:none;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11.5px Barlow,sans-serif;border:0;background:none;color:var(--mute);min-height:54px;border-radius:18px;cursor:pointer;white-space:nowrap;}
 .tab svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tab:hover{color:var(--ink)}
 .tab.on{color:var(--go);background:color-mix(in srgb,var(--go) 15%,transparent)}
 .badge{position:absolute;top:6px;left:calc(50% + 7px);background:var(--no);color:#fff;font-size:11px;line-height:17px;min-width:17px;padding:0 5px;border-radius:99px;box-shadow:0 0 0 2px #14241b}
-main{padding-block:14px calc(110px + env(safe-area-inset-bottom,0px))}
+main{padding-block:14px 24px}
 .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px}
-.sticky{position:sticky;top:76px}
+.sticky{position:sticky;top:12px}
 h2{font-size:24px;margin:0 0 2px;font-weight:700}
 .hint{color:var(--mute);font-size:13px;margin:0 0 12px}
 .row{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px;margin-inline:-6px;border-radius:14px;cursor:pointer;transition:background .15s}
@@ -156,9 +159,11 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--raise)}
   <div><h1>Labz</h1><div class="sub" id="sub">Loading data…</div></div></div>
   <div class="seg" id="win" role="group" aria-label="Recent window"></div>
 </div></header>
+<div id="scroller">
 <div class="wrap strip"><select id="slate" aria-label="Slate"></select><select id="game" aria-label="Matchup"></select></div>
-<nav aria-label="Sections"><div class="bar" id="tabs"></div></nav>
 <main class="wrap" id="main"></main>
+</div>
+<nav aria-label="Sections"><div class="bar" id="tabs"></div></nav>
 
 <script>
 ['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}));
@@ -447,13 +452,13 @@ function slip(){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-w],[data-t],[data-g],.row[data-p],th[data-k],#dpos [data-p],#dmode [data-m],tr[data-t]');if(!b)return;
   if(b.dataset.w!=null){S.win=+b.dataset.w;for(const k in defCache)delete defCache[k];return shell()}
-  if(b.classList.contains('tab')){S.tab=b.dataset.t;shell();return scrollTo(0,0)}
+  if(b.classList.contains('tab')){S.tab=b.dataset.t;shell();$('scroller').scrollTop=0;return}
   if(b.dataset.g!=null&&b.closest('#games')){S.game=b.dataset.g===''?null:+b.dataset.g;S.sel=null;return shell()}
   if(b.matches('th[data-k]')){S.dSort.dir=S.dSort.key===b.dataset.k?-S.dSort.dir:-1;S.dSort.key=b.dataset.k;return defense()}
   if(b.closest('#dmode')){S.dMode=b.dataset.m;return defense()}
   if(b.closest('#dpos')){S.dSort.pos=b.dataset.p;S.dSort.key='fp';return defense()}
   if(b.matches('tr[data-t]')){S.dTeam=b.dataset.t;document.querySelectorAll('tr[data-t]').forEach(x=>x.classList.toggle('sel',x===b));dlog();return $('dlog').scrollIntoView({behavior:'smooth',block:'start'})}
-  if(b.matches('.row[data-p]')){const p=S.d.players.find(x=>x.n===b.dataset.p);if(p){pick(p,b.dataset.s,false);S.q='';S.tab='check';shell();scrollTo(0,0)}}
+  if(b.matches('.row[data-p]')){const p=S.d.players.find(x=>x.n===b.dataset.p);if(p){pick(p,b.dataset.s,false);S.q='';S.tab='check';shell();$('scroller').scrollTop=0}}
 });
 $('game').onchange=e=>{S.game=e.target.value===''?null:+e.target.value;S.sel=null;if(S.game!=null){const g=S.slate.games[S.game];S.dTeam=g.h}shell()};
 $('slate').onchange=e=>{S.slate=S.d.slates.find(s=>s.id===e.target.value);S.game=null;S.sel=null;shell()};
