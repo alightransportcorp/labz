@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "thru": "Week 12 Monday games",
  "slates": [
   {
@@ -88,6 +88,11 @@
      "t": "Thu 8:15 PM"
     },
     {
+     "a": "KC",
+     "h": "CIN",
+     "t": "Sun 1:00 PM"
+    },
+    {
      "a": "ATL",
      "h": "CLE",
      "t": "Sun 1:00 PM"
@@ -131,11 +136,6 @@
      "a": "LAC",
      "h": "LV",
      "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "KC",
-     "h": "CIN",
-     "t": "Sun 4:25 PM"
     },
     {
      "a": "LAR",
