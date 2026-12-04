@@ -12,6 +12,7 @@ QB|Patrick Mahomes II|9|NYJ|242-2-0|2-8-0
 QB|Patrick Mahomes II|10|ATL|348-5-0|2-15-0
 QB|Patrick Mahomes II|11|ARI|324-3-0|0-0-0
 QB|Patrick Mahomes II|12|BUF|174-0-0|3-2-0
+QB|Patrick Mahomes II|13|LAR|315-0-2|5-26-0
 RB|Nate Carter|10|ATL|2-6-0|0-0-0
 RB|Nate Carter|11|ARI|1-3-0|0-0-0
 RB|Emmett Johnson|1|DEN|8-24-0|2-44-0
@@ -25,6 +26,7 @@ RB|Emmett Johnson|9|NYJ|6-34-1|0-0-0
 RB|Emmett Johnson|10|ATL|22-101-0|6-70-2
 RB|Emmett Johnson|11|ARI|23-105-1|4-38-0
 RB|Emmett Johnson|12|BUF|17-72-1|4-24-0
+RB|Emmett Johnson|13|LAR|1--2-0|3-32-0
 RB|Jaydn Ott|9|NYJ|3-19-0|0-0-0
 RB|Jaydn Ott|11|ARI|5-12-0|0-0-0
 RB|Brashard Smith|3|MIA|0-0-0|1-4-0
@@ -36,18 +38,21 @@ RB|Ken Walker III|6|LAC|19-128-2|2-11-0
 RB|Ken Walker III|7|SEA|14-36-0|4-21-0
 RB|Ken Walker III|8|DEN|21-69-0|4-15-0
 RB|Ken Walker III|9|NYJ|18-102-1|4-41-2
+RB|Ken Walker III|13|LAR|20-60-1|3-40-0
 WR|Cyrus Allen|6|LAC|0-0-0|2-27-0
 WR|Cyrus Allen|7|SEA|0-0-0|1-18-0
 WR|Cyrus Allen|8|DEN|0-0-0|2-20-0
 WR|Cyrus Allen|10|ATL|0-0-0|2-44-1
 WR|Cyrus Allen|11|ARI|0-0-0|2-41-0
 WR|Cyrus Allen|12|BUF|0-0-0|1-19-0
+WR|Cyrus Allen|13|LAR|0-0-0|2-15-0
 WR|Andrew Armstrong|6|LAC|0-0-0|1-13-0
 WR|Andrew Armstrong|7|SEA|0-0-0|1-3-0
 WR|Andrew Armstrong|10|ATL|0-0-0|1-43-1
 WR|Josh Downs|10|ATL|0-0-0|4-53-1
 WR|Josh Downs|11|ARI|0-0-0|4-59-0
 WR|Josh Downs|12|BUF|0-0-0|1-13-0
+WR|Josh Downs|13|LAR|0-0-0|8-86-0
 WR|Rashee Rice|1|DEN|0-0-0|2-19-1
 WR|Rashee Rice|2|IND|0-0-0|4-83-0
 WR|Rashee Rice|3|MIA|0-0-0|7-88-0
@@ -56,6 +61,7 @@ WR|Rashee Rice|9|NYJ|0-0-0|5-49-0
 WR|Rashee Rice|10|ATL|0-0-0|5-82-0
 WR|Rashee Rice|11|ARI|0-0-0|6-53-0
 WR|Rashee Rice|12|BUF|0-0-0|2-19-0
+WR|Rashee Rice|13|LAR|0-0-0|4-52-0
 WR|Jalen Royals|2|IND|0-0-0|2-6-1
 WR|Jalen Royals|3|MIA|0-0-0|1-11-0
 WR|Jalen Royals|6|LAC|0-0-0|2-24-0
@@ -75,6 +81,7 @@ WR|Xavier Worthy|7|SEA|0-0-0|3-11-0
 WR|Xavier Worthy|8|DEN|0-0-0|3-13-0
 WR|Xavier Worthy|9|NYJ|0-0-0|6-48-0
 WR|Xavier Worthy|11|ARI|0-0-0|2-38-1
+WR|Xavier Worthy|13|LAR|0-0-0|3-55-0
 TE|Jake Briningstool|1|DEN|1-9-0|
 TE|Jake Briningstool|8|DEN|1-6-0|
 TE|Jake Briningstool|9|NYJ|1-3-0|
@@ -89,6 +96,7 @@ TE|Noah Gray|9|NYJ|1-11-0|
 TE|Noah Gray|10|ATL|1-6-0|
 TE|Noah Gray|11|ARI|3-21-0|
 TE|Noah Gray|12|BUF|3-23-0|
+TE|Noah Gray|13|LAR|2-21-0|
 TE|Travis Kelce|1|DEN|3-71-0|
 TE|Travis Kelce|2|IND|9-101-1|
 TE|Travis Kelce|3|MIA|2-59-1|
@@ -100,3 +108,4 @@ TE|Travis Kelce|9|NYJ|4-72-0|
 TE|Travis Kelce|10|ATL|2-30-0|
 TE|Travis Kelce|11|ARI|6-74-2|
 TE|Travis Kelce|12|BUF|4-71-0|
+TE|Travis Kelce|13|LAR|3-14-0|

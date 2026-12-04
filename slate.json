@@ -1,16 +1,11 @@
 {
- "built": "2026-12-03",
- "thru": "Week 12 Monday games",
+ "built": "2026-12-04",
+ "thru": "Week 13 Thursday games",
  "slates": [
   {
-   "id": "w13-1203",
-   "label": "Week 13 \u00b7 Dec 3\u20137",
+   "id": "w13-1206",
+   "label": "Week 13 \u00b7 Dec 6\u20137",
    "games": [
-    {
-     "a": "KC",
-     "h": "LAR",
-     "t": "Thu 8:15 PM"
-    },
     {
      "a": "DET",
      "h": "ATL",
