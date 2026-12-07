@@ -1,3 +1,4 @@
+QB|Spencer Rattler|13|GB|114-2-1|4-25-0
 QB|Tyler Shough|1|DET|410-3-2|4-8-0
 QB|Tyler Shough|2|BAL|252-1-0|9-23-1
 QB|Tyler Shough|3|LV|255-4-1|1-36-0
@@ -19,12 +20,14 @@ RB|CJ Donaldson|11|CHI|1-5-0|4-12-0
 RB|Audric Estimé|9|CLE|15-72-1|1-5-0
 RB|Audric Estimé|10|CAR|7-6-0|1-5-0
 RB|Audric Estimé|12|CIN|6-21-0|0-0-0
+RB|Audric Estimé|13|GB|19-106-0|0-0-0
 RB|Travis Etienne Jr.|1|DET|9-46-0|7-32-0
 RB|Travis Etienne Jr.|2|BAL|8-25-0|2-6-0
 RB|Travis Etienne Jr.|3|LV|13-57-0|2-13-0
 RB|Travis Etienne Jr.|10|CAR|8-14-0|3-20-0
 RB|Travis Etienne Jr.|11|CHI|14-76-0|0-0-0
 RB|Travis Etienne Jr.|12|CIN|15-47-0|5-22-0
+RB|Travis Etienne Jr.|13|GB|17-118-0|1-6-0
 RB|Alvin Kamara|2|BAL|9-15-0|5-7-0
 RB|Alvin Kamara|3|LV|9-36-0|1-5-0
 RB|Alvin Kamara|4|ATL|7-23-2|5-35-0
@@ -35,6 +38,7 @@ RB|Alvin Kamara|9|CLE|6-32-0|3-17-0
 RB|Alvin Kamara|10|CAR|2-4-1|3-10-1
 RB|Alvin Kamara|11|CHI|1-1-0|1-1-1
 RB|Alvin Kamara|12|CIN|0-0-0|1-13-0
+RB|Alvin Kamara|13|GB|1--3-0|1-8-0
 RB|Kendre Miller|1|DET|9-30-1|0-0-0
 RB|Kendre Miller|3|LV|4-14-0|2-5-0
 RB|Kendre Miller|4|ATL|6-9-0|2-10-0
@@ -66,10 +70,12 @@ WR|Chris Olave|9|CLE|0-0-0|7-98-0
 WR|Chris Olave|10|CAR|0-0-0|3-30-0
 WR|Chris Olave|11|CHI|0-0-0|9-102-0
 WR|Chris Olave|12|CIN|0-0-0|7-129-0
+WR|Chris Olave|13|GB|0-0-0|1-9-0
 WR|Jordyn Tyson|9|CLE|0-0-0|4-30-0
 WR|Jordyn Tyson|10|CAR|0-0-0|11-80-0
 WR|Jordyn Tyson|11|CHI|1-4-0|1-6-0
 WR|Jordyn Tyson|12|CIN|0-0-0|3-38-0
+WR|Jordyn Tyson|13|GB|0-0-0|2-38-0
 WR|Devaughn Vele|1|DET|0-0-0|7-69-1
 WR|Devaughn Vele|2|BAL|0-0-0|5-64-0
 WR|Devaughn Vele|3|LV|0-0-0|3-39-0
@@ -81,6 +87,7 @@ WR|Devaughn Vele|9|CLE|0-0-0|2-17-0
 WR|Devaughn Vele|10|CAR|0-0-0|2-14-0
 WR|Devaughn Vele|11|CHI|0-0-0|7-76-0
 WR|Devaughn Vele|12|CIN|0-0-0|3-27-1
+WR|Devaughn Vele|13|GB|0-0-0|3-30-1
 TE|Oscar Delp|2|BAL|1-8-0|
 TE|Oscar Delp|6|NYG|2-10-0|
 TE|Oscar Delp|7|PIT|1-2-0|
@@ -92,6 +99,7 @@ TE|Noah Fant|7|PIT|2-11-0|
 TE|Noah Fant|9|CLE|1-12-0|
 TE|Noah Fant|11|CHI|2-19-0|
 TE|Noah Fant|12|CIN|1-9-0|
+TE|Noah Fant|13|GB|3-20-1|
 TE|Juwan Johnson|1|DET|3-54-1|
 TE|Juwan Johnson|2|BAL|4-66-0|
 TE|Juwan Johnson|3|LV|8-53-2|
@@ -100,3 +108,4 @@ TE|Juwan Johnson|5|MIN|4-16-0|
 TE|Juwan Johnson|7|PIT|1-7-0|
 TE|Juwan Johnson|9|CLE|2-34-1|
 TE|Juwan Johnson|10|CAR|2-28-0|
+TE|Juwan Johnson|13|GB|1-3-0|

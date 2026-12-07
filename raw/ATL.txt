@@ -11,6 +11,7 @@ QB|Joe Burrow|9|v CIN|24,29,271,3,0,3,7,1
 QB|Justin Fields|10|v KC|0,0,0,0,0,1,0,0
 QB|Patrick Mahomes|10|v KC|22,35,348,5,0,2,15,0
 QB|Kirk Cousins|12|@ MIN|19,29,186,1,1,5,-2,0
+QB|Jared Goff|13|v DET|19,29,258,1,0,6,10,0
 RB|Rico Dowdle|1|@ PIT|8,15,0,5,2,6,0
 RB|Jaylen Warren|1|@ PIT|10,46,0,6,5,27,0
 RB|Jonathon Brooks|2|v CAR|5,16,0,1,1,-5,0
@@ -38,6 +39,8 @@ RB|Nate Carter|10|v KC|2,6,0,0,0,0,0
 RB|Emmett Johnson|10|v KC|22,101,0,7,6,70,2
 RB|Aaron Jones Sr.|12|@ MIN|9,40,1,3,3,10,0
 RB|Jordan Mason|12|@ MIN|12,58,1,1,1,7,0
+RB|Jahmyr Gibbs|13|v DET|17,34,1,5,5,91,0
+RB|Sione Vaki|13|v DET|9,50,0,1,1,4,0
 WR|DK Metcalf|1|@ PIT|0,0,0,10,4,40,0
 WR|Michael Pittman Jr.|1|@ PIT|0,0,0,3,3,58,0
 WR|Roman Wilson|1|@ PIT|0,0,0,6,3,26,0
@@ -78,6 +81,9 @@ WR|Tai Felton|12|@ MIN|1,11,0,1,0,0,0
 WR|Justin Jefferson|12|@ MIN|0,0,0,13,8,74,0
 WR|Jauan Jennings|12|@ MIN|0,0,0,1,1,10,0
 WR|Myles Price|12|@ MIN|0,0,0,2,0,0,0
+WR|Amon-Ra St. Brown|13|v DET|0,0,0,9,6,61,0
+WR|Isaac TeSlaa|13|v DET|0,0,0,1,1,38,1
+WR|Jameson Williams|13|v DET|1,-4,0,2,1,28,0
 TE|Pat Freiermuth|1|@ PIT|5,5,46,1
 TE|Darnell Washington|1|@ PIT|2,2,18,0
 TE|Mitchell Evans|2|v CAR|1,1,13,0
@@ -100,3 +106,6 @@ TE|Noah Gray|10|v KC|3,1,6,0
 TE|Travis Kelce|10|v KC|2,2,30,0
 TE|T.J. Hockenson|12|@ MIN|6,5,73,1
 TE|Ben Yurosek|12|@ MIN|1,1,12,0
+TE|Tyler Conklin|13|v DET|1,1,11,0
+TE|Sam LaPorta|13|v DET|7,3,23,0
+TE|Brock Wright|13|v DET|1,1,2,0

@@ -9,6 +9,7 @@ QB|Cam Ward|8|CIN|304-2-0|7-41-0
 QB|Cam Ward|10|JAX|231-2-1|3-39-0
 QB|Cam Ward|11|DAL|248-2-0|2-3-1
 QB|Cam Ward|12|JAX|253-1-0|7-43-1
+QB|Cam Ward|13|WAS|285-2-0|6-7-1
 RB|Michael Carter|7|CLE|3-7-0|1-7-0
 RB|Michael Carter|11|DAL|4-9-0|1-2-0
 RB|Kalel Mullings|5|HOU|1-3-0|0-0-0
@@ -23,9 +24,11 @@ RB|Tony Pollard|8|CIN|21-117-2|3-20-0
 RB|Tony Pollard|10|JAX|9-33-0|8-66-1
 RB|Tony Pollard|11|DAL|21-110-0|0-0-0
 RB|Tony Pollard|12|JAX|20-75-0|5-17-0
+RB|Tony Pollard|13|WAS|37-105-0|1-2-0
 RB|Nicholas Singleton|2|PHI|4-10-0|0-0-0
 RB|Nicholas Singleton|4|BAL|3-2-0|0-0-0
 RB|Nicholas Singleton|12|JAX|1-3-0|0-0-0
+RB|Nicholas Singleton|13|WAS|1-4-0|0-0-0
 RB|Tyjae Spears|1|NYJ|3-12-0|2-12-0
 RB|Tyjae Spears|2|PHI|7-41-0|2-29-0
 RB|Tyjae Spears|3|NYG|3-5-0|0-0-0
@@ -44,6 +47,7 @@ WR|Elic Ayomanor|8|CIN|0-0-0|3-34-0
 WR|Elic Ayomanor|10|JAX|0-0-0|5-79-0
 WR|Elic Ayomanor|11|DAL|0-0-0|3-27-0
 WR|Elic Ayomanor|12|JAX|0-0-0|2-28-1
+WR|Elic Ayomanor|13|WAS|0-0-0|2-24-1
 WR|Chimere Dike|1|NYJ|0-0-0|1-7-0
 WR|Chimere Dike|3|NYG|0-0-0|1-3-0
 WR|Chimere Dike|4|BAL|0-0-0|1-15-0
@@ -55,6 +59,7 @@ WR|Chimere Dike|12|JAX|1-2-0|6-27-0
 WR|Xavier Restrepo|10|JAX|0-0-0|3-31-0
 WR|Xavier Restrepo|11|DAL|0-0-0|1-5-0
 WR|Xavier Restrepo|12|JAX|0-0-0|1-7-0
+WR|Xavier Restrepo|13|WAS|0-0-0|7-49-0
 WR|Calvin Ridley|2|PHI|0-0-0|2-35-0
 WR|Calvin Ridley|4|BAL|0-0-0|1-13-0
 WR|Calvin Ridley|5|HOU|0-0-0|2-33-0
@@ -79,6 +84,7 @@ WR|Carnell Tate|6|IND|0-0-0|6-70-1
 WR|Carnell Tate|7|CLE|0-0-0|5-69-0
 WR|Carnell Tate|11|DAL|0-0-0|2-58-1
 WR|Carnell Tate|12|JAX|0-0-0|8-141-0
+WR|Carnell Tate|13|WAS|0-0-0|6-187-1
 TE|Daniel Bellinger|1|NYJ|1-7-0|
 TE|Daniel Bellinger|3|NYG|2-16-0|
 TE|Daniel Bellinger|4|BAL|1-2-0|
@@ -88,6 +94,7 @@ TE|Daniel Bellinger|8|CIN|3-36-0|
 TE|Daniel Bellinger|10|JAX|2-6-1|
 TE|Daniel Bellinger|11|DAL|1-5-0|
 TE|Daniel Bellinger|12|JAX|1--1-0|
+TE|Daniel Bellinger|13|WAS|3-23-0|
 TE|Gunnar Helm|1|NYJ|4-28-0|
 TE|Gunnar Helm|2|PHI|2-13-0|
 TE|Gunnar Helm|3|NYG|2-14-0|

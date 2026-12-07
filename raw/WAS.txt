@@ -12,6 +12,7 @@ QB|Jameis Winston|10|@ NYG|0,0,0,0,0,2,1,0
 QB|Joe Burrow|11|v CIN|28,40,300,2,0,2,-1,0
 QB|Josh Johnson|12|@ ARI|7,16,66,1,3,2,2,0
 QB|Kedon Slovis|12|@ ARI|8,11,98,1,1,1,9,0
+QB|Cam Ward|13|@ TEN|19,25,285,2,0,6,7,1
 RB|Saquon Barkley|1|@ PHI|15,83,0,2,1,-3,0
 RB|Tank Bigsby|1|@ PHI|1,3,0,0,0,0,0
 RB|Will Shipley|1|@ PHI|2,4,0,1,1,8,0
@@ -42,6 +43,8 @@ RB|Samaje Perine|11|v CIN|6,26,0,4,4,71,0
 RB|Tyler Allgeier|12|@ ARI|21,83,0,1,1,13,1
 RB|Evan Hull|12|@ ARI|2,3,0,0,0,0,0
 RB|Bam Knight|12|@ ARI|8,54,0,0,0,0,0
+RB|Tony Pollard|13|@ TEN|37,105,0,2,1,2,0
+RB|Nicholas Singleton|13|@ TEN|1,4,0,0,0,0,0
 WR|Makai Lemon|1|@ PHI|0,0,0,4,3,-5,0
 WR|DeVonta Smith|1|@ PHI|0,0,0,6,3,53,0
 WR|Dontayvion Wicks|1|@ PHI|0,0,0,4,2,73,1
@@ -79,6 +82,9 @@ WR|Colbie Young|11|v CIN|0,0,0,2,1,4,1
 WR|Simi Fehoko|12|@ ARI|0,0,0,7,4,49,0
 WR|Zay Jones|12|@ ARI|0,0,0,2,1,6,0
 WR|Harrison Wallace III|12|@ ARI|0,0,0,5,3,29,0
+WR|Elic Ayomanor|13|@ TEN|0,0,0,2,2,24,1
+WR|Xavier Restrepo|13|@ TEN|0,0,0,7,7,49,0
+WR|Carnell Tate|13|@ TEN|0,0,0,9,6,187,1
 TE|Dallas Goedert|1|@ PHI|5,4,77,2
 TE|Jake Ferguson|2|@ DAL|4,4,43,2
 TE|AJ Barner|3|v SEA|9,5,69,0
@@ -98,3 +104,5 @@ TE|Mike Gesicki|11|v CIN|6,5,77,0
 TE|Drew Sample|11|v CIN|1,1,9,0
 TE|Elijah Higgins|12|@ ARI|3,0,0,0
 TE|Trey McBride|12|@ ARI|9,6,67,1
+TE|Daniel Bellinger|13|@ TEN|4,3,23,0
+TE|Gunnar Helm|13|@ TEN|1,0,0,0

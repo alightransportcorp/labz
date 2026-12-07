@@ -10,6 +10,8 @@ QB|J.J. McCarthy|9|v NYG|12,19,127,0,0,4,22,0
 QB|Jameis Winston|9|v NYG|6,8,71,1,0,2,11,0
 QB|Aaron Rodgers|11|v PIT|30,44,227,1,0,5,29,0
 QB|Dak Prescott|12|@ DAL|19,28,291,2,1,2,19,1
+QB|Josh Johnson|13|@ ARI|1,1,6,0,0,0,0,0
+QB|Kedon Slovis|13|@ ARI|17,23,309,3,1,3,10,0
 RB|Kaytron Allen|1|v WAS|4,16,0,0,0,0,0
 RB|Jacory Croskey-Merritt|1|v WAS|16,63,1,1,1,-7,0
 RB|Rachaad White|1|v WAS|7,22,0,2,2,5,0
@@ -38,6 +40,9 @@ RB|Jaylen Warren|11|v PIT|9,28,0,3,2,1,0
 RB|Jashaun Corbin|12|@ DAL|5,21,0,0,0,0,0
 RB|Hunter Luepke|12|@ DAL|0,0,0,1,1,3,0
 RB|Javonte Williams|12|@ DAL|29,101,2,3,3,22,1
+RB|Tyler Allgeier|13|@ ARI|29,141,1,2,1,7,0
+RB|Jerome Ford|13|@ ARI|3,9,0,0,0,0,0
+RB|Evan Hull|13|@ ARI|4,14,0,1,0,0,0
 WR|Dyami Brown|1|v WAS|0,0,0,2,0,0,0
 WR|Stefon Diggs|1|v WAS|0,0,0,9,4,55,1
 WR|Jaylin Lane|1|v WAS|0,0,0,1,1,4,0
@@ -85,6 +90,9 @@ WR|Camden Brown|12|@ DAL|0,0,0,1,1,19,0
 WR|CeeDee Lamb|12|@ DAL|0,0,0,10,7,134,0
 WR|George Pickens|12|@ DAL|0,0,0,9,5,67,0
 WR|KaVontae Turpin|12|@ DAL|1,10,0,3,1,31,1
+WR|Simi Fehoko|13|@ ARI|0,0,0,1,1,6,0
+WR|Reggie Virgil|13|@ ARI|0,0,0,5,2,114,2
+WR|Harrison Wallace III|13|@ ARI|0,0,0,10,10,114,0
 TE|John Bates|1|v WAS|3,2,13,0
 TE|Chig Okonkwo|1|v WAS|3,2,16,0
 TE|Daniel Bellinger|2|@ TEN|1,0,0,0
@@ -107,3 +115,5 @@ TE|Chris Manhertz|9|v NYG|1,0,0,0
 TE|Pat Freiermuth|11|v PIT|5,5,39,0
 TE|Darnell Washington|11|v PIT|3,3,22,0
 TE|Brevyn Spann-Ford|12|@ DAL|1,1,15,0
+TE|Hunter Long|13|@ ARI|1,1,10,0
+TE|Trey McBride|13|@ ARI|4,3,64,1

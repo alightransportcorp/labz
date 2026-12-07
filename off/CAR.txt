@@ -12,8 +12,10 @@ QB|Bryce Young|9|DEN|276-3-1|1-13-0
 QB|Bryce Young|10|NO|200-0-0|1-1-0
 QB|Bryce Young|11|BAL|254-2-1|2--2-0
 QB|Bryce Young|12|TB|304-2-0|0-0-0
+QB|Bryce Young|13|MIN|255-2-0|0-0-0
 RB|Jonathon Brooks|1|CHI|4-14-0|1-48-0
 RB|Jonathon Brooks|2|ATL|5-16-0|1--5-0
+RB|Jonathon Brooks|13|MIN|2-4-0|2-4-0
 RB|AJ Dillon|1|CHI|5-28-0|0-0-0
 RB|AJ Dillon|2|ATL|3--3-0|0-0-0
 RB|AJ Dillon|3|CLE|4-16-0|1--2-0
@@ -36,6 +38,7 @@ RB|Chuba Hubbard|9|DEN|16-79-0|4-17-0
 RB|Chuba Hubbard|10|NO|27-92-2|5-80-0
 RB|Chuba Hubbard|11|BAL|27-120-2|0-0-0
 RB|Chuba Hubbard|12|TB|25-198-3|4-22-0
+RB|Chuba Hubbard|13|MIN|11-51-0|4-41-0
 RB|Anthony Tyus III|7|TB|3-23-1|0-0-0
 WR|Jalen Coker|1|CHI|0-0-0|8-138-2
 WR|Jalen Coker|2|ATL|0-0-0|8-66-0
@@ -47,6 +50,7 @@ WR|Jalen Coker|9|DEN|1--3-0|4-29-0
 WR|Jalen Coker|10|NO|1-3-0|0-0-0
 WR|Jalen Coker|11|BAL|0-0-0|4-47-0
 WR|Jalen Coker|12|TB|0-0-0|6-162-1
+WR|Jalen Coker|13|MIN|0-0-0|1-10-0
 WR|Xavier Legette|2|ATL|0-0-0|2-64-0
 WR|Tetairoa McMillan|1|CHI|0-0-0|5-75-0
 WR|Tetairoa McMillan|2|ATL|0-0-0|5-101-0
@@ -59,6 +63,7 @@ WR|Tetairoa McMillan|9|DEN|0-0-0|4-56-1
 WR|Tetairoa McMillan|10|NO|0-0-0|3-35-0
 WR|Tetairoa McMillan|11|BAL|0-0-0|6-71-1
 WR|Tetairoa McMillan|12|TB|0-0-0|6-77-0
+WR|Tetairoa McMillan|13|MIN|0-0-0|5-94-1
 WR|John Metchie III|3|CLE|0-0-0|2-19-1
 WR|John Metchie III|4|DET|0-0-0|3-37-0
 WR|John Metchie III|6|PHI|0-0-0|2-24-0
@@ -68,6 +73,7 @@ WR|John Metchie III|9|DEN|0-0-0|2-40-0
 WR|John Metchie III|10|NO|0-0-0|1-4-0
 WR|John Metchie III|11|BAL|0-0-0|1-19-0
 WR|John Metchie III|12|TB|0-0-0|1-5-0
+WR|John Metchie III|13|MIN|0-0-0|2-8-0
 WR|David Moore|6|PHI|0-0-0|1-27-0
 WR|Brycen Tremayne|3|CLE|0-0-0|4-83-0
 WR|Brycen Tremayne|4|DET|0-0-0|2-32-0
@@ -82,6 +88,7 @@ TE|Mitchell Evans|8|GB|2-22-0|
 TE|Mitchell Evans|9|DEN|2-20-0|
 TE|Mitchell Evans|11|BAL|5-44-1|
 TE|Mitchell Evans|12|TB|3-19-1|
+TE|Mitchell Evans|13|MIN|2-27-0|
 TE|Tommy Tremble|1|CHI|3-25-0|
 TE|Tommy Tremble|2|ATL|1-4-0|
 TE|Tommy Tremble|3|CLE|3-41-0|
@@ -93,6 +100,7 @@ TE|Tommy Tremble|9|DEN|4-24-1|
 TE|Tommy Tremble|10|NO|4-48-0|
 TE|Tommy Tremble|11|BAL|1-18-0|
 TE|Tommy Tremble|12|TB|1-5-0|
+TE|Tommy Tremble|13|MIN|4-40-0|
 TE|Darren Waller|1|CHI|2-28-0|
 TE|Darren Waller|2|ATL|3-33-2|
 TE|Darren Waller|3|CLE|5-51-0|
@@ -103,3 +111,4 @@ TE|Darren Waller|9|DEN|8-90-1|
 TE|Darren Waller|10|NO|2-24-0|
 TE|Darren Waller|11|BAL|3-42-0|
 TE|Darren Waller|12|TB|1-14-0|
+TE|Darren Waller|13|MIN|3-31-1|

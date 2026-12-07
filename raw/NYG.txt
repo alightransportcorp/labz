@@ -9,6 +9,7 @@ QB|Joe Milton III|9|@ PHI|18,34,169,0,0,9,64,0
 QB|Jayden Daniels|10|v WAS|23,33,249,3,2,11,28,0
 QB|Trevor Lawrence|11|v JAX|25,47,301,1,2,3,7,0
 QB|Anthony Richardson Sr.|12|@ IND|14,25,198,0,1,13,53,1
+QB|Brock Purdy|13|v SF|25,34,308,4,0,5,10,0
 RB|Emari Demercado|1|v DAL|2,7,0,0,0,0,0
 RB|Hunter Luepke|1|v DAL|1,7,0,0,0,0,0
 RB|Javonte Williams|1|v DAL|12,41,1,5,5,31,1
@@ -36,6 +37,9 @@ RB|Bhayshul Tuten|11|v JAX|10,33,0,3,3,20,0
 RB|Davon Booth|12|@ IND|0,0,0,1,1,7,0
 RB|DJ Giddens|12|@ IND|1,2,0,0,0,0,0
 RB|Jonathan Taylor|12|@ IND|21,133,2,4,3,46,0
+RB|Kaelon Black|13|v SF|6,25,0,1,1,6,0
+RB|Kyle Juszczyk|13|v SF|0,0,0,1,0,0,0
+RB|Christian McCaffrey|13|v SF|15,95,0,8,5,43,1
 WR|Ryan Flournoy|1|v DAL|0,0,0,4,2,22,0
 WR|CeeDee Lamb|1|v DAL|1,0,0,8,5,44,1
 WR|Jonathan Mingo|1|v DAL|0,0,0,1,1,10,0
@@ -84,6 +88,9 @@ WR|Anthony Gould|12|@ IND|0,0,0,2,1,61,0
 WR|Laquon Treadwell|12|@ IND|0,0,0,3,1,12,0
 WR|Quez Watkins|12|@ IND|0,0,0,1,0,0,0
 WR|Nick Westbrook-Ikhine|12|@ IND|0,0,0,1,0,0,0
+WR|Keenan Allen|13|v SF|0,0,0,7,7,99,1
+WR|Mike Evans|13|v SF|0,0,0,6,4,54,0
+WR|Jordan Watkins|13|v SF|1,9,0,3,3,30,0
 TE|Jake Ferguson|1|v DAL|2,2,6,0
 TE|Luke Schoonmaker|1|v DAL|1,1,12,0
 TE|Brevyn Spann-Ford|1|v DAL|2,2,14,0
@@ -110,3 +117,5 @@ TE|Ben Sinnott|10|v WAS|4,4,42,1
 TE|Brenton Strange|11|v JAX|3,3,16,0
 TE|Drew Ogletree|12|@ IND|1,0,0,0
 TE|Tyler Warren|12|@ IND|9,6,63,0
+TE|Luke Farrell|13|v SF|2,2,18,1
+TE|George Kittle|13|v SF|5,3,58,1

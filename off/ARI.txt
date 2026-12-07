@@ -9,9 +9,11 @@ QB|Jacoby Brissett|7|DEN|272-1-0|7-16-0
 QB|Jacoby Brissett|8|DAL|119-0-1|3-7-0
 QB|Josh Johnson|11|KC|155-1-0|2-5-0
 QB|Josh Johnson|12|WAS|66-1-3|2-2-0
+QB|Josh Johnson|13|PHI|6-0-0|0-0-0
 QB|Gardner Minshew II|8|DAL|188-3-0|0-0-0
 QB|Gardner Minshew II|9|SEA|166-0-0|1-4-0
 QB|Kedon Slovis|12|WAS|98-1-1|1-9-0
+QB|Kedon Slovis|13|PHI|309-3-1|3-10-0
 RB|Tyler Allgeier|1|LAC|17-61-0|2-9-0
 RB|Tyler Allgeier|2|SEA|5-10-0|2-9-0
 RB|Tyler Allgeier|3|SF|2--1-0|4-10-0
@@ -24,7 +26,10 @@ RB|Tyler Allgeier|9|SEA|17-46-0|2-0-0
 RB|Tyler Allgeier|10|LAR|5-14-0|0-0-0
 RB|Tyler Allgeier|11|KC|7-23-0|0-0-0
 RB|Tyler Allgeier|12|WAS|21-83-0|1-13-1
+RB|Tyler Allgeier|13|PHI|29-141-1|1-7-0
+RB|Jerome Ford|13|PHI|3-9-0|0-0-0
 RB|Evan Hull|12|WAS|2-3-0|0-0-0
+RB|Evan Hull|13|PHI|4-14-0|0-0-0
 RB|Bam Knight|2|SEA|2-24-0|0-0-0
 RB|Bam Knight|5|DET|1-8-0|0-0-0
 RB|Bam Knight|6|LAR|15-80-0|2-18-0
@@ -56,6 +61,7 @@ WR|Simi Fehoko|8|DAL|0-0-0|1-17-0
 WR|Simi Fehoko|10|LAR|0-0-0|1-21-0
 WR|Simi Fehoko|11|KC|3-7-0|1-2-1
 WR|Simi Fehoko|12|WAS|0-0-0|4-49-0
+WR|Simi Fehoko|13|PHI|0-0-0|1-6-0
 WR|Marvin Harrison Jr.|1|LAC|0-0-0|1-33-0
 WR|Marvin Harrison Jr.|3|SF|0-0-0|3-40-0
 WR|Marvin Harrison Jr.|4|NYG|0-0-0|1-12-1
@@ -63,9 +69,11 @@ WR|Zay Jones|11|KC|1-1-0|1-17-0
 WR|Zay Jones|12|WAS|0-0-0|1-6-0
 WR|Reggie Virgil|5|DET|0-0-0|2-29-0
 WR|Reggie Virgil|9|SEA|0-0-0|1-25-0
+WR|Reggie Virgil|13|PHI|0-0-0|2-114-2
 WR|Harrison Wallace III|10|LAR|0-0-0|1-9-0
 WR|Harrison Wallace III|11|KC|0-0-0|4-57-0
 WR|Harrison Wallace III|12|WAS|0-0-0|3-29-0
+WR|Harrison Wallace III|13|PHI|0-0-0|10-114-0
 WR|Michael Wilson|1|LAC|0-0-0|5-56-0
 WR|Michael Wilson|2|SEA|0-0-0|2-18-0
 WR|Michael Wilson|3|SF|0-0-0|11-89-1
@@ -87,6 +95,7 @@ TE|Hunter Long|3|SF|1-5-0|
 TE|Hunter Long|4|NYG|1-10-0|
 TE|Hunter Long|10|LAR|1-7-0|
 TE|Hunter Long|11|KC|1-11-0|
+TE|Hunter Long|13|PHI|1-10-0|
 TE|Trey McBride|1|LAC|9-95-1|
 TE|Trey McBride|2|SEA|8-41-1|
 TE|Trey McBride|3|SF|9-75-0|
@@ -99,5 +108,6 @@ TE|Trey McBride|9|SEA|7-54-0|
 TE|Trey McBride|10|LAR|5-37-0|
 TE|Trey McBride|11|KC|9-54-0|
 TE|Trey McBride|12|WAS|6-67-1|
+TE|Trey McBride|13|PHI|3-64-1|
 TE|Teagan Quitoriano|5|DET|2-15-2|
 TE|Teagan Quitoriano|9|SEA|1-8-0|

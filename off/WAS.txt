@@ -7,11 +7,13 @@ QB|Jayden Daniels|9|LAR|274-1-0|4-16-0
 QB|Jayden Daniels|10|NYG|249-3-2|11-28-0
 QB|Jayden Daniels|11|CIN|289-0-0|6-55-0
 QB|Jayden Daniels|12|ARI|160-0-1|5-27-0
+QB|Jayden Daniels|13|TEN|0-0-0|1-4-0
 QB|Athan Kaliakmanis|4|IND|186-1-1|3-16-0
 QB|Marcus Mariota|2|DAL|111-1-0|1-3-0
 QB|Marcus Mariota|3|SEA|183-3-0|5-11-0
 QB|Marcus Mariota|4|IND|46-0-0|1-35-0
 QB|Marcus Mariota|12|ARI|0-0-0|3--3-0
+QB|Marcus Mariota|13|TEN|240-0-0|5-59-1
 RB|Kaytron Allen|1|PHI|4-16-0|0-0-0
 RB|Kaytron Allen|2|DAL|5-24-0|0-0-0
 RB|Kaytron Allen|4|IND|3-1-0|0-0-0
@@ -22,6 +24,7 @@ RB|Jacory Croskey-Merritt|4|IND|9-15-0|2-35-0
 RB|Jacory Croskey-Merritt|5|NYG|11-82-1|0-0-0
 RB|Jacory Croskey-Merritt|11|CIN|13-54-1|2-23-0
 RB|Jacory Croskey-Merritt|12|ARI|12-14-2|2-3-0
+RB|Jacory Croskey-Merritt|13|TEN|14-45-1|1-4-0
 RB|Austin Ekeler|4|IND|4-29-0|1-11-0
 RB|Austin Ekeler|5|NYG|3--1-0|1-15-0
 RB|Austin Ekeler|6|SF|1-3-0|2-4-0
@@ -30,6 +33,7 @@ RB|Austin Ekeler|9|LAR|8-16-0|2-18-0
 RB|Austin Ekeler|10|NYG|9-26-0|4-26-0
 RB|Austin Ekeler|11|CIN|7-41-0|2-3-0
 RB|Austin Ekeler|12|ARI|6-30-0|2-9-0
+RB|Austin Ekeler|13|TEN|2-5-0|2-27-0
 RB|Robert Henry Jr.|10|NYG|2-4-0|0-0-0
 RB|Jeremy McNichols|6|SF|5-13-0|0-0-0
 RB|Jeremy McNichols|8|PHI|5-21-0|1-7-0
@@ -48,6 +52,7 @@ WR|Dyami Brown|2|DAL|0-0-0|4-21-0
 WR|Dyami Brown|4|IND|0-0-0|3-65-0
 WR|Dyami Brown|5|NYG|0-0-0|1-2-0
 WR|Dyami Brown|6|SF|0-0-0|1-6-0
+WR|Dyami Brown|13|TEN|0-0-0|1-35-0
 WR|Treylon Burks|3|SEA|0-0-0|2-13-1
 WR|Treylon Burks|4|IND|0-0-0|1-47-1
 WR|Treylon Burks|5|NYG|0-0-0|2-26-0
@@ -56,6 +61,7 @@ WR|Treylon Burks|8|PHI|0-0-0|3-81-0
 WR|Treylon Burks|10|NYG|0-0-0|2-27-0
 WR|Treylon Burks|11|CIN|0-0-0|2-30-0
 WR|Treylon Burks|12|ARI|0-0-0|1-18-0
+WR|Treylon Burks|13|TEN|0-0-0|2-76-0
 WR|Stefon Diggs|1|PHI|0-0-0|4-55-1
 WR|Stefon Diggs|2|DAL|0-0-0|5-47-2
 WR|Stefon Diggs|3|SEA|0-0-0|4-33-0
@@ -66,7 +72,9 @@ WR|Stefon Diggs|9|LAR|0-0-0|3-51-0
 WR|Stefon Diggs|10|NYG|0-0-0|6-83-1
 WR|Stefon Diggs|11|CIN|0-0-0|4-45-0
 WR|Stefon Diggs|12|ARI|0-0-0|7-66-0
+WR|Stefon Diggs|13|TEN|0-0-0|3-30-0
 WR|Van Jefferson|9|LAR|0-0-0|5-58-1
+WR|Van Jefferson|13|TEN|0-0-0|1-27-0
 WR|Jaylin Lane|1|PHI|0-0-0|1-4-0
 WR|Jaylin Lane|3|SEA|0-0-0|1-21-0
 WR|Luke McCaffrey|9|LAR|0-0-0|1-6-0
@@ -99,8 +107,10 @@ TE|Chig Okonkwo|9|LAR|6-57-0|
 TE|Chig Okonkwo|10|NYG|4-24-0|
 TE|Chig Okonkwo|11|CIN|4-66-0|
 TE|Chig Okonkwo|12|ARI|4-28-0|
+TE|Chig Okonkwo|13|TEN|2-12-0|
 TE|Ben Sinnott|2|DAL|1-6-0|
 TE|Ben Sinnott|10|NYG|4-42-1|
+TE|Ben Sinnott|13|TEN|2-29-0|
 TE|Colson Yankoff|2|DAL|1-14-0|
 TE|Colson Yankoff|3|SEA|1-2-0|
 TE|Colson Yankoff|9|LAR|1-6-0|

@@ -10,6 +10,7 @@ QB|Aaron Rodgers|10|v PIT|15,29,143,2,0,2,-1,0
 QB|Mason Rudolph|10|v PIT|1,3,2,0,0,1,9,0
 QB|Jayden Daniels|11|@ WAS|23,35,289,0,0,6,55,0
 QB|Tyler Shough|12|v NO|20,38,238,1,1,4,17,0
+QB|Shedeur Sanders|13|@ CLE|14,21,209,2,0,11,75,0
 RB|Kenny Gainwell|1|v TB|5,15,0,1,1,3,0
 RB|Bucky Irving|1|v TB|8,45,1,7,7,48,0
 RB|Woody Marks|2|@ HOU|8,8,0,6,5,27,0
@@ -36,6 +37,9 @@ RB|Austin Ekeler|11|@ WAS|7,41,0,3,2,3,0
 RB|Audric Estimé|12|v NO|6,21,0,0,0,0,0
 RB|Travis Etienne Jr.|12|v NO|15,47,0,5,5,22,0
 RB|Alvin Kamara|12|v NO|0,0,0,2,1,13,0
+RB|Quinshon Judkins|13|@ CLE|12,57,0,3,2,27,0
+RB|Dylan Sampson|13|@ CLE|4,25,1,2,1,6,0
+RB|Raheim Sanders|13|@ CLE|4,13,0,0,0,0,0
 WR|Emeka Egbuka|1|v TB|0,0,0,6,5,63,0
 WR|Chris Godwin Jr.|1|v TB|1,3,0,4,4,40,0
 WR|Ted Hurst III|1|v TB|0,0,0,3,3,36,0
@@ -81,6 +85,9 @@ WR|Barion Brown|12|v NO|1,2,0,0,0,0,0
 WR|Chris Olave|12|v NO|0,0,0,11,7,129,0
 WR|Jordyn Tyson|12|v NO|0,0,0,7,3,38,0
 WR|Devaughn Vele|12|v NO|0,0,0,8,3,27,1
+WR|Denzel Boston|13|@ CLE|0,0,0,1,1,19,0
+WR|KC Concepcion Jr.|13|@ CLE|0,0,0,3,3,84,1
+WR|Jerry Jeudy|13|@ CLE|0,0,0,2,2,12,1
 TE|Cade Otton|1|v TB|5,3,26,0
 TE|Foster Moreau|2|@ HOU|2,2,34,0
 TE|Dalton Schultz|2|@ HOU|14,12,140,0
@@ -103,3 +110,4 @@ TE|Darnell Washington|10|v PIT|3,1,5,0
 TE|Chig Okonkwo|11|@ WAS|5,4,66,0
 TE|Oscar Delp|12|v NO|1,0,0,0
 TE|Noah Fant|12|v NO|4,1,9,0
+TE|Harold Fannin Jr.|13|@ CLE|9,5,61,0

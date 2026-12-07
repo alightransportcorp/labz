@@ -11,6 +11,7 @@ QB|Caleb Williams|8|SEA|247-1-0|2-1-0
 QB|Caleb Williams|9|TB|279-2-4|5-16-0
 QB|Caleb Williams|11|NO|181-2-1|4-11-0
 QB|Caleb Williams|12|DET|345-2-0|3-15-0
+QB|Caleb Williams|13|JAX|234-3-0|3--2-0
 RB|Salvon Ahmed|9|TB|5-25-0|0-0-0
 RB|Salvon Ahmed|11|NO|6-33-0|0-0-0
 RB|Salvon Ahmed|12|DET|3-50-0|2-17-0
@@ -25,6 +26,7 @@ RB|Kyle Monangai|3|PHI|10-31-0|0-0-0
 RB|Kyle Monangai|4|NYJ|30-146-2|1-4-0
 RB|Kyle Monangai|11|NO|8-18-0|0-0-0
 RB|Kyle Monangai|12|DET|8-15-2|1-14-0
+RB|Kyle Monangai|13|JAX|12-55-0|1-13-0
 RB|D'Andre Swift|1|CAR|18-124-3|1-10-0
 RB|D'Andre Swift|2|MIN|16-45-0|5-54-0
 RB|D'Andre Swift|3|PHI|20-84-0|2-4-0
@@ -36,6 +38,7 @@ RB|D'Andre Swift|8|SEA|27-69-3|2-10-0
 RB|D'Andre Swift|9|TB|12-31-0|0-0-0
 RB|D'Andre Swift|11|NO|13-51-0|2-8-1
 RB|D'Andre Swift|12|DET|9-65-1|7-97-0
+RB|D'Andre Swift|13|JAX|12-35-0|0-0-0
 WR|Luther Burden III|1|CAR|1-2-0|5-63-0
 WR|Luther Burden III|2|MIN|0-0-0|3-32-0
 WR|Luther Burden III|3|PHI|1-7-0|7-61-1
@@ -47,6 +50,7 @@ WR|Luther Burden III|8|SEA|0-0-0|7-56-1
 WR|Luther Burden III|9|TB|0-0-0|7-97-1
 WR|Luther Burden III|11|NO|1-3-0|2-10-0
 WR|Luther Burden III|12|DET|1-1-0|3-44-0
+WR|Luther Burden III|13|JAX|0-0-0|5-35-0
 WR|Rome Odunze|1|CAR|0-0-0|2-52-0
 WR|Rome Odunze|2|MIN|0-0-0|3-43-0
 WR|Rome Odunze|3|PHI|0-0-0|3-44-0
@@ -58,6 +62,7 @@ WR|Rome Odunze|8|SEA|0-0-0|4-87-0
 WR|Rome Odunze|9|TB|0-0-0|4-60-1
 WR|Rome Odunze|11|NO|0-0-0|4-45-0
 WR|Rome Odunze|12|DET|0-0-0|6-87-2
+WR|Rome Odunze|13|JAX|0-0-0|5-129-2
 WR|Kalif Raymond|1|CAR|0-0-0|8-84-0
 WR|Kalif Raymond|2|MIN|0-0-0|5-40-0
 WR|Kalif Raymond|3|PHI|0-0-0|6-90-1
@@ -68,14 +73,17 @@ WR|Kalif Raymond|8|SEA|1-39-0|2-14-0
 WR|Kalif Raymond|9|TB|0-0-0|4-32-0
 WR|Kalif Raymond|11|NO|0-0-0|1-14-0
 WR|Kalif Raymond|12|DET|0-0-0|3-20-0
+WR|Kalif Raymond|13|JAX|0-0-0|2-8-0
 WR|Zavion Thomas|3|PHI|0-0-0|1-1-0
 WR|Zavion Thomas|5|GB|1-11-0|1-11-0
 WR|Zavion Thomas|6|ATL|0-0-0|3-25-0
 WR|Zavion Thomas|8|SEA|0-0-0|1-4-0
 WR|Zavion Thomas|9|TB|0-0-0|1-13-0
 WR|Zavion Thomas|11|NO|1-30-0|2-56-0
+WR|Zavion Thomas|13|JAX|0-0-0|2-39-1
 WR|Jahdae Walker|1|CAR|0-0-0|1-1-1
 TE|Stephen Carlson|12|DET|2-30-0|
+TE|Stephen Carlson|13|JAX|2-10-0|
 TE|Cole Kmet|1|CAR|2-35-1|
 TE|Cole Kmet|4|NYJ|2-13-0|
 TE|Cole Kmet|5|GB|1-8-0|

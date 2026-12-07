@@ -10,6 +10,7 @@ QB|Michael Penix Jr.|8|v ATL|8,24,125,0,4,5,11,0
 QB|Caleb Williams|9|@ CHI|22,37,279,2,4,5,16,0
 QB|Jared Goff|11|@ DET|20,28,279,2,0,5,12,0
 QB|Bryce Young|12|v CAR|22,29,304,2,0,0,0,0
+QB|Justin Herbert|13|v LAC|17,28,189,0,2,3,14,0
 RB|Chase Brown|1|@ CIN|16,56,1,6,5,22,0
 RB|Samaje Perine|1|@ CIN|5,20,0,3,3,30,0
 RB|Quinshon Judkins|2|v CLE|12,21,0,5,5,27,0
@@ -36,6 +37,8 @@ RB|Jahmyr Gibbs|11|@ DET|23,98,2,5,4,20,0
 RB|Sione Vaki|11|@ DET|1,-1,0,1,1,7,0
 RB|Trevor Etienne|12|v CAR|2,-3,0,0,0,0,0
 RB|Chuba Hubbard|12|v CAR|25,198,3,5,4,22,0
+RB|Omarion Hampton|13|v LAC|16,49,0,0,0,0,0
+RB|Keaton Mitchell|13|v LAC|3,3,0,4,1,5,0
 WR|Ja'Marr Chase|1|@ CIN|0,0,0,4,2,12,0
 WR|Tee Higgins|1|@ CIN|0,0,0,6,3,59,0
 WR|Andrei Iosivas|1|@ CIN|0,0,0,3,2,12,0
@@ -78,6 +81,9 @@ WR|Jameson Williams|11|@ DET|0,0,0,4,4,93,1
 WR|Jalen Coker|12|v CAR|0,0,0,7,6,162,1
 WR|Tetairoa McMillan|12|v CAR|0,0,0,6,6,77,0
 WR|John Metchie III|12|v CAR|0,0,0,1,1,5,0
+WR|Tre' Harris|13|v LAC|0,0,0,3,2,9,0
+WR|Quentin Johnston|13|v LAC|0,0,0,4,2,19,0
+WR|Ladd McConkey|13|v LAC|0,0,0,9,6,112,0
 TE|Mike Gesicki|1|@ CIN|7,5,78,1
 TE|Tanner Hudson|1|@ CIN|1,1,4,0
 TE|Drew Sample|1|@ CIN|3,3,19,0
@@ -106,3 +112,6 @@ TE|Brock Wright|11|@ DET|2,2,42,0
 TE|Mitchell Evans|12|v CAR|4,3,19,1
 TE|Tommy Tremble|12|v CAR|2,1,5,0
 TE|Darren Waller|12|v CAR|3,1,14,0
+TE|Oronde Gadsden|13|v LAC|1,0,0,0
+TE|Charlie Kolar|13|v LAC|1,1,6,0
+TE|David Njoku|13|v LAC|5,5,38,0

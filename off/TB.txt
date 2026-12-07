@@ -11,6 +11,7 @@ QB|Baker Mayfield|8|ATL|0-0-0|4-14-0
 QB|Baker Mayfield|9|CHI|243-0-2|1-0-0
 QB|Baker Mayfield|11|DET|187-2-0|6-36-0
 QB|Baker Mayfield|12|CAR|323-1-2|2-20-0
+QB|Baker Mayfield|13|LAC|234-1-1|7-20-1
 RB|Kenny Gainwell|1|CIN|5-15-0|1-3-0
 RB|Kenny Gainwell|2|CLE|2-10-0|3-5-0
 RB|Kenny Gainwell|3|MIN|3--4-0|2-14-0
@@ -33,6 +34,7 @@ RB|Bucky Irving|8|ATL|27-170-1|0-0-0
 RB|Bucky Irving|9|CHI|20-97-2|4-28-0
 RB|Bucky Irving|11|DET|18-68-1|3-32-0
 RB|Bucky Irving|12|CAR|15-144-2|2-13-0
+RB|Bucky Irving|13|LAC|30-85-0|3-33-1
 RB|Sean Tucker|4|GB|3-10-1|0-0-0
 RB|Sean Tucker|5|DAL|5-18-0|0-0-0
 RB|Sean Tucker|7|CAR|7-52-1|0-0-0
@@ -46,6 +48,7 @@ WR|Emeka Egbuka|6|PIT|0-0-0|7-48-1
 WR|Emeka Egbuka|9|CHI|1-1-0|3-38-0
 WR|Emeka Egbuka|11|DET|0-0-0|2-18-0
 WR|Emeka Egbuka|12|CAR|0-0-0|7-74-1
+WR|Emeka Egbuka|13|LAC|0-0-0|5-57-0
 WR|Chris Godwin Jr.|1|CIN|1-3-0|4-40-0
 WR|Chris Godwin Jr.|2|CLE|1-12-0|3-46-0
 WR|Chris Godwin Jr.|3|MIN|0-0-0|3-25-0
@@ -56,6 +59,7 @@ WR|Chris Godwin Jr.|7|CAR|0-0-0|4-27-0
 WR|Chris Godwin Jr.|9|CHI|1-12-0|2-16-0
 WR|Chris Godwin Jr.|11|DET|0-0-0|3-13-0
 WR|Chris Godwin Jr.|12|CAR|0-0-0|5-39-0
+WR|Chris Godwin Jr.|13|LAC|0-0-0|4-34-0
 WR|Ted Hurst III|1|CIN|0-0-0|3-36-0
 WR|Ted Hurst III|2|CLE|0-0-0|2-27-0
 WR|Ted Hurst III|3|MIN|0-0-0|1-40-1
@@ -63,6 +67,7 @@ WR|Ted Hurst III|4|GB|0-0-0|2-25-0
 WR|Ted Hurst III|6|PIT|0-0-0|3-40-0
 WR|Ted Hurst III|11|DET|0-0-0|5-56-2
 WR|Ted Hurst III|12|CAR|0-0-0|3-46-0
+WR|Ted Hurst III|13|LAC|0-0-0|2-37-0
 WR|Kameron Johnson|4|GB|0-0-0|1-3-0
 WR|Tez Johnson|1|CIN|1--4-0|0-0-0
 WR|Tez Johnson|2|CLE|0-0-0|1-49-0
@@ -74,6 +79,7 @@ WR|Tez Johnson|7|CAR|1-14-0|2-33-1
 WR|Tez Johnson|9|CHI|0-0-0|2-76-0
 WR|Tez Johnson|11|DET|0-0-0|2-17-0
 WR|Tez Johnson|12|CAR|0-0-0|1-23-0
+WR|Tez Johnson|13|LAC|2--9-0|0-0-0
 TE|Payne Durham|5|DAL|1-5-0|
 TE|Cade Otton|1|CIN|3-26-0|
 TE|Cade Otton|2|CLE|5-38-0|
@@ -84,5 +90,7 @@ TE|Cade Otton|6|PIT|1-4-0|
 TE|Cade Otton|9|CHI|4-25-0|
 TE|Cade Otton|11|DET|1-8-0|
 TE|Cade Otton|12|CAR|5-60-0|
+TE|Cade Otton|13|LAC|4-58-0|
 TE|Bauer Sharp|6|PIT|1-21-0|
 TE|Bauer Sharp|12|CAR|3-36-0|
+TE|Bauer Sharp|13|LAC|1-15-0|

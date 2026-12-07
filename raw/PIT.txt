@@ -10,6 +10,7 @@ QB|Deshaun Watson|8|v CLE|27,39,324,0,0,3,2,0
 QB|Joe Burrow|10|@ CIN|35,44,409,4,0,1,8,0
 QB|Joe Milton III|11|@ PHI|11,21,141,0,0,5,7,0
 QB|Bo Nix|12|v DEN|22,40,169,0,2,1,7,0
+QB|C.J. Stroud|13|v HOU|25,39,238,1,1,2,3,0
 RB|Bijan Robinson|1|v ATL|21,83,0,10,8,90,1
 RB|Brian Robinson Jr.|1|v ATL|9,31,0,0,0,0,0
 RB|Reggie Gilliam|2|@ NE|0,0,0,2,1,4,0
@@ -38,6 +39,8 @@ RB|Tyler Badie|12|v DEN|1,11,0,0,0,0,0
 RB|Jonah Coleman|12|v DEN|15,26,0,10,8,46,0
 RB|Adam Prentice|12|v DEN|1,4,0,0,0,0,0
 RB|Cody Schrader|12|v DEN|7,27,0,0,0,0,0
+RB|Woody Marks|13|v HOU|10,45,0,3,2,14,0
+RB|David Montgomery|13|v HOU|7,10,0,5,4,29,0
 WR|Jahan Dotson|1|v ATL|0,0,0,3,1,19,0
 WR|Drake London|1|v ATL|1,6,0,4,2,29,0
 WR|Olamide Zaccheaus|1|v ATL|0,0,0,1,1,5,0
@@ -82,6 +85,11 @@ WR|Troy Franklin|12|v DEN|0,0,0,1,1,1,0
 WR|Marvin Mims Jr.|12|v DEN|1,-2,0,0,0,0,0
 WR|Courtland Sutton|12|v DEN|0,0,0,8,1,4,0
 WR|Jaylen Waddle|12|v DEN|0,0,0,8,5,53,0
+WR|Nico Collins|13|v HOU|0,0,0,7,3,15,0
+WR|Tank Dell|13|v HOU|0,0,0,5,4,25,0
+WR|Marvin Harrison Jr.|13|v HOU|0,0,0,6,4,48,0
+WR|Xavier Hutchinson|13|v HOU|0,0,0,7,4,83,0
+WR|Josh Kelly|13|v HOU|0,0,0,1,1,7,0
 TE|Kyle Pitts Sr.|1|v ATL|1,0,0,0
 TE|Hunter Henry|2|@ NE|5,3,40,0
 TE|Eli Raridon|2|@ NE|1,1,30,0
@@ -106,3 +114,5 @@ TE|Dallas Goedert|11|@ PHI|1,1,38,0
 TE|Nate Adkins|12|v DEN|2,1,6,0
 TE|Evan Engram|12|v DEN|2,0,0,0
 TE|Adam Trautman|12|v DEN|2,2,17,0
+TE|Marlin Klein|13|v HOU|2,2,12,1
+TE|Dalton Schultz|13|v HOU|2,1,5,0

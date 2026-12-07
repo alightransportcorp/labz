@@ -11,6 +11,7 @@ QB|Jacoby Brissett|10|@ BAL|33,49,340,0,1,2,2,0
 QB|Geno Smith|11|v NYJ|17,21,176,3,0,1,4,0
 QB|Tommy DeVito|12|v NE|17,22,188,2,1,2,12,0
 QB|Behren Morton|12|v NE|0,0,0,0,0,3,-3,0
+QB|Baker Mayfield|13|@ TB|19,27,234,1,1,7,20,1
 RB|Tyler Allgeier|1|v ARI|17,61,0,2,2,9,0
 RB|Jeremiyah Love|1|v ARI|11,41,1,4,2,9,0
 RB|Connor Heyward|2|v LV|1,1,0,0,0,0,0
@@ -38,6 +39,7 @@ RB|Breece Hall|11|v NYJ|20,86,0,3,3,14,1
 RB|Corey Kiner|12|v NE|7,28,0,0,0,0,0
 RB|Lan Larison|12|v NE|2,4,0,0,0,0,0
 RB|Rhamondre Stevenson|12|v NE|18,109,3,5,4,31,1
+RB|Bucky Irving|13|@ TB|30,85,0,3,3,33,1
 WR|Kendrick Bourne|1|v ARI|0,0,0,8,8,75,0
 WR|Marvin Harrison Jr.|1|v ARI|0,0,0,3,1,33,0
 WR|Michael Wilson|1|v ARI|0,0,0,7,5,56,0
@@ -83,6 +85,11 @@ WR|Garrett Wilson|11|v NYJ|0,0,0,5,3,39,0
 WR|DeMario Douglas|12|v NE|1,2,0,3,2,18,0
 WR|Mack Hollins|12|v NE|0,0,0,3,3,32,1
 WR|Kyle Williams|12|v NE|0,0,0,1,0,0,0
+WR|Emeka Egbuka|13|@ TB|0,0,0,7,5,57,0
+WR|Chris Godwin Jr.|13|@ TB|0,0,0,5,4,34,0
+WR|Ted Hurst III|13|@ TB|0,0,0,3,2,37,0
+WR|Tez Johnson|13|@ TB|2,-9,0,0,0,0,0
+WR|Jalen McMillan|13|@ TB|0,0,0,2,0,0,0
 TE|Trey McBride|1|v ARI|13,9,95,1
 TE|Michael Mayer|2|v LV|4,3,23,0
 TE|Ian Thomas|2|v LV|1,1,11,0
@@ -102,3 +109,5 @@ TE|Kenyon Sadiq|11|v NYJ|3,3,30,0
 TE|Mason Taylor|11|v NYJ|2,2,25,0
 TE|Hunter Henry|12|v NE|5,5,38,0
 TE|Eli Raridon|12|v NE|3,3,69,0
+TE|Cade Otton|13|@ TB|4,4,58,0
+TE|Bauer Sharp|13|@ TB|1,1,15,0

@@ -10,6 +10,8 @@ QB|Joe Burrow|8|@ CIN|38,48,462,5,3,3,10,1
 QB|Trevor Lawrence|10|v JAX|25,35,352,3,1,4,27,0
 QB|Dak Prescott|11|@ DAL|28,33,325,4,0,4,9,1
 QB|Trevor Lawrence|12|@ JAX|25,31,258,0,0,2,1,1
+QB|Jayden Daniels|13|v WAS|0,4,0,0,0,1,4,0
+QB|Marcus Mariota|13|v WAS|14,24,240,0,0,5,59,1
 RB|Braelon Allen|1|v NYJ|10,40,0,1,0,0,0
 RB|Breece Hall|1|v NYJ|22,102,1,2,2,16,0
 RB|Saquon Barkley|2|v PHI|4,9,0,2,1,11,0
@@ -35,6 +37,8 @@ RB|Javonte Williams|11|@ DAL|18,67,1,3,3,24,1
 RB|Ameer Abdullah|12|@ JAX|8,43,0,2,2,22,0
 RB|LeQuint Allen Jr.|12|@ JAX|1,1,0,2,2,10,0
 RB|Chris Rodriguez Jr.|12|@ JAX|12,38,3,1,0,0,0
+RB|Jacory Croskey-Merritt|13|v WAS|14,45,1,1,1,4,0
+RB|Austin Ekeler|13|v WAS|2,5,0,3,2,27,0
 WR|Omar Cooper Jr.|1|v NYJ|0,0,0,1,1,30,0
 WR|Adonai Mitchell|1|v NYJ|0,0,0,3,3,60,0
 WR|Arian Smith|1|v NYJ|0,0,0,1,0,0,0
@@ -81,6 +85,10 @@ WR|Travis Hunter|12|@ JAX|1,9,0,2,2,29,0
 WR|Jakobi Meyers|12|@ JAX|0,0,0,8,6,60,0
 WR|Brian Thomas Jr.|12|@ JAX|0,0,0,2,1,7,0
 WR|CJ Williams|12|@ JAX|0,0,0,1,1,11,0
+WR|Dyami Brown|13|v WAS|0,0,0,3,1,35,0
+WR|Treylon Burks|13|v WAS|0,0,0,3,2,76,0
+WR|Stefon Diggs|13|v WAS|0,0,0,5,3,30,0
+WR|Van Jefferson|13|v WAS|0,0,0,4,1,27,0
 TE|Jeremy Ruckert|1|v NYJ|1,1,4,0
 TE|Kenyon Sadiq|1|v NYJ|3,3,21,0
 TE|Mason Taylor|1|v NYJ|3,2,-2,0
@@ -105,3 +113,5 @@ TE|Luke Schoonmaker|11|@ DAL|1,1,6,0
 TE|Brevyn Spann-Ford|11|@ DAL|2,2,5,1
 TE|Nate Boerkircher|12|@ JAX|1,1,3,0
 TE|Brenton Strange|12|@ JAX|5,5,58,0
+TE|Chig Okonkwo|13|v WAS|6,2,12,0
+TE|Ben Sinnott|13|v WAS|2,2,29,0

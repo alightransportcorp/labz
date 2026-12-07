@@ -11,6 +11,7 @@ QB|Bo Nix|9|v DEN|25,37,237,2,1,5,2,0
 QB|Tyler Shough|10|@ NO|25,35,187,1,1,6,25,0
 QB|Jacoby Brissett|11|v BAL|24,37,276,1,1,2,7,0
 QB|Baker Mayfield|12|@ TB|31,46,323,1,2,2,20,0
+QB|Kirk Cousins|13|@ MIN|28,42,382,2,1,6,4,0
 RB|Kyle Monangai|1|v CHI|10,100,1,2,2,24,0
 RB|D'Andre Swift|1|v CHI|18,124,3,1,1,10,0
 RB|Bijan Robinson|2|@ ATL|16,72,0,4,3,9,0
@@ -38,6 +39,9 @@ RB|Justice Hill|11|v BAL|6,69,1,5,4,27,0
 RB|Kenny Gainwell|12|@ TB|0,0,0,4,4,23,0
 RB|Bucky Irving|12|@ TB|15,144,2,2,2,13,0
 RB|Sean Tucker|12|@ TB|0,0,0,1,1,9,0
+RB|DeeJay Dallas|13|@ MIN|0,0,0,1,1,9,0
+RB|Aaron Jones Sr.|13|@ MIN|11,56,0,3,2,32,1
+RB|Jordan Mason|13|@ MIN|14,55,1,2,0,0,0
 WR|Luther Burden III|1|v CHI|1,2,0,5,5,63,0
 WR|Rome Odunze|1|v CHI|0,0,0,3,2,52,0
 WR|Kalif Raymond|1|v CHI|0,0,0,9,8,84,0
@@ -79,6 +83,9 @@ WR|Emeka Egbuka|12|@ TB|0,0,0,9,7,74,1
 WR|Chris Godwin Jr.|12|@ TB|0,0,0,8,5,39,0
 WR|Ted Hurst III|12|@ TB|0,0,0,6,3,46,0
 WR|Tez Johnson|12|@ TB|0,0,0,3,1,23,0
+WR|Jordan Addison|13|@ MIN|0,0,0,5,4,21,0
+WR|Tai Felton|13|@ MIN|1,22,0,3,3,33,0
+WR|Justin Jefferson|13|@ MIN|0,0,0,19,13,219,1
 TE|Cole Kmet|1|v CHI|3,2,35,1
 TE|Colston Loveland|1|v CHI|2,0,0,0
 TE|Austin Hooper|2|@ ATL|4,2,20,0
@@ -100,3 +107,5 @@ TE|Josh Cuevas|11|v BAL|3,1,8,0
 TE|Matt Hibner|11|v BAL|2,2,12,0
 TE|Cade Otton|12|@ TB|8,5,60,0
 TE|Bauer Sharp|12|@ TB|4,3,36,0
+TE|Gavin Bartholomew|13|@ MIN|2,1,0,0
+TE|T.J. Hockenson|13|@ MIN|4,4,68,0

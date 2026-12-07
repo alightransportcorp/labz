@@ -1,71 +1,11 @@
 {
- "built": "2026-12-06",
- "thru": "Week 13 Thursday games",
+ "built": "2026-12-07",
+ "thru": "Week 13 Sunday games",
  "slates": [
   {
-   "id": "w13-1206",
-   "label": "Week 13 \u00b7 Dec 6\u20137",
+   "id": "w13-1207",
+   "label": "Week 13 \u00b7 Mon Dec 7",
    "games": [
-    {
-     "a": "DET",
-     "h": "ATL",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "JAX",
-     "h": "CHI",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CIN",
-     "h": "CLE",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "WAS",
-     "h": "TEN",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "GB",
-     "h": "NO",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "SF",
-     "h": "NYG",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "LAC",
-     "h": "TB",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "MIA",
-     "h": "DEN",
-     "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "PHI",
-     "h": "ARI",
-     "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "CAR",
-     "h": "MIN",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "BUF",
-     "h": "NE",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "HOU",
-     "h": "PIT",
-     "t": "Sun 8:20 PM"
-    },
     {
      "a": "DAL",
      "h": "SEA",

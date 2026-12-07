@@ -12,6 +12,7 @@ QB|Mason Rudolph|2|NE|0-0-0|1-3-0
 QB|Mason Rudolph|5|IND|0-0-0|2--2-0
 QB|Mason Rudolph|10|CIN|2-0-0|1-9-0
 QB|Mason Rudolph|12|DEN|142-1-0|0-0-0
+QB|Mason Rudolph|13|HOU|286-1-1|5-2-0
 RB|Rico Dowdle|1|ATL|8-15-0|2-6-0
 RB|Rico Dowdle|2|NE|7-22-0|2-22-0
 RB|Rico Dowdle|6|TB|7-40-0|3-9-0
@@ -20,6 +21,7 @@ RB|Rico Dowdle|8|CLE|15-56-1|0-0-0
 RB|Rico Dowdle|10|CIN|5-26-0|2-8-0
 RB|Rico Dowdle|11|PHI|5-15-0|4-19-0
 RB|Rico Dowdle|12|DEN|11-71-0|1-3-0
+RB|Rico Dowdle|13|HOU|2-0-0|1--7-0
 RB|Travis Homer|2|NE|2-16-0|0-0-0
 RB|Travis Homer|3|CIN|1-0-0|0-0-0
 RB|Travis Homer|4|CLE|2--1-0|0-0-0
@@ -27,6 +29,7 @@ RB|Travis Homer|10|CIN|1-0-0|0-0-0
 RB|Lew Nichols|3|CIN|1-0-0|0-0-0
 RB|Lew Nichols|5|IND|1-6-0|0-0-0
 RB|Lew Nichols|10|CIN|6-43-0|1-2-0
+RB|Lew Nichols|13|HOU|2-3-0|0-0-0
 RB|Jaylen Warren|1|ATL|10-46-0|5-27-0
 RB|Jaylen Warren|2|NE|11-43-0|2-34-0
 RB|Jaylen Warren|3|CIN|17-127-0|3-49-0
@@ -38,6 +41,7 @@ RB|Jaylen Warren|8|CLE|17-143-1|1-0-0
 RB|Jaylen Warren|10|CIN|7-15-0|5-26-0
 RB|Jaylen Warren|11|PHI|9-28-0|2-1-0
 RB|Jaylen Warren|12|DEN|20-46-0|1-0-0
+RB|Jaylen Warren|13|HOU|18-63-0|3-24-0
 WR|Germie Bernard|2|NE|0-0-0|4-35-0
 WR|Germie Bernard|3|CIN|0-0-0|1-14-0
 WR|Germie Bernard|4|CLE|0-0-0|2-11-0
@@ -48,7 +52,9 @@ WR|Germie Bernard|8|CLE|0-0-0|5-30-0
 WR|Germie Bernard|10|CIN|1-10-0|0-0-0
 WR|Germie Bernard|11|PHI|0-0-0|6-40-0
 WR|Germie Bernard|12|DEN|0-0-0|1-58-0
+WR|Germie Bernard|13|HOU|1--4-0|1-7-0
 WR|Max Hurleman|11|PHI|0-0-0|6-61-1
+WR|Max Hurleman|13|HOU|0-0-0|2-56-0
 WR|Brandon Johnson|8|CLE|0-0-0|1-9-0
 WR|DK Metcalf|1|ATL|0-0-0|4-40-0
 WR|DK Metcalf|2|NE|0-0-0|4-27-0
@@ -61,10 +67,12 @@ WR|DK Metcalf|8|CLE|0-0-0|1-4-0
 WR|DK Metcalf|10|CIN|0-0-0|2-54-1
 WR|DK Metcalf|11|PHI|0-0-0|1-2-0
 WR|DK Metcalf|12|DEN|0-0-0|3-36-1
+WR|DK Metcalf|13|HOU|0-0-0|4-59-0
 WR|Michael Pittman Jr|1|ATL|0-0-0|3-58-0
 WR|Michael Pittman Jr|3|CIN|0-0-0|2-16-0
 WR|Michael Pittman Jr|4|CLE|0-0-0|2-15-0
 WR|Michael Pittman Jr|12|DEN|0-0-0|1-7-0
+WR|Michael Pittman Jr|13|HOU|0-0-0|2-29-0
 WR|Ben Skowronek|2|NE|0-0-0|1-2-0
 WR|Ben Skowronek|3|CIN|0-0-0|1-23-1
 WR|Ben Skowronek|4|CLE|0-0-0|1-7-0
@@ -77,6 +85,7 @@ WR|Roman Wilson|3|CIN|0-0-0|3-60-1
 WR|Roman Wilson|4|CLE|0-0-0|3-74-1
 WR|Roman Wilson|11|PHI|0-0-0|3-43-0
 WR|Roman Wilson|12|DEN|0-0-0|1-37-0
+WR|Roman Wilson|13|HOU|0-0-0|1-31-0
 TE|Pat Freiermuth|1|ATL|5-46-1|
 TE|Pat Freiermuth|2|NE|4-32-0|
 TE|Pat Freiermuth|3|CIN|2-30-0|
@@ -88,7 +97,9 @@ TE|Pat Freiermuth|8|CLE|2-35-0|
 TE|Pat Freiermuth|10|CIN|2-35-1|
 TE|Pat Freiermuth|11|PHI|5-39-0|
 TE|Pat Freiermuth|12|DEN|1-1-0|
+TE|Pat Freiermuth|13|HOU|4-28-1|
 TE|Robert Tonyan Jr|3|CIN|1-2-0|
+TE|Robert Tonyan Jr|13|HOU|1-5-0|
 TE|Darnell Washington|1|ATL|2-18-0|
 TE|Darnell Washington|2|NE|1-7-0|
 TE|Darnell Washington|3|CIN|3-67-0|
@@ -99,3 +110,4 @@ TE|Darnell Washington|7|NO|1-4-1|
 TE|Darnell Washington|8|CLE|3-94-0|
 TE|Darnell Washington|10|CIN|1-5-0|
 TE|Darnell Washington|11|PHI|3-22-0|
+TE|Darnell Washington|13|HOU|1-54-0|

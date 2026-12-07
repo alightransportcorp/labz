@@ -2,6 +2,7 @@ QB|Max Brosmer|9|BUF|58-0-0|0-0-0
 QB|Kirk Cousins|10|GB|207-2-1|3-11-0
 QB|Kirk Cousins|11|SF|235-0-1|1-0-0
 QB|Kirk Cousins|12|ATL|186-1-1|5--2-0
+QB|Kirk Cousins|13|CAR|382-2-1|6-4-0
 QB|Kyler Murray|1|GB|18-0-1|2-9-0
 QB|Kyler Murray|3|TB|168-1-1|2-17-0
 QB|Kyler Murray|4|MIA|247-0-0|6-16-0
@@ -24,6 +25,7 @@ RB|DeeJay Dallas|5|NO|0-0-0|1-11-0
 RB|DeeJay Dallas|8|DET|1-4-0|0-0-0
 RB|DeeJay Dallas|9|BUF|0-0-0|1-2-0
 RB|DeeJay Dallas|11|SF|0-0-0|1-10-0
+RB|DeeJay Dallas|13|CAR|0-0-0|1-9-0
 RB|Aaron Jones Sr.|1|GB|12-40-1|0-0-0
 RB|Aaron Jones Sr.|2|CHI|23-105-0|0-0-0
 RB|Aaron Jones Sr.|3|TB|17-58-0|5-34-0
@@ -35,6 +37,7 @@ RB|Aaron Jones Sr.|9|BUF|5-16-0|1-5-0
 RB|Aaron Jones Sr.|10|GB|11-47-1|1-8-0
 RB|Aaron Jones Sr.|11|SF|8-30-1|1-13-0
 RB|Aaron Jones Sr.|12|ATL|9-40-1|3-10-0
+RB|Aaron Jones Sr.|13|CAR|11-56-0|2-32-1
 RB|Jordan Mason|1|GB|15-59-1|0-0-0
 RB|Jordan Mason|7|IND|15-68-0|0-0-0
 RB|Jordan Mason|8|DET|8-20-0|0-0-0
@@ -42,17 +45,20 @@ RB|Jordan Mason|9|BUF|6-35-0|2-7-0
 RB|Jordan Mason|10|GB|16-59-0|0-0-0
 RB|Jordan Mason|11|SF|11-38-0|1--1-0
 RB|Jordan Mason|12|ATL|12-58-1|1-7-0
+RB|Jordan Mason|13|CAR|14-55-1|0-0-0
 WR|Jordan Addison|2|CHI|0-0-0|2-21-0
 WR|Jordan Addison|3|TB|0-0-0|5-90-1
 WR|Jordan Addison|4|MIA|1--1-0|4-52-0
 WR|Jordan Addison|7|IND|1-3-0|2-20-0
 WR|Jordan Addison|8|DET|0-0-0|3-66-0
 WR|Jordan Addison|9|BUF|0-0-0|2-28-0
+WR|Jordan Addison|13|CAR|0-0-0|4-21-0
 WR|Tai Felton|4|MIA|0-0-0|1-14-0
 WR|Tai Felton|5|NO|0-0-0|2-27-0
 WR|Tai Felton|10|GB|0-0-0|3-33-0
 WR|Tai Felton|11|SF|0-0-0|6-42-0
 WR|Tai Felton|12|ATL|1-11-0|0-0-0
+WR|Tai Felton|13|CAR|1-22-0|3-33-0
 WR|Justin Jefferson|1|GB|0-0-0|8-92-2
 WR|Justin Jefferson|2|CHI|0-0-0|3-55-0
 WR|Justin Jefferson|3|TB|0-0-0|2-32-0
@@ -63,6 +69,7 @@ WR|Justin Jefferson|9|BUF|0-0-0|3-58-0
 WR|Justin Jefferson|10|GB|0-0-0|9-74-0
 WR|Justin Jefferson|11|SF|1-1-0|7-86-0
 WR|Justin Jefferson|12|ATL|0-0-0|8-74-0
+WR|Justin Jefferson|13|CAR|0-0-0|13-219-1
 WR|Jauan Jennings|3|TB|0-0-0|1-1-0
 WR|Jauan Jennings|4|MIA|0-0-0|1-8-0
 WR|Jauan Jennings|7|IND|0-0-0|2-34-0
@@ -81,6 +88,7 @@ TE|Gavin Bartholomew|5|NO|5-33-0|
 TE|Gavin Bartholomew|7|IND|1-17-0|
 TE|Gavin Bartholomew|10|GB|3-36-1|
 TE|Gavin Bartholomew|11|SF|1-5-0|
+TE|Gavin Bartholomew|13|CAR|1-0-0|
 TE|T.J. Hockenson|1|GB|4-36-1|
 TE|T.J. Hockenson|2|CHI|3-29-0|
 TE|T.J. Hockenson|3|TB|2-11-0|
@@ -91,6 +99,7 @@ TE|T.J. Hockenson|8|DET|4-58-1|
 TE|T.J. Hockenson|9|BUF|4-33-0|
 TE|T.J. Hockenson|11|SF|6-55-0|
 TE|T.J. Hockenson|12|ATL|5-73-1|
+TE|T.J. Hockenson|13|CAR|4-68-0|
 TE|Josh Oliver|1|GB|2-22-0|
 TE|Josh Oliver|2|CHI|1-24-0|
 TE|Ben Yurosek|5|NO|1-10-0|

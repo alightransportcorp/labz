@@ -11,6 +11,8 @@ QB|Daniel Jones|10|@ IND|11,22,108,1,2,5,9,0
 QB|Josh Allen|11|@ BUF|27,45,304,1,2,0,0,0
 QB|Kyle Allen|11|@ BUF|0,0,0,0,0,1,-1,0
 QB|Geno Smith|12|v NYJ|14,22,243,1,0,2,-2,0
+QB|Bo Nix|13|@ DEN|23,27,258,3,0,2,1,0
+QB|Jarrett Stidham|13|@ DEN|1,2,14,0,0,2,-2,0
 RB|Connor Heyward|1|@ LV|1,1,0,0,0,0,0
 RB|Ashton Jeanty|1|@ LV|23,102,0,6,6,45,2
 RB|Mike Washington Jr.|1|@ LV|7,41,0,0,0,0,0
@@ -42,6 +44,10 @@ RB|Ty Johnson|11|@ BUF|1,2,0,8,7,55,0
 RB|Braelon Allen|12|v NYJ|13,54,0,2,1,20,0
 RB|Andrew Beck|12|v NYJ|2,3,1,0,0,0,0
 RB|Breece Hall|12|v NYJ|11,23,0,2,0,0,0
+RB|Tyler Badie|13|@ DEN|8,24,0,0,0,0,0
+RB|Jonah Coleman|13|@ DEN|18,90,1,1,1,3,0
+RB|RJ Harvey|13|@ DEN|4,17,0,5,5,49,1
+RB|Adam Prentice|13|@ DEN|1,3,0,0,0,0,0
 WR|Jack Bech|1|@ LV|0,0,0,4,3,23,1
 WR|Malik Benson|1|@ LV|1,-8,0,2,1,6,0
 WR|Jalen Nailor|1|@ LV|0,0,0,5,3,27,0
@@ -85,6 +91,10 @@ WR|Tyrell Shavers|11|@ BUF|0,0,0,2,0,0,0
 WR|Adonai Mitchell|12|v NYJ|0,0,0,4,3,65,1
 WR|Isaiah Williams|12|v NYJ|1,-3,0,2,1,5,0
 WR|Garrett Wilson|12|v NYJ|0,0,0,5,4,94,0
+WR|Pat Bryant|13|@ DEN|0,0,0,8,8,115,2
+WR|Troy Franklin|13|@ DEN|0,0,0,3,1,14,0
+WR|Marvin Mims Jr.|13|@ DEN|2,-13,0,3,3,41,0
+WR|Jaylen Waddle|13|@ DEN|2,12,0,5,5,44,0
 TE|Michael Mayer|1|@ LV|7,6,32,0
 TE|George Kittle|2|@ SF|4,4,80,1
 TE|Jake Briningstool|3|v KC|1,0,0,0
@@ -109,3 +119,6 @@ TE|Dawson Knox|11|@ BUF|3,2,31,0
 TE|Keleki Latu|11|@ BUF|4,1,30,0
 TE|Kenyon Sadiq|12|v NYJ|2,2,9,0
 TE|Mason Taylor|12|v NYJ|3,3,50,0
+TE|Nate Adkins|13|@ DEN|1,1,6,0
+TE|Evan Engram|13|@ DEN|0,0,0,0
+TE|Adam Trautman|13|@ DEN|1,0,0,0

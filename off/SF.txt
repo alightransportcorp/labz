@@ -12,6 +12,7 @@ QB|Brock Purdy|7|ATL|288-1-2|2-5-0
 QB|Brock Purdy|9|LV|232-2-1|7-40-1
 QB|Brock Purdy|10|DAL|389-3-0|2-21-0
 QB|Brock Purdy|11|MIN|255-3-0|0-0-0
+QB|Brock Purdy|13|NYG|308-4-0|5-10-0
 RB|Kaelon Black|1|LAR|14-65-0|1-5-0
 RB|Kaelon Black|2|MIA|7-25-0|0-0-0
 RB|Kaelon Black|3|ARI|4-17-0|0-0-0
@@ -23,6 +24,7 @@ RB|Kaelon Black|9|LV|11-70-0|0-0-0
 RB|Kaelon Black|10|DAL|11-53-1|2-13-0
 RB|Kaelon Black|11|MIN|6-8-0|1-7-0
 RB|Kaelon Black|12|SEA|3-6-0|0-0-0
+RB|Kaelon Black|13|NYG|6-25-0|1-6-0
 RB|Jordan James|2|MIA|4-15-0|0-0-0
 RB|Jordan James|7|ATL|1-6-0|1-11-0
 RB|Jordan James|9|LV|3-11-0|0-0-0
@@ -44,9 +46,11 @@ RB|Christian McCaffrey|9|LV|18-68-1|2-19-1
 RB|Christian McCaffrey|10|DAL|13-62-1|4-161-2
 RB|Christian McCaffrey|11|MIN|12-49-1|2-13-0
 RB|Christian McCaffrey|12|SEA|13-55-0|5-26-1
+RB|Christian McCaffrey|13|NYG|15-95-0|5-43-1
 WR|Keenan Allen|10|DAL|0-0-0|5-61-0
 WR|Keenan Allen|11|MIN|0-0-0|3-38-0
 WR|Keenan Allen|12|SEA|0-0-0|2-13-0
+WR|Keenan Allen|13|NYG|0-0-0|7-99-1
 WR|Brandin Cooks|5|SEA|0-0-0|1-7-1
 WR|Brandin Cooks|6|WAS|0-0-0|1-13-0
 WR|Brandin Cooks|7|ATL|0-0-0|1-13-0
@@ -63,6 +67,7 @@ WR|Mike Evans|5|SEA|0-0-0|7-113-1
 WR|Mike Evans|6|WAS|0-0-0|3-94-0
 WR|Mike Evans|11|MIN|0-0-0|6-109-1
 WR|Mike Evans|12|SEA|0-0-0|2-39-0
+WR|Mike Evans|13|NYG|0-0-0|4-54-0
 WR|KhaDarel Hodge|2|MIA|0-0-0|1-18-0
 WR|KhaDarel Hodge|9|LV|0-0-0|1-17-0
 WR|Demarcus Robinson|1|LAR|0-0-0|2-50-1
@@ -82,10 +87,12 @@ WR|Jordan Watkins|7|ATL|0-0-0|3-56-0
 WR|Jordan Watkins|9|LV|0-0-0|4-86-1
 WR|Jordan Watkins|10|DAL|0-0-0|2-49-0
 WR|Jordan Watkins|11|MIN|0-0-0|1-19-0
+WR|Jordan Watkins|13|NYG|1-9-0|3-30-0
 TE|Luke Farrell|1|LAR|2-19-0|
 TE|Luke Farrell|7|ATL|1-14-0|
 TE|Luke Farrell|11|MIN|1-7-0|
 TE|Luke Farrell|12|SEA|1-5-0|
+TE|Luke Farrell|13|NYG|2-18-1|
 TE|George Kittle|1|LAR|2-12-0|
 TE|George Kittle|2|MIA|4-80-1|
 TE|George Kittle|3|ARI|6-82-2|
@@ -97,3 +104,4 @@ TE|George Kittle|9|LV|4-58-0|
 TE|George Kittle|10|DAL|6-74-0|
 TE|George Kittle|11|MIN|3-34-2|
 TE|George Kittle|12|SEA|2-55-1|
+TE|George Kittle|13|NYG|3-58-1|
