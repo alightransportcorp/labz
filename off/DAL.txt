@@ -1,3 +1,4 @@
+QB|Sam Howell|13|SEA|20-0-0|0-0-0
 QB|Dak Prescott|1|NYG|175-2-1|2-14-0
 QB|Dak Prescott|2|WAS|279-4-0|4-26-0
 QB|Dak Prescott|3|BAL|276-1-0|4-19-0
@@ -10,6 +11,7 @@ QB|Dak Prescott|9|IND|335-2-0|2-1-0
 QB|Dak Prescott|10|SF|343-5-1|4-7-0
 QB|Dak Prescott|11|TEN|325-4-0|4-9-1
 QB|Dak Prescott|12|PHI|291-2-1|2-19-1
+QB|Dak Prescott|13|SEA|193-1-2|4-21-0
 RB|Israel Abanikanda|10|SF|2-8-0|1-2-0
 RB|Jashaun Corbin|11|TEN|5-32-0|1-5-0
 RB|Jashaun Corbin|12|PHI|5-21-0|0-0-0
@@ -29,6 +31,8 @@ RB|Hunter Luepke|6|GB|0-0-0|3-9-0
 RB|Hunter Luepke|7|PHI|1-3-0|0-0-0
 RB|Hunter Luepke|10|SF|1-9-0|1-6-0
 RB|Hunter Luepke|12|PHI|0-0-0|1-3-0
+RB|Hunter Luepke|13|SEA|1-4-0|0-0-0
+RB|Kendre Miller|13|SEA|7-18-0|0-0-0
 RB|Javonte Williams|1|NYG|12-41-1|5-31-1
 RB|Javonte Williams|2|WAS|12-30-0|3-20-0
 RB|Javonte Williams|3|BAL|19-98-1|2-5-0
@@ -41,6 +45,7 @@ RB|Javonte Williams|9|IND|20-101-1|4-23-0
 RB|Javonte Williams|10|SF|16-63-0|1-4-0
 RB|Javonte Williams|11|TEN|18-67-1|3-24-1
 RB|Javonte Williams|12|PHI|29-101-2|3-22-1
+RB|Javonte Williams|13|SEA|14-32-0|3-14-0
 WR|Camden Brown|12|PHI|0-0-0|1-19-0
 WR|Ryan Flournoy|1|NYG|0-0-0|2-22-0
 WR|Ryan Flournoy|2|WAS|0-0-0|5-23-0
@@ -53,6 +58,7 @@ WR|Ryan Flournoy|8|ARI|1-3-0|3-38-1
 WR|Ryan Flournoy|9|IND|0-0-0|2-53-0
 WR|Ryan Flournoy|10|SF|0-0-0|6-71-1
 WR|Ryan Flournoy|11|TEN|0-0-0|1-11-0
+WR|Ryan Flournoy|13|SEA|0-0-0|4-33-0
 WR|CeeDee Lamb|1|NYG|1-0-0|5-44-1
 WR|CeeDee Lamb|2|WAS|0-0-0|8-153-2
 WR|CeeDee Lamb|3|BAL|0-0-0|7-112-0
@@ -65,6 +71,7 @@ WR|CeeDee Lamb|9|IND|0-0-0|10-195-1
 WR|CeeDee Lamb|10|SF|0-0-0|7-72-1
 WR|CeeDee Lamb|11|TEN|0-0-0|11-132-1
 WR|CeeDee Lamb|12|PHI|0-0-0|7-134-0
+WR|CeeDee Lamb|13|SEA|0-0-0|5-99-1
 WR|Jonathan Mingo|1|NYG|0-0-0|1-10-0
 WR|Jonathan Mingo|5|TB|0-0-0|2-20-0
 WR|Jonathan Mingo|9|IND|0-0-0|1-23-0
@@ -79,6 +86,7 @@ WR|George Pickens|8|ARI|0-0-0|2-48-0
 WR|George Pickens|10|SF|0-0-0|11-145-3
 WR|George Pickens|11|TEN|1-6-0|7-102-1
 WR|George Pickens|12|PHI|0-0-0|5-67-0
+WR|George Pickens|13|SEA|0-0-0|3-23-0
 WR|KaVontae Turpin|1|NYG|0-0-0|1-8-0
 WR|KaVontae Turpin|2|WAS|1-1-0|0-0-0
 WR|KaVontae Turpin|3|BAL|1-9-1|1-9-0
@@ -99,6 +107,7 @@ TE|Luke Schoonmaker|3|BAL|1-9-0|
 TE|Luke Schoonmaker|5|TB|1-9-0|
 TE|Luke Schoonmaker|10|SF|1-12-0|
 TE|Luke Schoonmaker|11|TEN|1-6-0|
+TE|Luke Schoonmaker|13|SEA|1-19-0|
 TE|Brevyn Spann-Ford|1|NYG|2-14-0|
 TE|Brevyn Spann-Ford|3|BAL|1-19-0|
 TE|Brevyn Spann-Ford|6|GB|4-35-0|
@@ -108,3 +117,4 @@ TE|Brevyn Spann-Ford|9|IND|2-20-0|
 TE|Brevyn Spann-Ford|10|SF|1-26-0|
 TE|Brevyn Spann-Ford|11|TEN|2-5-1|
 TE|Brevyn Spann-Ford|12|PHI|1-15-0|
+TE|Brevyn Spann-Ford|13|SEA|2-25-0|

@@ -9,6 +9,8 @@ QB|Caleb Williams|8|v CHI|24,34,247,1,0,2,1,0
 QB|Gardner Minshew II|9|v ARI|21,30,166,0,0,1,4,0
 QB|Fernando Mendoza|10|@ LV|17,29,143,0,0,6,22,1
 QB|Mac Jones|12|@ SF|18,35,225,2,1,6,18,0
+QB|Sam Howell|13|v DAL|2,3,20,0,0,0,0,0
+QB|Dak Prescott|13|v DAL|16,24,193,1,2,4,21,0
 RB|Corey Kiner|1|v NE|6,11,0,0,0,0,0
 RB|Lan Larison|1|v NE|0,0,0,2,2,9,0
 RB|Rhamondre Stevenson|1|v NE|18,51,0,6,5,44,0
@@ -36,6 +38,9 @@ RB|Ashton Jeanty|10|@ LV|9,18,0,4,4,46,0
 RB|Mike Washington Jr.|10|@ LV|8,23,0,1,1,4,0
 RB|Kaelon Black|12|@ SF|3,6,0,0,0,0,0
 RB|Christian McCaffrey|12|@ SF|13,55,0,6,5,26,1
+RB|Hunter Luepke|13|v DAL|1,4,0,0,0,0,0
+RB|Kendre Miller|13|v DAL|7,18,0,0,0,0,0
+RB|Javonte Williams|13|v DAL|14,32,0,3,3,14,0
 WR|A.J. Brown|1|v NE|0,0,0,4,3,26,0
 WR|Romeo Doubs|1|v NE|0,0,0,3,0,0,0
 WR|DeMario Douglas|1|v NE|0,0,0,7,5,20,0
@@ -82,6 +87,10 @@ WR|Cody White|10|@ LV|0,0,0,1,1,22,0
 WR|Keenan Allen|12|@ SF|0,0,0,3,2,13,0
 WR|Mike Evans|12|@ SF|0,0,0,8,2,39,0
 WR|Deebo Samuel Sr.|12|@ SF|5,22,0,8,6,87,0
+WR|Camden Brown|13|v DAL|0,0,0,1,0,0,0
+WR|Ryan Flournoy|13|v DAL|0,0,0,5,4,33,0
+WR|CeeDee Lamb|13|v DAL|0,0,0,9,5,99,1
+WR|George Pickens|13|v DAL|0,0,0,5,3,23,0
 TE|Hunter Henry|1|v NE|3,3,26,0
 TE|Eli Raridon|1|v NE|1,1,2,1
 TE|Trey McBride|2|@ ARI|10,8,41,1
@@ -103,3 +112,5 @@ TE|Michael Mayer|10|@ LV|3,2,16,0
 TE|Ian Thomas|10|@ LV|1,1,13,0
 TE|Luke Farrell|12|@ SF|2,1,5,0
 TE|George Kittle|12|@ SF|8,2,55,1
+TE|Luke Schoonmaker|13|v DAL|1,1,19,0
+TE|Brevyn Spann-Ford|13|v DAL|3,2,25,0
