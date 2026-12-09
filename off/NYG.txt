@@ -19,8 +19,8 @@ QB|Jameis Winston|10|WAS|0-0-0|2-1-0
 QB|Jameis Winston|11|JAX|0-0-0|3-5-1
 QB|Jameis Winston|12|IND|0-0-0|2-2-1
 QB|Jameis Winston|13|SF|0-0-0|2-3-1
-RB|Gregory Desrosiers|9|PHI|3-20-0|0-0-0
-RB|Gregory Desrosiers|13|SF|2-4-0|1-3-0
+RB|Gregory Desrosiers Jr.|9|PHI|3-20-0|0-0-0
+RB|Gregory Desrosiers Jr.|13|SF|2-4-0|1-3-0
 RB|Najee Harris|2|LAR|4-6-0|0-0-0
 RB|Najee Harris|3|TEN|9-52-0|0-0-0
 RB|Najee Harris|4|ARI|9-30-0|0-0-0

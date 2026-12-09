@@ -33,7 +33,7 @@ RB|Javonte Williams|7|v DAL|25,155,1,0,0,0,0
 RB|Austin Ekeler|8|@ WAS|8,36,0,0,0,0,0
 RB|Jeremy McNichols|8|@ WAS|5,21,0,1,1,7,0
 RB|Rachaad White|8|@ WAS|11,55,1,3,2,5,0
-RB|Gregory Desrosiers|9|v NYG|3,20,0,0,0,0,0
+RB|Gregory Desrosiers Jr.|9|v NYG|3,20,0,0,0,0,0
 RB|Devin Singletary|9|v NYG|21,31,0,3,2,8,0
 RB|Rico Dowdle|11|v PIT|5,15,0,5,4,19,0
 RB|Jaylen Warren|11|v PIT|9,28,0,3,2,1,0

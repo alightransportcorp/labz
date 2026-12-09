@@ -42,7 +42,7 @@ RB|Aaron Jones Sr.|11|v MIN|8,30,1,1,1,13,0
 RB|Jordan Mason|11|v MIN|11,38,0,1,1,-1,0
 RB|Zach Charbonnet|12|v SEA|15,58,0,3,3,12,0
 RB|Jadarian Price|12|v SEA|8,27,0,1,1,7,0
-RB|Gregory Desrosiers|13|@ NYG|2,4,0,1,1,3,0
+RB|Gregory Desrosiers Jr.|13|@ NYG|2,4,0,1,1,3,0
 RB|Phil Mafah|13|@ NYG|6,21,0,0,0,0,0
 RB|Patrick Ricard|13|@ NYG|0,0,0,1,1,5,0
 RB|Devin Singletary|13|@ NYG|8,21,0,2,2,11,1
