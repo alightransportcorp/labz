@@ -1,16 +1,11 @@
 {
- "built": "2026-12-10",
- "thru": "Week 13 Monday games",
+ "built": "2026-12-11",
+ "thru": "Week 14 Thursday games",
  "slates": [
   {
-   "id": "w14-1210",
-   "label": "Week 14 \u00b7 Dec 10\u201314",
+   "id": "w14-1213",
+   "label": "Week 14 \u00b7 Dec 13\u201314",
    "games": [
-    {
-     "a": "MIN",
-     "h": "NE",
-     "t": "Thu 8:15 PM"
-    },
     {
      "a": "KC",
      "h": "CIN",
