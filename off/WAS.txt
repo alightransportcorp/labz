@@ -8,6 +8,7 @@ QB|Jayden Daniels|10|NYG|249-3-2|11-28-0
 QB|Jayden Daniels|11|CIN|289-0-0|6-55-0
 QB|Jayden Daniels|12|ARI|160-0-1|5-27-0
 QB|Jayden Daniels|13|TEN|0-0-0|1-4-0
+QB|Jayden Daniels|14|HOU|79-1-0|9-75-0
 QB|Athan Kaliakmanis|4|IND|186-1-1|3-16-0
 QB|Marcus Mariota|2|DAL|111-1-0|1-3-0
 QB|Marcus Mariota|3|SEA|183-3-0|5-11-0
@@ -25,6 +26,7 @@ RB|Jacory Croskey-Merritt|5|NYG|11-82-1|0-0-0
 RB|Jacory Croskey-Merritt|11|CIN|13-54-1|2-23-0
 RB|Jacory Croskey-Merritt|12|ARI|12-14-2|2-3-0
 RB|Jacory Croskey-Merritt|13|TEN|14-45-1|1-4-0
+RB|Jacory Croskey-Merritt|14|HOU|17-130-0|1-4-0
 RB|Austin Ekeler|4|IND|4-29-0|1-11-0
 RB|Austin Ekeler|5|NYG|3--1-0|1-15-0
 RB|Austin Ekeler|6|SF|1-3-0|2-4-0
@@ -34,6 +36,7 @@ RB|Austin Ekeler|10|NYG|9-26-0|4-26-0
 RB|Austin Ekeler|11|CIN|7-41-0|2-3-0
 RB|Austin Ekeler|12|ARI|6-30-0|2-9-0
 RB|Austin Ekeler|13|TEN|2-5-0|2-27-0
+RB|Austin Ekeler|14|HOU|5-26-1|1-2-0
 RB|Robert Henry Jr.|10|NYG|2-4-0|0-0-0
 RB|Jeremy McNichols|6|SF|5-13-0|0-0-0
 RB|Jeremy McNichols|8|PHI|5-21-0|1-7-0
@@ -47,6 +50,7 @@ RB|Rachaad White|8|PHI|11-55-1|2-5-0
 RB|Rachaad White|9|LAR|7-28-0|2-41-0
 RB|Rachaad White|10|NYG|11-47-0|1-5-0
 RB|Rachaad White|12|ARI|4-12-0|1-4-0
+RB|Rachaad White|14|HOU|5-21-0|1-4-0
 WR|Jaden Bradley|9|LAR|0-0-0|1-12-0
 WR|Dyami Brown|2|DAL|0-0-0|4-21-0
 WR|Dyami Brown|4|IND|0-0-0|3-65-0
@@ -73,8 +77,10 @@ WR|Stefon Diggs|10|NYG|0-0-0|6-83-1
 WR|Stefon Diggs|11|CIN|0-0-0|4-45-0
 WR|Stefon Diggs|12|ARI|0-0-0|7-66-0
 WR|Stefon Diggs|13|TEN|0-0-0|3-30-0
+WR|Stefon Diggs|14|HOU|0-0-0|4-48-0
 WR|Van Jefferson|9|LAR|0-0-0|5-58-1
 WR|Van Jefferson|13|TEN|0-0-0|1-27-0
+WR|Van Jefferson|14|HOU|0-0-0|1-4-0
 WR|Jaylin Lane|1|PHI|0-0-0|1-4-0
 WR|Jaylin Lane|3|SEA|0-0-0|1-21-0
 WR|Luke McCaffrey|9|LAR|0-0-0|1-6-0
@@ -98,6 +104,7 @@ TE|John Bates|1|PHI|2-13-0|
 TE|John Bates|3|SEA|1-9-0|
 TE|John Bates|5|NYG|1-1-0|
 TE|John Bates|6|SF|1-4-0|
+TE|John Bates|14|HOU|1-5-1|
 TE|Chig Okonkwo|1|PHI|2-16-0|
 TE|Chig Okonkwo|4|IND|2-5-0|
 TE|Chig Okonkwo|5|NYG|4-60-0|
@@ -108,6 +115,7 @@ TE|Chig Okonkwo|10|NYG|4-24-0|
 TE|Chig Okonkwo|11|CIN|4-66-0|
 TE|Chig Okonkwo|12|ARI|4-28-0|
 TE|Chig Okonkwo|13|TEN|2-12-0|
+TE|Chig Okonkwo|14|HOU|3-12-0|
 TE|Ben Sinnott|2|DAL|1-6-0|
 TE|Ben Sinnott|10|NYG|4-42-1|
 TE|Ben Sinnott|13|TEN|2-29-0|

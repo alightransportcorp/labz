@@ -10,6 +10,7 @@ QB|Michael Penix Jr.|10|@ ATL|23,43,286,0,1,4,29,0
 QB|Josh Johnson|11|v ARI|18,31,155,1,0,2,5,0
 QB|Josh Allen|12|@ BUF|10,21,81,0,2,7,43,0
 QB|Matthew Stafford|13|@ LAR|14,22,126,1,0,3,12,0
+QB|Joe Burrow|14|@ CIN|20,31,217,0,0,6,20,1
 RB|J.K. Dobbins|1|v DEN|8,36,0,0,0,0,0
 RB|RJ Harvey|1|v DEN|3,18,0,4,4,23,0
 RB|Seth McGowan|2|v IND|2,0,0,0,0,0,0
@@ -39,6 +40,8 @@ RB|Ray Davis|12|@ BUF|4,6,0,1,0,0,0
 RB|Ty Johnson|12|@ BUF|0,0,0,2,2,12,0
 RB|Blake Corum|13|@ LAR|19,107,0,2,2,3,0
 RB|Kyren Williams|13|@ LAR|4,14,0,2,1,1,0
+RB|Chase Brown|14|@ CIN|17,80,1,5,4,30,0
+RB|Samaje Perine|14|@ CIN|6,14,0,1,1,7,0
 WR|Pat Bryant|1|v DEN|0,0,0,6,4,42,0
 WR|Troy Franklin|1|v DEN|1,5,0,1,0,0,0
 WR|Courtland Sutton|1|v DEN|0,0,0,5,2,11,0
@@ -87,6 +90,10 @@ WR|Tutu Atwell|13|@ LAR|0,0,0,1,1,11,0
 WR|CJ Daniels|13|@ LAR|0,0,0,2,0,0,0
 WR|Konata Mumpfield|13|@ LAR|0,0,0,4,3,33,0
 WR|Xavier Smith|13|@ LAR|1,3,0,1,0,0,0
+WR|Ja'Marr Chase|14|@ CIN|0,0,0,8,7,80,0
+WR|Tee Higgins|14|@ CIN|0,0,0,6,3,46,0
+WR|Dohnte Meyers|14|@ CIN|2,16,0,0,0,0,0
+WR|Colbie Young|14|@ CIN|0,0,0,1,1,1,0
 TE|Evan Engram|1|v DEN|5,4,43,1
 TE|Adam Trautman|1|v DEN|3,2,10,0
 TE|Drew Ogletree|2|v IND|1,0,0,0
@@ -114,3 +121,5 @@ TE|Dawson Knox|12|@ BUF|1,0,0,0
 TE|Tyler Higbee|13|@ LAR|3,2,33,0
 TE|Max Klare|13|@ LAR|2,1,16,1
 TE|Colby Parkinson|13|@ LAR|4,4,29,0
+TE|Jack Endries|14|@ CIN|2,2,14,0
+TE|Mike Gesicki|14|@ CIN|4,2,39,0

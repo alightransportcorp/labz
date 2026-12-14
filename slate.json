@@ -1,76 +1,11 @@
 {
- "built": "2026-12-13",
- "thru": "Week 14 Thursday games",
+ "built": "2026-12-14",
+ "thru": "Week 14 Sunday games",
  "slates": [
   {
-   "id": "w14-1213",
-   "label": "Week 14 \u00b7 Dec 13\u201314",
+   "id": "w14-1214",
+   "label": "Week 14 \u00b7 Mon Dec 14",
    "games": [
-    {
-     "a": "KC",
-     "h": "CIN",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "ATL",
-     "h": "CLE",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "TEN",
-     "h": "DET",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CHI",
-     "h": "MIA",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "DEN",
-     "h": "NYJ",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "IND",
-     "h": "PHI",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "HOU",
-     "h": "WAS",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "NO",
-     "h": "CAR",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "TB",
-     "h": "BAL",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "LAC",
-     "h": "LV",
-     "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "LAR",
-     "h": "SF",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "NYG",
-     "h": "SEA",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "BUF",
-     "h": "GB",
-     "t": "Sun 8:20 PM"
-    },
     {
      "a": "PIT",
      "h": "JAX",

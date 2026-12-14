@@ -11,6 +11,7 @@ QB|Brock Purdy|9|@ SF|17,25,232,2,1,7,40,1
 QB|Drew Lock|10|v SEA|14,17,240,2,0,6,20,0
 QB|Bo Nix|11|@ DEN|19,35,225,1,1,6,5,0
 QB|Deshaun Watson|12|@ CLE|24,37,270,1,0,4,26,0
+QB|Justin Herbert|14|v LAC|18,26,272,3,1,9,57,1
 RB|De'Von Achane|1|v MIA|11,36,0,5,4,30,0
 RB|Jaylen Wright|1|v MIA|1,-1,0,0,0,0,0
 RB|Omarion Hampton|2|@ LAC|23,94,1,2,2,21,0
@@ -43,6 +44,8 @@ RB|Adam Prentice|11|@ DEN|1,3,0,0,0,0,0
 RB|Cody Schrader|11|@ DEN|1,3,0,0,0,0,0
 RB|Quinshon Judkins|12|@ CLE|12,42,0,2,2,24,0
 RB|Dylan Sampson|12|@ CLE|3,11,0,5,3,20,0
+RB|Omarion Hampton|14|v LAC|16,52,1,1,1,7,0
+RB|Keaton Mitchell|14|v LAC|1,0,0,0,0,0,0
 WR|Chris Bell|1|v MIA|0,0,0,2,1,25,0
 WR|Kevin Coleman Jr.|1|v MIA|0,0,0,2,0,0,0
 WR|Caleb Douglas|1|v MIA|0,0,0,7,5,94,0
@@ -88,6 +91,10 @@ WR|Jaylen Waddle|11|@ DEN|0,0,0,6,3,61,0
 WR|KC Concepcion Jr.|12|@ CLE|1,1,0,8,5,62,0
 WR|Jerry Jeudy|12|@ CLE|0,0,0,8,5,70,1
 WR|Tylan Wallace|12|@ CLE|0,0,0,6,3,42,0
+WR|Derius Davis|14|v LAC|0,0,0,1,1,14,0
+WR|Quentin Johnston|14|v LAC|0,0,0,8,5,136,1
+WR|Keandre Lambert-Smith|14|v LAC|0,0,0,1,0,0,0
+WR|Ladd McConkey|14|v LAC|0,0,0,7,6,60,1
 TE|Greg Dulcich|1|v MIA|2,2,18,0
 TE|Will Kacmarek|1|v MIA|1,0,0,0
 TE|Oronde Gadsden|2|@ LAC|2,2,18,1
@@ -114,3 +121,6 @@ TE|Evan Engram|11|@ DEN|8,6,74,0
 TE|Adam Trautman|11|@ DEN|1,1,1,1
 TE|Harold Fannin Jr.|12|@ CLE|7,6,52,0
 TE|Blake Whiteheart|12|@ CLE|1,0,0,0
+TE|Oronde Gadsden|14|v LAC|2,2,23,1
+TE|Charlie Kolar|14|v LAC|2,1,8,0
+TE|David Njoku|14|v LAC|3,2,24,0

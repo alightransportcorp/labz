@@ -12,6 +12,7 @@ QB|Tyler Shough|10|@ NO|25,35,187,1,1,6,25,0
 QB|Jacoby Brissett|11|v BAL|24,37,276,1,1,2,7,0
 QB|Baker Mayfield|12|@ TB|31,46,323,1,2,2,20,0
 QB|Kirk Cousins|13|@ MIN|28,42,382,2,1,6,4,0
+QB|Spencer Rattler|14|v NO|24,35,327,2,2,4,18,2
 RB|Kyle Monangai|1|v CHI|10,100,1,2,2,24,0
 RB|D'Andre Swift|1|v CHI|18,124,3,1,1,10,0
 RB|Bijan Robinson|2|@ ATL|16,72,0,4,3,9,0
@@ -42,6 +43,9 @@ RB|Sean Tucker|12|@ TB|0,0,0,1,1,9,0
 RB|DeeJay Dallas|13|@ MIN|0,0,0,1,1,9,0
 RB|Aaron Jones Sr.|13|@ MIN|11,56,0,3,2,32,1
 RB|Jordan Mason|13|@ MIN|14,55,1,2,0,0,0
+RB|Audric Estimé|14|v NO|4,8,0,0,0,0,0
+RB|Travis Etienne Jr.|14|v NO|10,22,1,3,3,37,0
+RB|Alvin Kamara|14|v NO|0,0,0,1,1,5,0
 WR|Luther Burden III|1|v CHI|1,2,0,5,5,63,0
 WR|Rome Odunze|1|v CHI|0,0,0,3,2,52,0
 WR|Kalif Raymond|1|v CHI|0,0,0,9,8,84,0
@@ -86,6 +90,9 @@ WR|Tez Johnson|12|@ TB|0,0,0,3,1,23,0
 WR|Jordan Addison|13|@ MIN|0,0,0,5,4,21,0
 WR|Tai Felton|13|@ MIN|1,22,0,3,3,33,0
 WR|Justin Jefferson|13|@ MIN|0,0,0,19,13,219,1
+WR|Chris Olave|14|v NO|0,0,0,11,7,146,1
+WR|Jordyn Tyson|14|v NO|0,0,0,5,3,26,1
+WR|Devaughn Vele|14|v NO|0,0,0,4,3,31,0
 TE|Cole Kmet|1|v CHI|3,2,35,1
 TE|Colston Loveland|1|v CHI|2,0,0,0
 TE|Austin Hooper|2|@ ATL|4,2,20,0
@@ -109,3 +116,5 @@ TE|Cade Otton|12|@ TB|8,5,60,0
 TE|Bauer Sharp|12|@ TB|4,3,36,0
 TE|Gavin Bartholomew|13|@ MIN|2,1,0,0
 TE|T.J. Hockenson|13|@ MIN|4,4,68,0
+TE|Oscar Delp|14|v NO|1,1,12,0
+TE|Juwan Johnson|14|v NO|8,6,70,0

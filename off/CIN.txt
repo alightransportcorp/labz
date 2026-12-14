@@ -10,6 +10,7 @@ QB|Joe Burrow|10|PIT|409-4-0|1-8-0
 QB|Joe Burrow|11|WAS|300-2-0|2--1-0
 QB|Joe Burrow|12|NO|141-1-0|8-35-1
 QB|Joe Burrow|13|CLE|306-0-1|1-0-0
+QB|Joe Burrow|14|KC|217-0-0|6-20-1
 QB|Joe Flacco|13|CLE|23-0-0|0-0-0
 RB|Tahj Brooks|7|BAL|3-6-0|0-0-0
 RB|Tahj Brooks|10|PIT|3-12-0|0-0-0
@@ -26,6 +27,7 @@ RB|Chase Brown|10|PIT|10-44-0|8-39-2
 RB|Chase Brown|11|WAS|6-6-0|5-30-0
 RB|Chase Brown|12|NO|12-27-0|1-3-0
 RB|Chase Brown|13|CLE|4-26-0|4-37-0
+RB|Chase Brown|14|KC|17-80-1|4-30-0
 RB|Samaje Perine|1|TB|5-20-0|3-30-0
 RB|Samaje Perine|2|HOU|2-6-0|1-16-0
 RB|Samaje Perine|3|PIT|3-9-0|1-5-0
@@ -38,6 +40,7 @@ RB|Samaje Perine|10|PIT|6-14-1|4-25-0
 RB|Samaje Perine|11|WAS|6-26-0|4-71-0
 RB|Samaje Perine|12|NO|14-64-0|0-0-0
 RB|Samaje Perine|13|CLE|7-17-1|0-0-0
+RB|Samaje Perine|14|KC|6-14-0|1-7-0
 WR|Ja'Marr Chase|1|TB|0-0-0|2-12-0
 WR|Ja'Marr Chase|2|HOU|0-0-0|7-75-2
 WR|Ja'Marr Chase|3|PIT|0-0-0|9-98-1
@@ -50,6 +53,7 @@ WR|Ja'Marr Chase|10|PIT|0-0-0|11-231-0
 WR|Ja'Marr Chase|11|WAS|0-0-0|5-31-0
 WR|Ja'Marr Chase|12|NO|0-0-0|1-15-0
 WR|Ja'Marr Chase|13|CLE|0-0-0|12-172-0
+WR|Ja'Marr Chase|14|KC|0-0-0|7-80-0
 WR|Tee Higgins|1|TB|0-0-0|3-59-0
 WR|Tee Higgins|2|HOU|0-0-0|5-95-0
 WR|Tee Higgins|3|PIT|0-0-0|6-90-1
@@ -60,6 +64,7 @@ WR|Tee Higgins|8|TEN|0-0-0|10-155-2
 WR|Tee Higgins|9|ATL|0-0-0|5-32-2
 WR|Tee Higgins|10|PIT|0-0-0|5-66-0
 WR|Tee Higgins|11|WAS|0-0-0|2-43-1
+WR|Tee Higgins|14|KC|0-0-0|3-46-0
 WR|Andrei Iosivas|1|TB|0-0-0|2-12-0
 WR|Andrei Iosivas|2|HOU|0-0-0|1-7-0
 WR|Andrei Iosivas|12|NO|0-0-0|2-51-0
@@ -74,6 +79,7 @@ WR|Dohnte Meyers|10|PIT|0-0-0|2-20-1
 WR|Dohnte Meyers|11|WAS|0-0-0|1-2-0
 WR|Dohnte Meyers|12|NO|0-0-0|1-13-0
 WR|Dohnte Meyers|13|CLE|0-0-0|1-14-0
+WR|Dohnte Meyers|14|KC|2-16-0|0-0-0
 WR|Mitch Tinsley|4|JAX|0-0-0|3-49-0
 WR|Mitch Tinsley|7|BAL|0-0-0|1-7-0
 WR|Mitch Tinsley|9|ATL|0-0-0|1-4-0
@@ -82,6 +88,7 @@ WR|Colbie Young|3|PIT|0-0-0|1-2-0
 WR|Colbie Young|11|WAS|0-0-0|1-4-1
 WR|Colbie Young|12|NO|0-0-0|1-1-1
 WR|Colbie Young|13|CLE|0-0-0|1-23-0
+WR|Colbie Young|14|KC|0-0-0|1-1-0
 TE|Erick All Jr.|2|HOU|2-5-0|
 TE|Erick All Jr.|5|MIA|3-25-0|
 TE|Erick All Jr.|7|BAL|3-26-0|
@@ -91,6 +98,7 @@ TE|Jack Endries|10|PIT|1-4-0|
 TE|Jack Endries|11|WAS|4-33-0|
 TE|Jack Endries|12|NO|3-45-0|
 TE|Jack Endries|13|CLE|1-4-0|
+TE|Jack Endries|14|KC|2-14-0|
 TE|Mike Gesicki|1|TB|5-78-1|
 TE|Mike Gesicki|3|PIT|3-37-1|
 TE|Mike Gesicki|4|JAX|3-40-1|
@@ -102,6 +110,7 @@ TE|Mike Gesicki|10|PIT|1-9-0|
 TE|Mike Gesicki|11|WAS|5-77-0|
 TE|Mike Gesicki|12|NO|1-11-0|
 TE|Mike Gesicki|13|CLE|1-12-0|
+TE|Mike Gesicki|14|KC|2-39-0|
 TE|Tanner Hudson|1|TB|1-4-0|
 TE|Tanner Hudson|3|PIT|2-13-0|
 TE|Tanner Hudson|4|JAX|1-2-0|

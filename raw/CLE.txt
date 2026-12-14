@@ -12,6 +12,7 @@ QB|C.J. Stroud|10|v HOU|20,38,211,3,1,3,20,0
 QB|Fernando Mendoza|12|v LV|11,15,174,1,0,8,10,0
 QB|Joe Burrow|13|v CIN|24,46,306,0,1,1,0,0
 QB|Joe Flacco|13|v CIN|1,1,23,0,0,0,0,0
+QB|Andy Dalton|14|v ATL|23,41,250,2,0,0,0,0
 RB|Ameer Abdullah|1|@ JAX|4,32,0,1,1,0,0
 RB|Chris Rodriguez Jr.|1|@ JAX|6,23,0,0,0,0,0
 RB|Bhayshul Tuten|1|@ JAX|15,66,0,1,1,22,0
@@ -42,6 +43,8 @@ RB|Mike Washington Jr.|12|v LV|9,19,0,1,0,0,0
 RB|Tahj Brooks|13|v CIN|5,18,0,0,0,0,0
 RB|Chase Brown|13|v CIN|4,26,0,5,4,37,0
 RB|Samaje Perine|13|v CIN|7,17,1,0,0,0,0
+RB|Khalil Herbert|14|v ATL|0,0,0,4,3,29,0
+RB|Bijan Robinson|14|v ATL|8,31,0,4,3,23,1
 WR|Josh Cameron|1|@ JAX|0,0,0,2,2,20,1
 WR|Travis Hunter|1|@ JAX|1,3,0,1,1,8,0
 WR|Jakobi Meyers|1|@ JAX|1,2,0,2,2,40,1
@@ -91,6 +94,9 @@ WR|Andrei Iosivas|13|v CIN|0,0,0,6,3,45,0
 WR|Dohnte Meyers|13|v CIN|0,0,0,2,1,14,0
 WR|Mitch Tinsley|13|v CIN|0,0,0,2,0,0,0
 WR|Colbie Young|13|v CIN|0,0,0,3,1,23,0
+WR|Zachariah Branch|14|v ATL|0,0,0,5,3,22,0
+WR|Jahan Dotson|14|v ATL|0,0,0,4,1,7,0
+WR|Drake London|14|v ATL|0,0,0,12,8,126,1
 TE|Nate Boerkircher|1|@ JAX|1,1,9,0
 TE|Quintin Morris|1|@ JAX|1,0,0,0
 TE|Brenton Strange|1|@ JAX|3,2,23,1
@@ -116,3 +122,6 @@ TE|Michael Mayer|12|v LV|5,5,73,1
 TE|Jack Endries|13|v CIN|1,1,4,0
 TE|Mike Gesicki|13|v CIN|1,1,12,0
 TE|Drew Sample|13|v CIN|3,2,22,0
+TE|Austin Hooper|14|v ATL|2,0,0,0
+TE|Kyle Pitts Sr.|14|v ATL|7,4,28,0
+TE|Charlie Woerner|14|v ATL|1,1,15,0

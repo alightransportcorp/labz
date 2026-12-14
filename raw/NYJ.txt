@@ -12,6 +12,7 @@ QB|Josh Allen|10|v BUF|11,21,196,1,1,5,5,2
 QB|Kyle Allen|10|v BUF|0,0,0,0,0,2,-2,0
 QB|Justin Herbert|11|@ LAC|15,21,131,2,0,8,32,1
 QB|Kyle McCord|12|@ MIA|27,40,218,1,2,1,11,0
+QB|Bo Nix|14|v DEN|24,37,314,1,1,5,6,0
 RB|Tony Pollard|1|@ TEN|7,35,0,2,1,-1,0
 RB|Tyjae Spears|1|@ TEN|3,12,0,4,2,12,0
 RB|Chris Brooks|2|v GB|4,11,0,2,1,15,0
@@ -45,6 +46,9 @@ RB|Kimani Vidal|11|@ LAC|7,36,0,2,2,18,0
 RB|Ollie Gordon II|12|@ MIA|16,65,0,7,7,48,0
 RB|DJ Herman|12|@ MIA|0,0,0,2,2,18,0
 RB|Jaylen Wright|12|@ MIA|2,0,0,1,1,1,0
+RB|Jonah Coleman|14|v DEN|14,39,1,1,1,0,0
+RB|RJ Harvey|14|v DEN|2,15,0,7,7,66,0
+RB|Adam Prentice|14|v DEN|0,0,0,1,0,0,0
 WR|Elic Ayomanor|1|@ TEN|0,0,0,3,1,11,1
 WR|Chimere Dike|1|@ TEN|0,0,0,1,1,7,0
 WR|Wan'Dale Robinson|1|@ TEN|0,0,0,6,5,38,0
@@ -91,6 +95,10 @@ WR|Kevin Coleman Jr.|12|@ MIA|2,1,0,4,1,0,0
 WR|Caleb Douglas|12|@ MIA|0,0,0,9,3,49,0
 WR|Jalen Tolbert|12|@ MIA|0,0,0,1,0,0,0
 WR|Malik Washington|12|@ MIA|0,0,0,2,2,13,0
+WR|Pat Bryant|14|v DEN|0,0,0,6,4,79,1
+WR|Troy Franklin|14|v DEN|0,0,0,1,1,37,0
+WR|Courtland Sutton|14|v DEN|0,0,0,6,2,15,0
+WR|Jaylen Waddle|14|v DEN|0,0,0,4,4,57,0
 TE|Daniel Bellinger|1|@ TEN|1,1,7,0
 TE|Gunnar Helm|1|@ TEN|5,4,28,0
 TE|Tucker Kraft|2|v GB|3,2,15,0
@@ -116,3 +124,6 @@ TE|Charlie Kolar|11|@ LAC|1,1,8,0
 TE|David Njoku|11|@ LAC|4,2,21,0
 TE|Greg Dulcich|12|@ MIA|8,7,48,1
 TE|Will Kacmarek|12|@ MIA|1,1,17,0
+TE|Nate Adkins|14|v DEN|2,1,4,0
+TE|Evan Engram|14|v DEN|2,1,27,0
+TE|Adam Trautman|14|v DEN|3,3,29,0

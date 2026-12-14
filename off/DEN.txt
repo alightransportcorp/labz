@@ -10,6 +10,7 @@ QB|Bo Nix|9|CAR|237-2-1|5-2-0
 QB|Bo Nix|11|LV|225-1-1|6-5-0
 QB|Bo Nix|12|PIT|169-0-2|1-7-0
 QB|Bo Nix|13|MIA|258-3-0|2-1-0
+QB|Bo Nix|14|NYJ|314-1-1|5-6-0
 QB|Jarrett Stidham|13|MIA|14-0-0|2--2-0
 RB|Tyler Badie|2|JAX|1-1-0|2-28-0
 RB|Tyler Badie|3|LAR|1-2-0|1-12-0
@@ -25,6 +26,7 @@ RB|Jonah Coleman|9|CAR|17-57-1|4-31-0
 RB|Jonah Coleman|11|LV|24-111-3|4-18-0
 RB|Jonah Coleman|12|PIT|15-26-0|8-46-0
 RB|Jonah Coleman|13|MIA|18-90-1|1-3-0
+RB|Jonah Coleman|14|NYJ|14-39-1|1-0-0
 RB|J.K. Dobbins|1|KC|8-36-0|0-0-0
 RB|J.K. Dobbins|2|JAX|10-36-0|0-0-0
 RB|J.K. Dobbins|3|LAR|17-49-0|1-4-0
@@ -42,6 +44,7 @@ RB|RJ Harvey|5|LAC|3-7-0|0-0-0
 RB|RJ Harvey|6|SEA|6-25-1|3-31-0
 RB|RJ Harvey|7|ARI|3-6-0|2-54-1
 RB|RJ Harvey|13|MIA|4-17-0|5-49-1
+RB|RJ Harvey|14|NYJ|2-15-0|7-66-0
 RB|Adam Prentice|2|JAX|0-0-0|1-2-0
 RB|Adam Prentice|5|LAC|1-3-0|0-0-0
 RB|Adam Prentice|8|KC|0-0-0|1-10-0
@@ -58,6 +61,7 @@ WR|Pat Bryant|9|CAR|0-0-0|4-56-1
 WR|Pat Bryant|11|LV|0-0-0|3-32-0
 WR|Pat Bryant|12|PIT|0-0-0|4-42-0
 WR|Pat Bryant|13|MIA|0-0-0|8-115-2
+WR|Pat Bryant|14|NYJ|0-0-0|4-79-1
 WR|Troy Franklin|1|KC|1-5-0|0-0-0
 WR|Troy Franklin|2|JAX|0-0-0|1-27-0
 WR|Troy Franklin|3|LAR|0-0-0|1-21-0
@@ -67,6 +71,7 @@ WR|Troy Franklin|8|KC|0-0-0|1-3-0
 WR|Troy Franklin|9|CAR|0-0-0|3-31-0
 WR|Troy Franklin|12|PIT|0-0-0|1-1-0
 WR|Troy Franklin|13|MIA|0-0-0|1-14-0
+WR|Troy Franklin|14|NYJ|0-0-0|1-37-0
 WR|Lil'Jordan Humphrey|5|LAC|0-0-0|1-8-0
 WR|Lil'Jordan Humphrey|7|ARI|0-0-0|1-5-0
 WR|Lil'Jordan Humphrey|8|KC|0-0-0|1-10-0
@@ -89,6 +94,7 @@ WR|Courtland Sutton|7|ARI|0-0-0|3-45-0
 WR|Courtland Sutton|8|KC|0-0-0|4-53-0
 WR|Courtland Sutton|9|CAR|0-0-0|5-45-1
 WR|Courtland Sutton|12|PIT|0-0-0|1-4-0
+WR|Courtland Sutton|14|NYJ|0-0-0|2-15-0
 WR|Jaylen Waddle|1|KC|0-0-0|1-2-0
 WR|Jaylen Waddle|2|JAX|0-0-0|8-138-0
 WR|Jaylen Waddle|3|LAR|1-14-0|2-10-0
@@ -101,12 +107,14 @@ WR|Jaylen Waddle|9|CAR|0-0-0|1-22-0
 WR|Jaylen Waddle|11|LV|0-0-0|3-61-0
 WR|Jaylen Waddle|12|PIT|0-0-0|5-53-0
 WR|Jaylen Waddle|13|MIA|2-12-0|5-44-0
+WR|Jaylen Waddle|14|NYJ|0-0-0|4-57-0
 TE|Nate Adkins|2|JAX|3-32-1|
 TE|Nate Adkins|3|LAR|1-8-1|
 TE|Nate Adkins|8|KC|2-4-1|
 TE|Nate Adkins|11|LV|1-3-0|
 TE|Nate Adkins|12|PIT|1-6-0|
 TE|Nate Adkins|13|MIA|1-6-0|
+TE|Nate Adkins|14|NYJ|1-4-0|
 TE|Evan Engram|1|KC|4-43-1|
 TE|Evan Engram|2|JAX|1-17-0|
 TE|Evan Engram|4|SF|1-6-0|
@@ -115,8 +123,10 @@ TE|Evan Engram|6|SEA|2-13-0|
 TE|Evan Engram|7|ARI|1-2-0|
 TE|Evan Engram|9|CAR|4-33-0|
 TE|Evan Engram|11|LV|6-74-0|
+TE|Evan Engram|14|NYJ|1-27-0|
 TE|Adam Trautman|1|KC|2-10-0|
 TE|Adam Trautman|8|KC|2-30-0|
 TE|Adam Trautman|9|CAR|2-15-0|
 TE|Adam Trautman|11|LV|1-1-1|
 TE|Adam Trautman|12|PIT|2-17-0|
+TE|Adam Trautman|14|NYJ|3-29-0|

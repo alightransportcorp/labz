@@ -8,6 +8,7 @@ QB|J.J. McCarthy|10|WAS|293-1-1|6-34-0
 QB|J.J. McCarthy|11|JAX|173-1-0|7-33-0
 QB|J.J. McCarthy|12|IND|268-1-1|3--1-0
 QB|J.J. McCarthy|13|SF|238-2-2|2-5-0
+QB|J.J. McCarthy|14|SEA|166-1-1|2-35-0
 QB|Jameis Winston|2|LAR|111-0-1|2-1-0
 QB|Jameis Winston|3|TEN|118-0-0|2-14-0
 QB|Jameis Winston|4|ARI|250-3-2|0-0-0
@@ -19,6 +20,7 @@ QB|Jameis Winston|10|WAS|0-0-0|2-1-0
 QB|Jameis Winston|11|JAX|0-0-0|3-5-1
 QB|Jameis Winston|12|IND|0-0-0|2-2-1
 QB|Jameis Winston|13|SF|0-0-0|2-3-1
+QB|Jameis Winston|14|SEA|0-0-1|1-1-0
 RB|Gregory Desrosiers Jr.|9|PHI|3-20-0|0-0-0
 RB|Gregory Desrosiers Jr.|13|SF|2-4-0|1-3-0
 RB|Najee Harris|2|LAR|4-6-0|0-0-0
@@ -30,6 +32,7 @@ RB|Phil Mafah|13|SF|6-21-0|0-0-0
 RB|Patrick Ricard|4|ARI|0-0-0|1-1-0
 RB|Patrick Ricard|12|IND|0-0-0|1-5-0
 RB|Patrick Ricard|13|SF|0-0-0|1-5-0
+RB|Patrick Ricard|14|SEA|1-0-0|0-0-0
 RB|Devin Singletary|1|DAL|6-16-0|4-22-1
 RB|Devin Singletary|2|LAR|3-9-0|0-0-0
 RB|Devin Singletary|6|NO|4-14-0|1-19-0
@@ -39,6 +42,7 @@ RB|Devin Singletary|10|WAS|1-3-0|0-0-0
 RB|Devin Singletary|11|JAX|1-5-0|1-5-0
 RB|Devin Singletary|12|IND|8-29-0|0-0-0
 RB|Devin Singletary|13|SF|8-21-0|2-11-1
+RB|Devin Singletary|14|SEA|4-13-0|0-0-0
 RB|Cam Skattebo|1|DAL|18-81-1|0-0-0
 RB|Cam Skattebo|2|LAR|12-36-0|4-19-0
 RB|Cam Skattebo|3|TEN|20-60-0|3-40-0
@@ -48,12 +52,14 @@ RB|Cam Skattebo|7|HOU|17-124-1|1--3-0
 RB|Cam Skattebo|10|WAS|18-78-2|3-44-0
 RB|Cam Skattebo|11|JAX|14-34-0|3-14-0
 RB|Cam Skattebo|12|IND|13-53-0|1-10-0
+RB|Cam Skattebo|14|SEA|11-45-0|1-7-0
 RB|Tyrone Tracy Jr.|1|DAL|2-14-0|0-0-0
 RB|Tyrone Tracy Jr.|3|TEN|1-3-0|0-0-0
 RB|Tyrone Tracy Jr.|4|ARI|1--1-0|0-0-0
 RB|Tyrone Tracy Jr.|5|WAS|3-6-0|2-25-0
 RB|Tyrone Tracy Jr.|6|NO|6-18-1|2-27-1
 RB|Tyrone Tracy Jr.|7|HOU|6-15-1|1-2-0
+RB|Tyrone Tracy Jr.|14|SEA|4-5-0|1-7-0
 WR|Malachi Fields|1|DAL|0-0-0|2-25-0
 WR|Malachi Fields|2|LAR|0-0-0|2-30-0
 WR|Malachi Fields|3|TEN|0-0-0|2-19-0
@@ -69,6 +75,7 @@ WR|Malachi Fields|13|SF|0-0-0|2-24-0
 WR|Xavier Gipson|11|JAX|0-0-0|1-6-0
 WR|Xavier Gipson|12|IND|1-49-1|0-0-0
 WR|Xavier Gipson|13|SF|1-7-0|1-5-0
+WR|Xavier Gipson|14|SEA|1-1-0|1-20-0
 WR|Jalin Hyatt|11|JAX|0-0-0|1-4-0
 WR|Charlie Jones|6|NO|0-0-0|2-66-0
 WR|Darnell Mooney|1|DAL|0-0-0|2-27-0
@@ -93,6 +100,7 @@ WR|Malik Nabers|10|WAS|0-0-0|5-44-0
 WR|Malik Nabers|11|JAX|0-0-0|7-55-1
 WR|Malik Nabers|12|IND|0-0-0|4-77-0
 WR|Malik Nabers|13|SF|0-0-0|2-27-0
+WR|Malik Nabers|14|SEA|0-0-0|7-66-0
 TE|Thomas Fidone II|7|HOU|1-29-0|
 TE|Thomas Fidone II|12|IND|1-8-0|
 TE|Theo Johnson|1|DAL|1-9-0|
@@ -112,4 +120,5 @@ TE|Isaiah Likely|10|WAS|9-127-1|
 TE|Isaiah Likely|11|JAX|1-35-0|
 TE|Isaiah Likely|12|IND|1-30-0|
 TE|Isaiah Likely|13|SF|7-57-1|
+TE|Isaiah Likely|14|SEA|7-66-1|
 TE|Chris Manhertz|11|JAX|1-14-0|
