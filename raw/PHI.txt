@@ -17,7 +17,7 @@ RB|Kaytron Allen|1|v WAS|4,16,0,0,0,0,0
 RB|Jacory Croskey-Merritt|1|v WAS|16,63,1,1,1,-7,0
 RB|Rachaad White|1|v WAS|7,22,0,2,2,5,0
 RB|Tony Pollard|2|@ TEN|14,64,0,1,1,1,0
-RB|Nicholas Singleton|2|@ TEN|4,10,0,0,0,0,0
+RB|Nick Singleton|2|@ TEN|4,10,0,0,0,0,0
 RB|Tyjae Spears|2|@ TEN|7,41,0,2,2,29,0
 RB|Kyle Monangai|3|@ CHI|10,31,0,0,0,0,0
 RB|D'Andre Swift|3|@ CHI|20,84,0,3,2,4,0

@@ -39,7 +39,7 @@ RB|Tyjae Spears|10|@ TEN|4,28,0,1,1,0,0
 RB|Devin Singletary|11|@ NYG|1,5,0,1,1,5,0
 RB|Cam Skattebo|11|@ NYG|14,34,0,7,3,14,0
 RB|Tony Pollard|12|v TEN|20,75,0,5,5,17,0
-RB|Nicholas Singleton|12|v TEN|1,3,0,0,0,0,0
+RB|Nick Singleton|12|v TEN|1,3,0,0,0,0,0
 RB|Kyle Monangai|13|@ CHI|12,55,0,1,1,13,0
 RB|D'Andre Swift|13|@ CHI|12,35,0,1,0,0,0
 RB|Rico Dowdle|14|v PIT|6,8,0,3,3,7,0
@@ -92,7 +92,6 @@ WR|Xavier Restrepo|12|v TEN|0,0,0,2,1,7,0
 WR|Calvin Ridley|12|v TEN|0,0,0,1,1,9,0
 WR|Carnell Tate|12|v TEN|0,0,0,9,8,141,0
 WR|Luther Burden III|13|@ CHI|0,0,0,6,5,35,0
-WR|Qadir Ismail|13|@ CHI|0,0,0,1,0,0,0
 WR|Rome Odunze|13|@ CHI|0,0,0,7,5,129,2
 WR|Kalif Raymond|13|@ CHI|0,0,0,4,2,8,0
 WR|Zavion Thomas|13|@ CHI|0,0,0,3,2,39,1
@@ -125,6 +124,7 @@ TE|Chris Manhertz|11|@ NYG|1,1,14,0
 TE|Daniel Bellinger|12|v TEN|2,1,-1,0
 TE|Gunnar Helm|12|v TEN|4,3,25,0
 TE|Stephen Carlson|13|@ CHI|4,2,10,0
+TE|Qadir Ismail|13|@ CHI|1,0,0,0
 TE|Sam Roush|13|@ CHI|2,0,0,0
 TE|Pat Freiermuth|14|v PIT|4,4,52,0
 TE|Darnell Washington|14|v PIT|2,1,6,0

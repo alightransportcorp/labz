@@ -45,7 +45,7 @@ RB|Tyler Allgeier|12|@ ARI|21,83,0,1,1,13,1
 RB|Evan Hull|12|@ ARI|2,3,0,0,0,0,0
 RB|Bam Knight|12|@ ARI|8,54,0,0,0,0,0
 RB|Tony Pollard|13|@ TEN|37,105,0,2,1,2,0
-RB|Nicholas Singleton|13|@ TEN|1,4,0,0,0,0,0
+RB|Nick Singleton|13|@ TEN|1,4,0,0,0,0,0
 RB|Jawhar Jordan|14|v HOU|12,29,0,3,3,7,0
 RB|Woody Marks|14|v HOU|13,40,0,5,3,15,0
 WR|Makai Lemon|1|@ PHI|0,0,0,4,3,-5,0

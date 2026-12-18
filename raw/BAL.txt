@@ -21,7 +21,7 @@ RB|Alvin Kamara|2|v NO|9,15,0,6,5,7,0
 RB|Tyler Goodson|3|@ DAL|6,22,0,1,1,-5,0
 RB|Javonte Williams|3|@ DAL|19,98,1,3,2,5,0
 RB|Tony Pollard|4|v TEN|16,48,1,4,2,2,0
-RB|Nicholas Singleton|4|v TEN|3,2,0,0,0,0,0
+RB|Nick Singleton|4|v TEN|3,2,0,0,0,0,0
 RB|Tyjae Spears|4|v TEN|2,7,0,1,1,-1,0
 RB|Bijan Robinson|5|@ ATL|17,86,0,7,4,32,0
 RB|Brian Robinson Jr.|5|@ ATL|7,16,0,1,0,0,0

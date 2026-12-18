@@ -14,6 +14,7 @@ QB|Sam Darnold|12|v SEA|19,27,211,2,2,2,26,0
 QB|J.J. McCarthy|13|@ NYG|19,34,238,2,2,2,5,0
 QB|Jameis Winston|13|@ NYG|0,0,0,0,0,2,3,1
 QB|Matthew Stafford|14|v LAR|20,34,236,0,2,1,-4,0
+QB|Justin Herbert|15|@ LAC|29,45,291,2,0,3,8,0
 RB|Blake Corum|1|@ LAR|10,54,0,0,0,0,0
 RB|Ronnie Rivers|1|@ LAR|5,19,0,1,1,5,0
 RB|Kyren Williams|1|@ LAR|11,41,1,3,3,24,0
@@ -49,6 +50,8 @@ RB|Patrick Ricard|13|@ NYG|0,0,0,1,1,5,0
 RB|Devin Singletary|13|@ NYG|8,21,0,2,2,11,1
 RB|Blake Corum|14|v LAR|11,93,0,1,1,18,0
 RB|Kyren Williams|14|v LAR|6,35,0,0,0,0,0
+RB|Omarion Hampton|15|@ LAC|12,44,0,5,4,22,0
+RB|Keaton Mitchell|15|@ LAC|1,6,0,2,1,3,0
 WR|Davante Adams|1|@ LAR|0,0,0,6,3,26,0
 WR|Konata Mumpfield|1|@ LAR|0,0,0,1,0,0,0
 WR|Puka Nacua|1|@ LAR|0,0,0,9,5,74,0
@@ -101,6 +104,10 @@ WR|Tutu Atwell|14|v LAR|0,0,0,5,3,48,0
 WR|CJ Daniels|14|v LAR|0,0,0,3,1,20,0
 WR|Konata Mumpfield|14|v LAR|0,0,0,7,5,47,0
 WR|Xavier Smith|14|v LAR|0,0,0,2,2,12,0
+WR|Derius Davis|15|@ LAC|0,0,0,5,4,44,1
+WR|Quentin Johnston|15|@ LAC|0,0,0,9,6,62,0
+WR|Keandre Lambert-Smith|15|@ LAC|0,0,0,2,1,20,0
+WR|Ladd McConkey|15|@ LAC|0,0,0,4,3,33,0
 TE|Davis Allen|1|@ LAR|1,1,13,0
 TE|Terrance Ferguson|1|@ LAR|1,0,0,0
 TE|Tyler Higbee|1|@ LAR|2,2,12,0
@@ -131,3 +138,6 @@ TE|Isaiah Likely|13|@ NYG|11,7,57,1
 TE|Tyler Higbee|14|v LAR|9,3,37,0
 TE|Max Klare|14|v LAR|1,1,11,0
 TE|Colby Parkinson|14|v LAR|6,4,43,0
+TE|Oronde Gadsden|15|@ LAC|3,1,7,0
+TE|Charlie Kolar|15|@ LAC|6,5,52,1
+TE|David Njoku|15|@ LAC|6,4,48,0

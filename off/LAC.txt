@@ -10,6 +10,7 @@ QB|Justin Herbert|10|BAL|129-0-0|7-51-1
 QB|Justin Herbert|11|NYJ|131-2-0|8-32-1
 QB|Justin Herbert|13|TB|189-0-2|3-14-0
 QB|Justin Herbert|14|LV|272-3-1|9-57-1
+QB|Justin Herbert|15|SF|291-2-0|3-8-0
 QB|DJ Uiagalelei|9|HOU|24-1-0|0-0-0
 QB|DJ Uiagalelei|12|NE|180-0-1|5-25-0
 RB|Omarion Hampton|1|ARI|12-43-1|0-0-0
@@ -25,6 +26,7 @@ RB|Omarion Hampton|11|NYJ|14-89-0|1-4-0
 RB|Omarion Hampton|12|NE|22-100-1|2-19-0
 RB|Omarion Hampton|13|TB|16-49-0|0-0-0
 RB|Omarion Hampton|14|LV|16-52-1|1-7-0
+RB|Omarion Hampton|15|SF|12-44-0|4-22-0
 RB|Alec Ingold|3|BUF|0-0-0|3-35-0
 RB|Keaton Mitchell|1|ARI|4-9-0|0-0-0
 RB|Keaton Mitchell|2|LV|5-24-0|1-15-0
@@ -38,6 +40,7 @@ RB|Keaton Mitchell|10|BAL|3-4-0|0-0-0
 RB|Keaton Mitchell|11|NYJ|0-0-0|1-6-0
 RB|Keaton Mitchell|13|TB|3-3-0|1-5-0
 RB|Keaton Mitchell|14|LV|1-0-0|0-0-0
+RB|Keaton Mitchell|15|SF|1-6-0|1-3-0
 RB|Kimani Vidal|3|BUF|1-6-0|1-14-0
 RB|Kimani Vidal|4|SEA|5-25-0|2-11-1
 RB|Kimani Vidal|5|DEN|8-57-1|1--1-0
@@ -52,6 +55,7 @@ WR|Derius Davis|6|KC|1-4-0|0-0-0
 WR|Derius Davis|9|HOU|0-0-0|1-15-1
 WR|Derius Davis|12|NE|1--3-0|0-0-0
 WR|Derius Davis|14|LV|0-0-0|1-14-0
+WR|Derius Davis|15|SF|0-0-0|4-44-1
 WR|Tre' Harris|1|ARI|0-0-0|3-20-0
 WR|Tre' Harris|2|LV|0-0-0|1-53-0
 WR|Tre' Harris|3|BUF|0-0-0|6-76-0
@@ -75,9 +79,11 @@ WR|Quentin Johnston|11|NYJ|1-1-0|1-9-0
 WR|Quentin Johnston|12|NE|0-0-0|1-22-0
 WR|Quentin Johnston|13|TB|0-0-0|2-19-0
 WR|Quentin Johnston|14|LV|0-0-0|5-136-1
+WR|Quentin Johnston|15|SF|0-0-0|6-62-0
 WR|Keandre Lambert-Smith|6|KC|0-0-0|5-32-0
 WR|Keandre Lambert-Smith|9|HOU|0-0-0|1-50-0
 WR|Keandre Lambert-Smith|12|NE|0-0-0|1-24-0
+WR|Keandre Lambert-Smith|15|SF|0-0-0|1-20-0
 WR|Ladd McConkey|1|ARI|0-0-0|5-82-1
 WR|Ladd McConkey|2|LV|0-0-0|3-35-0
 WR|Ladd McConkey|3|BUF|0-0-0|4-66-0
@@ -87,6 +93,7 @@ WR|Ladd McConkey|11|NYJ|0-0-0|5-37-2
 WR|Ladd McConkey|12|NE|0-0-0|2-38-0
 WR|Ladd McConkey|13|TB|0-0-0|6-112-0
 WR|Ladd McConkey|14|LV|0-0-0|6-60-1
+WR|Ladd McConkey|15|SF|0-0-0|3-33-0
 WR|Brenen Thompson|2|LV|0-0-0|1-13-0
 WR|Marquez Valdes-Scantling|5|DEN|0-0-0|2-22-0
 WR|Theo Wease Jr.|5|DEN|0-0-0|1-16-0
@@ -99,6 +106,7 @@ TE|Oronde Gadsden|8|LAR|5-52-0|
 TE|Oronde Gadsden|9|HOU|2-17-0|
 TE|Oronde Gadsden|10|BAL|1-7-0|
 TE|Oronde Gadsden|14|LV|2-23-1|
+TE|Oronde Gadsden|15|SF|1-7-0|
 TE|Charlie Kolar|2|LV|3-21-0|
 TE|Charlie Kolar|5|DEN|3-37-0|
 TE|Charlie Kolar|6|KC|3-20-0|
@@ -108,9 +116,11 @@ TE|Charlie Kolar|10|BAL|2-16-0|
 TE|Charlie Kolar|11|NYJ|1-8-0|
 TE|Charlie Kolar|13|TB|1-6-0|
 TE|Charlie Kolar|14|LV|1-8-0|
+TE|Charlie Kolar|15|SF|5-52-1|
 TE|David Njoku|1|ARI|5-58-0|
 TE|David Njoku|2|LV|1-9-0|
 TE|David Njoku|11|NYJ|2-21-0|
 TE|David Njoku|13|TB|5-38-0|
 TE|David Njoku|14|LV|2-24-0|
+TE|David Njoku|15|SF|4-48-0|
 TE|Hayden Rucci|5|DEN|1-7-1|
