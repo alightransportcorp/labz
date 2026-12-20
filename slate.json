@@ -1,21 +1,11 @@
 {
- "built": "2026-12-19",
- "thru": "Week 15 Thursday games",
+ "built": "2026-12-20",
+ "thru": "Week 15 Saturday games",
  "slates": [
   {
-   "id": "w15-1219",
-   "label": "Week 15 \u00b7 Dec 19\u201321",
+   "id": "w15-1220",
+   "label": "Week 15 \u00b7 Dec 20\u201321",
    "games": [
-    {
-     "a": "SEA",
-     "h": "PHI",
-     "t": "Sat 5:00 PM"
-    },
-    {
-     "a": "CHI",
-     "h": "BUF",
-     "t": "Sat 8:20 PM"
-    },
     {
      "a": "MIA",
      "h": "GB",

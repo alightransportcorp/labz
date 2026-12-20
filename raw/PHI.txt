@@ -13,6 +13,7 @@ QB|Dak Prescott|12|@ DAL|19,28,291,2,1,2,19,1
 QB|Josh Johnson|13|@ ARI|1,1,6,0,0,0,0,0
 QB|Kedon Slovis|13|@ ARI|17,23,309,3,1,3,10,0
 QB|Anthony Richardson Sr.|14|v IND|19,31,210,3,0,9,61,0
+QB|Sam Darnold|15|v SEA|21,28,221,2,0,1,-1,0
 RB|Kaytron Allen|1|v WAS|4,16,0,0,0,0,0
 RB|Jacory Croskey-Merritt|1|v WAS|16,63,1,1,1,-7,0
 RB|Rachaad White|1|v WAS|7,22,0,2,2,5,0
@@ -46,6 +47,8 @@ RB|Jerome Ford|13|@ ARI|3,9,0,0,0,0,0
 RB|Evan Hull|13|@ ARI|4,14,0,1,0,0,0
 RB|DJ Giddens|14|v IND|3,3,0,1,1,5,0
 RB|Jonathan Taylor|14|v IND|31,107,0,4,4,28,1
+RB|Zach Charbonnet|15|v SEA|15,60,0,2,1,7,0
+RB|Emanuel Wilson|15|v SEA|9,49,0,4,3,37,0
 WR|Dyami Brown|1|v WAS|0,0,0,2,0,0,0
 WR|Stefon Diggs|1|v WAS|0,0,0,9,4,55,1
 WR|Jaylin Lane|1|v WAS|0,0,0,1,1,4,0
@@ -101,6 +104,10 @@ WR|Ashton Dulin|14|v IND|1,19,0,2,1,9,0
 WR|Anthony Gould|14|v IND|0,0,0,5,3,24,1
 WR|Laquon Treadwell|14|v IND|0,0,0,7,5,56,0
 WR|Quez Watkins|14|v IND|0,0,0,2,1,41,1
+WR|Tory Horton|15|v SEA|0,0,0,1,1,9,0
+WR|Cooper Kupp|15|v SEA|0,0,0,7,6,46,1
+WR|Rashid Shaheed|15|v SEA|1,18,0,0,0,0,0
+WR|Jaxon Smith-Njigba|15|v SEA|0,0,0,8,5,65,1
 TE|John Bates|1|v WAS|3,2,13,0
 TE|Chig Okonkwo|1|v WAS|3,2,16,0
 TE|Daniel Bellinger|2|@ TEN|1,0,0,0
@@ -127,3 +134,6 @@ TE|Hunter Long|13|@ ARI|1,1,10,0
 TE|Trey McBride|13|@ ARI|4,3,64,1
 TE|Drew Ogletree|14|v IND|1,0,0,0
 TE|Tyler Warren|14|v IND|6,3,34,0
+TE|AJ Barner|15|v SEA|3,3,48,0
+TE|Nick Kallerup|15|v SEA|1,1,7,0
+TE|Eric Saubert|15|v SEA|2,1,2,0

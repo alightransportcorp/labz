@@ -13,6 +13,8 @@ QB|Sam Howell|13|v DAL|2,3,20,0,0,0,0,0
 QB|Dak Prescott|13|v DAL|16,24,193,1,2,4,21,0
 QB|J.J. McCarthy|14|v NYG|17,30,166,1,1,2,35,0
 QB|Jameis Winston|14|v NYG|0,1,0,0,1,1,1,0
+QB|Tanner McKee|15|@ PHI|2,6,19,0,1,2,20,0
+QB|Joe Milton III|15|@ PHI|16,24,235,1,0,3,34,1
 RB|Corey Kiner|1|v NE|6,11,0,0,0,0,0
 RB|Lan Larison|1|v NE|0,0,0,2,2,9,0
 RB|Rhamondre Stevenson|1|v NE|18,51,0,6,5,44,0
@@ -47,6 +49,9 @@ RB|Patrick Ricard|14|v NYG|1,0,0,0,0,0,0
 RB|Devin Singletary|14|v NYG|4,13,0,0,0,0,0
 RB|Cam Skattebo|14|v NYG|11,45,0,1,1,7,0
 RB|Tyrone Tracy Jr.|14|v NYG|4,5,0,1,1,7,0
+RB|Saquon Barkley|15|@ PHI|11,37,0,2,2,19,0
+RB|Tank Bigsby|15|@ PHI|4,13,0,1,0,0,0
+RB|Will Shipley|15|@ PHI|5,17,0,2,0,0,0
 WR|A.J. Brown|1|v NE|0,0,0,4,3,26,0
 WR|Romeo Doubs|1|v NE|0,0,0,3,0,0,0
 WR|DeMario Douglas|1|v NE|0,0,0,7,5,20,0
@@ -101,6 +106,10 @@ WR|Malachi Fields|14|v NYG|0,0,0,4,0,0,0
 WR|Xavier Gipson|14|v NYG|1,1,0,1,1,20,0
 WR|Darnell Mooney|14|v NYG|0,0,0,1,0,0,0
 WR|Malik Nabers|14|v NYG|0,0,0,9,7,66,0
+WR|Britain Covey|15|@ PHI|1,11,0,0,0,0,0
+WR|Makai Lemon|15|@ PHI|0,0,0,5,4,64,0
+WR|Elijah Moore|15|@ PHI|0,0,0,2,2,22,0
+WR|DeVonta Smith|15|@ PHI|0,0,0,7,4,99,1
 TE|Hunter Henry|1|v NE|3,3,26,0
 TE|Eli Raridon|1|v NE|1,1,2,1
 TE|Trey McBride|2|@ ARI|10,8,41,1
@@ -126,3 +135,5 @@ TE|Luke Schoonmaker|13|v DAL|1,1,19,0
 TE|Brevyn Spann-Ford|13|v DAL|3,2,25,0
 TE|Thomas Fidone II|14|v NYG|1,0,0,0
 TE|Isaiah Likely|14|v NYG|12,7,66,1
+TE|Zach Ertz|15|@ PHI|2,2,12,0
+TE|Eli Stowers|15|@ PHI|5,4,38,0
