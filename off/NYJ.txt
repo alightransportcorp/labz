@@ -1,4 +1,5 @@
 QB|Cade Klubnik|10|BUF|137-0-1|3-26-0
+QB|Cade Klubnik|15|ARI|42-1-0|0-0-0
 QB|Geno Smith|1|TEN|215-0-0|6-7-0
 QB|Geno Smith|2|GB|247-1-0|5-17-0
 QB|Geno Smith|3|DET|321-3-0|2-12-0
@@ -12,6 +13,7 @@ QB|Geno Smith|10|BUF|148-0-0|0-0-0
 QB|Geno Smith|11|LAC|176-3-0|1-4-0
 QB|Geno Smith|12|MIA|243-1-0|2--2-0
 QB|Geno Smith|14|DEN|171-1-0|3-26-0
+QB|Geno Smith|15|ARI|261-2-1|2--1-0
 RB|Braelon Allen|1|TEN|10-40-0|0-0-0
 RB|Braelon Allen|2|GB|5-7-1|1-8-0
 RB|Braelon Allen|3|DET|4-14-0|3-3-0
@@ -25,9 +27,11 @@ RB|Braelon Allen|10|BUF|8-40-0|1-6-0
 RB|Braelon Allen|11|LAC|16-75-0|1-9-0
 RB|Braelon Allen|12|MIA|13-54-0|1-20-0
 RB|Braelon Allen|14|DEN|16-62-0|1-11-0
+RB|Braelon Allen|15|ARI|24-86-1|3-10-0
 RB|Andrew Beck|7|MIA|1--1-0|0-0-0
 RB|Andrew Beck|10|BUF|1-2-0|0-0-0
 RB|Andrew Beck|12|MIA|2-3-1|0-0-0
+RB|Andrew Beck|15|ARI|1-2-0|0-0-0
 RB|Isaiah Davis|5|CLE|2-8-0|1-9-0
 RB|Isaiah Davis|6|NE|7-16-0|1-10-0
 RB|Isaiah Davis|7|MIA|1-5-0|3-49-0
@@ -40,11 +44,13 @@ RB|Breece Hall|10|BUF|11-41-0|4-67-0
 RB|Breece Hall|11|LAC|20-86-0|3-14-1
 RB|Breece Hall|12|MIA|11-23-0|0-0-0
 RB|Breece Hall|14|DEN|11-41-0|3-15-0
+RB|Breece Hall|15|ARI|13-40-0|1-9-0
 WR|Omar Cooper Jr.|1|TEN|0-0-0|1-30-0
 WR|Omar Cooper Jr.|6|NE|0-0-0|6-103-1
 WR|Omar Cooper Jr.|7|MIA|0-0-0|5-115-1
 WR|Omar Cooper Jr.|9|KC|0-0-0|8-58-0
 WR|Omar Cooper Jr.|14|DEN|0-0-0|3-19-0
+WR|Omar Cooper Jr.|15|ARI|0-0-0|1-14-0
 WR|Adonai Mitchell|1|TEN|0-0-0|3-60-0
 WR|Adonai Mitchell|2|GB|0-0-0|6-63-0
 WR|Adonai Mitchell|8|LV|0-0-0|7-142-1
@@ -52,6 +58,7 @@ WR|Adonai Mitchell|10|BUF|0-0-0|3-59-0
 WR|Adonai Mitchell|11|LAC|0-0-0|2-30-0
 WR|Adonai Mitchell|12|MIA|0-0-0|3-65-1
 WR|Adonai Mitchell|14|DEN|0-0-0|1-1-1
+WR|Adonai Mitchell|15|ARI|0-0-0|2-49-0
 WR|Tim Patrick|5|CLE|0-0-0|2-26-0
 WR|Tim Patrick|6|NE|0-0-0|1-15-0
 WR|Tim Patrick|11|LAC|0-0-0|1-5-0
@@ -79,10 +86,12 @@ WR|Garrett Wilson|10|BUF|0-0-0|7-106-0
 WR|Garrett Wilson|11|LAC|0-0-0|3-39-0
 WR|Garrett Wilson|12|MIA|0-0-0|4-94-0
 WR|Garrett Wilson|14|DEN|0-0-0|5-46-0
+WR|Garrett Wilson|15|ARI|0-0-0|4-77-1
 TE|Jeremy Ruckert|1|TEN|1-4-0|
 TE|Jeremy Ruckert|2|GB|2-5-0|
 TE|Jeremy Ruckert|3|DET|5-39-1|
 TE|Jeremy Ruckert|14|DEN|1-1-0|
+TE|Jeremy Ruckert|15|ARI|2-49-0|
 TE|Kenyon Sadiq|1|TEN|3-21-0|
 TE|Kenyon Sadiq|2|GB|2-17-0|
 TE|Kenyon Sadiq|3|DET|7-105-1|
@@ -95,6 +104,7 @@ TE|Kenyon Sadiq|10|BUF|1-3-0|
 TE|Kenyon Sadiq|11|LAC|3-30-0|
 TE|Kenyon Sadiq|12|MIA|2-9-0|
 TE|Kenyon Sadiq|14|DEN|2-24-0|
+TE|Kenyon Sadiq|15|ARI|4-48-1|
 TE|Mason Taylor|1|TEN|2--2-0|
 TE|Mason Taylor|5|CLE|3-24-0|
 TE|Mason Taylor|6|NE|4-33-0|
@@ -105,6 +115,7 @@ TE|Mason Taylor|10|BUF|4-20-0|
 TE|Mason Taylor|11|LAC|2-25-0|
 TE|Mason Taylor|12|MIA|3-50-0|
 TE|Mason Taylor|14|DEN|4-54-0|
+TE|Mason Taylor|15|ARI|3-47-1|
 TE|Jelani Woods|3|DET|1-20-0|
 TE|Jelani Woods|4|CHI|1-11-0|
 TE|Jelani Woods|6|NE|1-9-0|

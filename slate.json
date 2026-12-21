@@ -1,71 +1,11 @@
 {
- "built": "2026-12-20",
- "thru": "Week 15 Saturday games",
+ "built": "2026-12-21",
+ "thru": "Week 15 Sunday games",
  "slates": [
   {
-   "id": "w15-1220",
-   "label": "Week 15 \u00b7 Dec 20\u201321",
+   "id": "w15-1221",
+   "label": "Week 15 \u00b7 Mon Dec 21",
    "games": [
-    {
-     "a": "MIA",
-     "h": "GB",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "IND",
-     "h": "TEN",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CLE",
-     "h": "NYG",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "BAL",
-     "h": "PIT",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "NO",
-     "h": "TB",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "ATL",
-     "h": "WAS",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CIN",
-     "h": "CAR",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "JAX",
-     "h": "HOU",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "NYJ",
-     "h": "ARI",
-     "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "DEN",
-     "h": "LV",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "DAL",
-     "h": "LAR",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "DET",
-     "h": "MIN",
-     "t": "Sun 8:20 PM"
-    },
     {
      "a": "NE",
      "h": "KC",

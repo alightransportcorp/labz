@@ -13,6 +13,7 @@ QB|Trevor Lawrence|12|@ JAX|25,31,258,0,0,2,1,1
 QB|Jayden Daniels|13|v WAS|0,4,0,0,0,1,4,0
 QB|Marcus Mariota|13|v WAS|14,24,240,0,0,5,59,1
 QB|Jared Goff|14|@ DET|24,33,286,2,0,6,4,1
+QB|Anthony Richardson Sr.|15|v IND|18,32,145,0,0,8,46,1
 RB|Braelon Allen|1|v NYJ|10,40,0,1,0,0,0
 RB|Breece Hall|1|v NYJ|22,102,1,2,2,16,0
 RB|Saquon Barkley|2|v PHI|4,9,0,2,1,11,0
@@ -43,6 +44,8 @@ RB|Austin Ekeler|13|v WAS|2,5,0,3,2,27,0
 RB|Isiah Pacheco|14|@ DET|15,57,0,1,1,20,0
 RB|Jacob Saylors|14|@ DET|1,1,0,1,1,4,0
 RB|Sione Vaki|14|@ DET|7,36,0,2,2,8,0
+RB|Seth McGowan|15|v IND|4,55,1,0,0,0,0
+RB|Jonathan Taylor|15|v IND|11,16,0,5,5,30,0
 WR|Omar Cooper Jr.|1|v NYJ|0,0,0,1,1,30,0
 WR|Adonai Mitchell|1|v NYJ|0,0,0,3,3,60,0
 WR|Arian Smith|1|v NYJ|0,0,0,1,0,0,0
@@ -97,6 +100,10 @@ WR|Tay Martin|14|@ DET|0,0,0,1,1,10,0
 WR|Amon-Ra St. Brown|14|@ DET|0,0,0,13,10,92,1
 WR|Isaac TeSlaa|14|@ DET|0,0,0,1,1,2,0
 WR|Jameson Williams|14|@ DET|1,3,1,10,6,132,1
+WR|Deion Burks|15|v IND|0,0,0,1,1,5,0
+WR|Ashton Dulin|15|v IND|0,0,0,3,1,7,0
+WR|Anthony Gould|15|v IND|1,4,0,6,2,26,0
+WR|Laquon Treadwell|15|v IND|0,0,0,5,1,12,0
 TE|Jeremy Ruckert|1|v NYJ|1,1,4,0
 TE|Kenyon Sadiq|1|v NYJ|3,3,21,0
 TE|Mason Taylor|1|v NYJ|3,2,-2,0
@@ -124,3 +131,4 @@ TE|Brenton Strange|12|@ JAX|5,5,58,0
 TE|Chig Okonkwo|13|v WAS|6,2,12,0
 TE|Ben Sinnott|13|v WAS|2,2,29,0
 TE|Sam LaPorta|14|@ DET|4,3,28,0
+TE|Tyler Warren|15|v IND|10,8,65,0

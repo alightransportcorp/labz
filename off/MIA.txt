@@ -11,6 +11,7 @@ QB|Malik Willis|5|CIN|137-1-2|8-74-1
 QB|Malik Willis|7|NYJ|208-2-0|8-37-1
 QB|Malik Willis|8|NE|211-2-1|1-2-0
 QB|Malik Willis|9|DET|128-0-1|2-7-0
+QB|Malik Willis|15|GB|110-1-0|5-38-0
 RB|De'Von Achane|1|LV|11-36-0|4-30-0
 RB|De'Von Achane|2|SF|20-74-0|3-19-0
 RB|De'Von Achane|3|KC|3-17-0|0-0-0
@@ -18,6 +19,7 @@ RB|Kaytron Allen|9|DET|1--1-0|1-46-0
 RB|Kaytron Allen|10|IND|1-0-0|1--4-0
 RB|Kaytron Allen|13|DEN|4-20-0|1-1-0
 RB|Kaytron Allen|14|CHI|15-55-0|1-10-0
+RB|Kaytron Allen|15|GB|5-7-0|0-0-0
 RB|Ollie Gordon II|2|SF|3-7-0|0-0-0
 RB|Ollie Gordon II|3|KC|17-41-1|3-14-0
 RB|Ollie Gordon II|4|MIN|9-100-1|2-0-0
@@ -46,6 +48,7 @@ RB|Jaylen Wright|11|BUF|5-10-0|0-0-0
 RB|Jaylen Wright|12|NYJ|2-0-0|1-1-0
 RB|Jaylen Wright|13|DEN|4-1-0|2-3-0
 RB|Jaylen Wright|14|CHI|9-21-1|3-36-0
+RB|Jaylen Wright|15|GB|11-36-0|0-0-0
 WR|Chris Bell|1|LV|0-0-0|1-25-0
 WR|Chris Bell|3|KC|0-0-0|4-67-0
 WR|Chris Bell|5|CIN|1-26-0|0-0-0
@@ -55,6 +58,7 @@ WR|Chris Bell|11|BUF|0-0-0|1-8-0
 WR|Chris Bell|12|NYJ|0-0-0|3-24-0
 WR|Chris Bell|13|DEN|2--4-0|1-33-1
 WR|Chris Bell|14|CHI|1--5-0|3-36-0
+WR|Chris Bell|15|GB|0-0-0|3-19-0
 WR|Kevin Coleman Jr.|3|KC|0-0-0|1-3-0
 WR|Kevin Coleman Jr.|4|MIN|0-0-0|1-3-0
 WR|Kevin Coleman Jr.|5|CIN|0-0-0|3-30-1
@@ -64,6 +68,7 @@ WR|Kevin Coleman Jr.|10|IND|0-0-0|1-6-0
 WR|Kevin Coleman Jr.|12|NYJ|2-1-0|1-0-0
 WR|Kevin Coleman Jr.|13|DEN|0-0-0|2-19-0
 WR|Kevin Coleman Jr.|14|CHI|1-11-0|3-70-0
+WR|Kevin Coleman Jr.|15|GB|0-0-0|2-43-1
 WR|Caleb Douglas|1|LV|0-0-0|5-94-0
 WR|Caleb Douglas|2|SF|0-0-0|2-19-0
 WR|Caleb Douglas|7|NYJ|0-0-0|2-70-2
@@ -74,6 +79,7 @@ WR|Caleb Douglas|11|BUF|0-0-0|2-30-0
 WR|Caleb Douglas|12|NYJ|0-0-0|3-49-0
 WR|Caleb Douglas|13|DEN|0-0-0|4-70-0
 WR|Caleb Douglas|14|CHI|0-0-0|3-34-1
+WR|Caleb Douglas|15|GB|0-0-0|1-26-0
 WR|Ryan Miller|2|SF|0-0-0|1-77-1
 WR|Ryan Miller|3|KC|0-0-0|2-15-0
 WR|Jalen Reagor|14|CHI|0-0-0|1-6-0
@@ -105,6 +111,7 @@ TE|Greg Dulcich|11|BUF|2-12-0|
 TE|Greg Dulcich|12|NYJ|7-48-1|
 TE|Greg Dulcich|13|DEN|2-20-0|
 TE|Greg Dulcich|14|CHI|4-34-0|
+TE|Greg Dulcich|15|GB|3-22-0|
 TE|Will Kacmarek|2|SF|1-4-0|
 TE|Will Kacmarek|4|MIN|1-15-0|
 TE|Will Kacmarek|5|CIN|1-5-0|

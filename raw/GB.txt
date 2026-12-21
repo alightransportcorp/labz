@@ -14,6 +14,7 @@ QB|Kirk Cousins|10|v MIN|21,31,207,2,1,3,11,0
 QB|Matthew Stafford|12|@ LAR|16,23,140,0,1,1,0,0
 QB|Spencer Rattler|13|@ NO|12,24,114,2,1,4,25,0
 QB|Josh Allen|14|v BUF|28,34,256,4,1,10,49,1
+QB|Malik Willis|15|v MIA|9,15,110,1,0,5,38,0
 RB|DeeJay Dallas|1|@ MIN|0,0,0,1,1,1,0
 RB|Aaron Jones Sr.|1|@ MIN|12,40,1,1,0,0,0
 RB|Jordan Mason|1|@ MIN|15,59,1,0,0,0,0
@@ -47,6 +48,9 @@ RB|Alvin Kamara|13|@ NO|1,-3,0,1,1,8,0
 RB|James Cook III|14|v BUF|14,96,1,3,3,21,1
 RB|Ray Davis|14|v BUF|1,6,0,0,0,0,0
 RB|Ty Johnson|14|v BUF|1,1,0,1,1,0,0
+RB|Kaytron Allen|15|v MIA|5,7,0,0,0,0,0
+RB|Carlos Washington Jr.|15|v MIA|0,0,0,1,0,0,0
+RB|Jaylen Wright|15|v MIA|11,36,0,0,0,0,0
 WR|Jordan Addison|1|@ MIN|0,0,0,2,0,0,0
 WR|Justin Jefferson|1|@ MIN|0,0,0,9,8,92,2
 WR|Jauan Jennings|1|@ MIN|0,0,0,1,0,0,0
@@ -93,6 +97,10 @@ WR|Keon Coleman|14|v BUF|0,0,0,4,1,15,0
 WR|DJ Moore|14|v BUF|1,-8,0,8,7,98,1
 WR|Khalil Shakir|14|v BUF|1,-5,0,9,9,68,1
 WR|Tyrell Shavers|14|v BUF|0,0,0,1,1,10,1
+WR|Chris Bell|15|v MIA|0,0,0,4,3,19,0
+WR|Kevin Coleman Jr.|15|v MIA|0,0,0,2,2,43,1
+WR|Caleb Douglas|15|v MIA|0,0,0,1,1,26,0
+WR|Jalen Tolbert|15|v MIA|0,0,0,1,0,0,0
 TE|T.J. Hockenson|1|@ MIN|5,4,36,1
 TE|Josh Oliver|1|@ MIN|4,2,22,0
 TE|Jeremy Ruckert|2|@ NYJ|2,2,5,0
@@ -120,3 +128,4 @@ TE|Noah Fant|13|@ NO|4,3,20,1
 TE|Juwan Johnson|13|@ NO|2,1,3,0
 TE|Dalton Kincaid|14|v BUF|5,4,38,0
 TE|Dawson Knox|14|v BUF|2,2,6,0
+TE|Greg Dulcich|15|v MIA|3,3,22,0

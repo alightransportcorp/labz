@@ -12,6 +12,7 @@ QB|Matthew Stafford|10|ARI|249-3-1|2--2-0
 QB|Matthew Stafford|12|GB|140-0-1|1-0-0
 QB|Matthew Stafford|13|KC|126-1-0|3-12-0
 QB|Matthew Stafford|14|SF|236-0-2|1--4-0
+QB|Matthew Stafford|15|DAL|180-2-0|2--2-0
 RB|Blake Corum|1|SF|10-54-0|0-0-0
 RB|Blake Corum|2|NYG|12-79-0|1-13-0
 RB|Blake Corum|3|DEN|6-15-0|2-0-0
@@ -25,6 +26,7 @@ RB|Blake Corum|10|ARI|17-100-1|3-19-0
 RB|Blake Corum|12|GB|32-184-1|2-21-0
 RB|Blake Corum|13|KC|19-107-0|2-3-0
 RB|Blake Corum|14|SF|11-93-0|1-18-0
+RB|Blake Corum|15|DAL|27-149-1|2-5-0
 RB|Ronnie Rivers|1|SF|5-19-0|1-5-0
 RB|Ronnie Rivers|10|ARI|15-81-0|0-0-0
 RB|Kyren Williams|1|SF|11-41-1|3-24-0
@@ -40,6 +42,7 @@ RB|Kyren Williams|10|ARI|12-23-0|2-9-0
 RB|Kyren Williams|12|GB|12-46-1|4-19-0
 RB|Kyren Williams|13|KC|4-14-0|1-1-0
 RB|Kyren Williams|14|SF|6-35-0|0-0-0
+RB|Kyren Williams|15|DAL|6-34-0|3-15-1
 WR|Davante Adams|1|SF|0-0-0|3-26-0
 WR|Davante Adams|2|NYG|0-0-0|8-195-2
 WR|Davante Adams|3|DEN|0-0-0|7-137-0
@@ -56,6 +59,7 @@ WR|Tutu Atwell|13|KC|0-0-0|1-11-0
 WR|Tutu Atwell|14|SF|0-0-0|3-48-0
 WR|CJ Daniels|10|ARI|0-0-0|1-22-0
 WR|CJ Daniels|14|SF|0-0-0|1-20-0
+WR|CJ Daniels|15|DAL|0-0-0|1-12-0
 WR|Konata Mumpfield|2|NYG|0-0-0|1-12-0
 WR|Konata Mumpfield|3|DEN|0-0-0|4-93-1
 WR|Konata Mumpfield|4|PHI|0-0-0|1-7-0
@@ -66,6 +70,7 @@ WR|Konata Mumpfield|10|ARI|0-0-0|3-81-0
 WR|Konata Mumpfield|12|GB|0-0-0|4-69-0
 WR|Konata Mumpfield|13|KC|0-0-0|3-33-0
 WR|Konata Mumpfield|14|SF|0-0-0|5-47-0
+WR|Konata Mumpfield|15|DAL|1-4-0|6-45-1
 WR|Puka Nacua|1|SF|0-0-0|5-74-0
 WR|Puka Nacua|4|PHI|1-2-1|9-125-0
 WR|Puka Nacua|5|BUF|2-9-0|17-138-1
@@ -77,6 +82,7 @@ WR|Xavier Smith|10|ARI|0-0-0|2-40-1
 WR|Xavier Smith|12|GB|2-11-0|1-4-0
 WR|Xavier Smith|13|KC|1-3-0|0-0-0
 WR|Xavier Smith|14|SF|0-0-0|2-12-0
+WR|Xavier Smith|15|DAL|1-5-1|1-3-0
 WR|Jordan Whittington|1|SF|0-0-0|1-8-0
 WR|Jordan Whittington|4|PHI|0-0-0|1-4-0
 TE|Davis Allen|1|SF|1-13-0|
@@ -101,8 +107,10 @@ TE|Tyler Higbee|10|ARI|3-17-1|
 TE|Tyler Higbee|12|GB|1-14-0|
 TE|Tyler Higbee|13|KC|2-33-0|
 TE|Tyler Higbee|14|SF|3-37-0|
+TE|Tyler Higbee|15|DAL|1-4-0|
 TE|Max Klare|13|KC|1-16-1|
 TE|Max Klare|14|SF|1-11-0|
+TE|Max Klare|15|DAL|2-25-0|
 TE|Colby Parkinson|1|SF|1-6-0|
 TE|Colby Parkinson|2|NYG|2-15-0|
 TE|Colby Parkinson|5|BUF|1-3-0|
@@ -113,3 +121,4 @@ TE|Colby Parkinson|10|ARI|2-11-0|
 TE|Colby Parkinson|12|GB|2--1-0|
 TE|Colby Parkinson|13|KC|4-29-0|
 TE|Colby Parkinson|14|SF|4-43-0|
+TE|Colby Parkinson|15|DAL|8-71-0|

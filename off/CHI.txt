@@ -103,6 +103,7 @@ TE|Cole Kmet|4|NYJ|2-13-0|
 TE|Cole Kmet|5|GB|1-8-0|
 TE|Cole Kmet|6|ATL|2-3-0|
 TE|Cole Kmet|7|NE|3-28-0|
+TE|Hayden Large|15|BUF|1-16-0|
 TE|Colston Loveland|2|MIN|1-3-0|
 TE|Colston Loveland|3|PHI|4-31-0|
 TE|Colston Loveland|4|NYJ|6-57-0|

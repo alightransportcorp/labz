@@ -13,6 +13,7 @@ QB|Justin Herbert|10|v LAC|12,18,129,0,0,7,51,1
 QB|Bryce Young|11|@ CAR|22,30,254,2,1,2,-2,0
 QB|C.J. Stroud|12|@ HOU|26,42,346,2,0,5,27,0
 QB|Baker Mayfield|14|v TB|35,47,306,4,0,0,0,0
+QB|Mason Rudolph|15|@ PIT|26,43,209,0,0,6,19,1
 RB|Seth McGowan|1|@ IND|0,0,0,1,1,0,0
 RB|Jonathan Taylor|1|@ IND|19,98,2,4,3,23,0
 RB|CJ Donaldson|2|v NO|1,2,0,0,0,0,0
@@ -48,6 +49,8 @@ RB|David Montgomery|12|@ HOU|13,35,0,3,2,14,0
 RB|Bucky Irving|14|v TB|17,48,0,4,4,10,0
 RB|Sean Tucker|14|v TB|4,24,0,0,0,0,0
 RB|Josh Williams|14|v TB|0,0,0,3,3,47,0
+RB|Rico Dowdle|15|@ PIT|12,38,0,4,3,20,0
+RB|Jaylen Warren|15|@ PIT|13,19,0,2,2,10,0
 WR|Keenan Allen|1|@ IND|0,0,0,6,6,32,0
 WR|Josh Downs|1|@ IND|0,0,0,4,2,37,0
 WR|Ashton Dulin|1|@ IND|0,0,0,1,0,0,0
@@ -101,6 +104,11 @@ WR|Emeka Egbuka|14|v TB|0,0,0,6,5,39,0
 WR|Ted Hurst III|14|v TB|0,0,0,9,6,75,2
 WR|Tez Johnson|14|v TB|0,0,0,4,2,14,0
 WR|Jalen McMillan|14|v TB|0,0,0,4,3,22,1
+WR|Germie Bernard|15|@ PIT|0,0,0,9,6,46,0
+WR|Max Hurleman|15|@ PIT|0,0,0,2,1,11,0
+WR|DK Metcalf|15|@ PIT|0,0,0,7,6,67,0
+WR|Michael Pittman Jr.|15|@ PIT|0,0,0,3,1,-1,0
+WR|Roman Wilson|15|@ PIT|0,0,0,2,0,0,0
 TE|Drew Ogletree|1|@ IND|1,0,0,0
 TE|Tyler Warren|1|@ IND|5,3,13,1
 TE|Oscar Delp|2|v NO|1,1,8,0
@@ -133,3 +141,6 @@ TE|Dalton Schultz|12|@ HOU|5,3,26,1
 TE|Payne Durham|14|v TB|1,1,6,0
 TE|Cade Otton|14|v TB|9,9,65,1
 TE|Bauer Sharp|14|v TB|3,2,28,0
+TE|Pat Freiermuth|15|@ PIT|5,5,42,0
+TE|Robert Tonyan|15|@ PIT|1,1,4,0
+TE|Darnell Washington|15|@ PIT|2,1,10,0

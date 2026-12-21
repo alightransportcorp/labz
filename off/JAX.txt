@@ -1,4 +1,5 @@
 QB|Quinn Ewers|8|IND|8-0-0|0-0-0
+QB|Quinn Ewers|15|HOU|80-0-1|4-7-0
 QB|Trevor Lawrence|1|CLE|245-4-0|2-3-0
 QB|Trevor Lawrence|2|DEN|189-0-1|2-6-0
 QB|Trevor Lawrence|3|NE|182-3-1|4-25-0
@@ -26,6 +27,7 @@ RB|LeQuint Allen Jr.|11|NYG|0-0-0|1--1-0
 RB|LeQuint Allen Jr.|12|TEN|1-1-0|2-10-0
 RB|LeQuint Allen Jr.|14|PIT|0-0-0|1-11-0
 RB|J.K. Dobbins|14|PIT|9-47-1|0-0-0
+RB|J.K. Dobbins|15|HOU|14-53-0|1-3-0
 RB|Chris Rodriguez Jr.|1|CLE|6-23-0|0-0-0
 RB|Chris Rodriguez Jr.|2|DEN|6-13-0|0-0-0
 RB|Chris Rodriguez Jr.|3|NE|8-37-1|0-0-0
@@ -38,6 +40,7 @@ RB|Chris Rodriguez Jr.|10|TEN|4-5-0|0-0-0
 RB|Chris Rodriguez Jr.|11|NYG|4-28-0|1-13-0
 RB|Chris Rodriguez Jr.|12|TEN|12-38-3|0-0-0
 RB|Chris Rodriguez Jr.|13|CHI|7-17-0|1-5-0
+RB|Chris Rodriguez Jr.|15|HOU|4-15-0|0-0-0
 RB|Bhayshul Tuten|1|CLE|15-66-0|1-22-0
 RB|Bhayshul Tuten|2|DEN|13-65-1|2--3-0
 RB|Bhayshul Tuten|3|NE|15-73-1|2-17-0
@@ -49,6 +52,7 @@ RB|Bhayshul Tuten|9|BAL|12-29-1|0-0-0
 RB|Bhayshul Tuten|10|TEN|26-88-1|3-25-0
 RB|Bhayshul Tuten|11|NYG|10-33-0|3-20-0
 RB|Bhayshul Tuten|14|PIT|20-79-1|0-0-0
+RB|Bhayshul Tuten|15|HOU|21-70-1|1--1-0
 WR|Josh Cameron|1|CLE|0-0-0|2-20-1
 WR|Josh Cameron|3|NE|0-0-0|1-12-1
 WR|Josh Cameron|4|CIN|0-0-0|2-42-0
@@ -59,6 +63,7 @@ WR|Josh Cameron|11|NYG|0-0-0|3-44-0
 WR|Josh Cameron|12|TEN|0-0-0|5-58-0
 WR|Josh Cameron|13|CHI|0-0-0|2-15-0
 WR|Josh Cameron|14|PIT|0-0-0|5-49-0
+WR|Josh Cameron|15|HOU|0-0-0|2-25-0
 WR|Travis Hunter|1|CLE|1-3-0|1-8-0
 WR|Travis Hunter|5|PHI|0-0-0|1-9-0
 WR|Travis Hunter|6|HOU|0-0-0|4-59-1
@@ -67,6 +72,7 @@ WR|Travis Hunter|9|BAL|0-0-0|1--1-0
 WR|Travis Hunter|10|TEN|1-3-0|2-16-0
 WR|Travis Hunter|11|NYG|1-9-0|1-3-0
 WR|Travis Hunter|12|TEN|1-9-0|2-29-0
+WR|Travis Hunter|15|HOU|1-16-0|0-0-0
 WR|Jakobi Meyers|1|CLE|1-2-0|2-40-1
 WR|Jakobi Meyers|2|DEN|0-0-0|1-28-0
 WR|Jakobi Meyers|3|NE|0-0-0|7-64-1
@@ -99,6 +105,7 @@ WR|Parker Washington|8|IND|1-10-0|1-16-0
 WR|Parker Washington|9|BAL|0-0-0|2-61-1
 WR|Parker Washington|10|TEN|0-0-0|7-152-1
 WR|Parker Washington|11|NYG|0-0-0|8-103-0
+WR|Parker Washington|15|HOU|0-0-0|5-33-0
 WR|CJ Williams|12|TEN|0-0-0|1-11-0
 TE|Nate Boerkircher|1|CLE|1-9-0|
 TE|Nate Boerkircher|4|CIN|1-15-0|
@@ -126,3 +133,4 @@ TE|Brenton Strange|9|BAL|2-22-0|
 TE|Brenton Strange|10|TEN|2-9-1|
 TE|Brenton Strange|11|NYG|3-16-0|
 TE|Brenton Strange|12|TEN|5-58-0|
+TE|Brenton Strange|15|HOU|2-20-0|

@@ -12,6 +12,7 @@ QB|Drew Lock|10|v SEA|14,17,240,2,0,6,20,0
 QB|Bo Nix|11|@ DEN|19,35,225,1,1,6,5,0
 QB|Deshaun Watson|12|@ CLE|24,37,270,1,0,4,26,0
 QB|Justin Herbert|14|v LAC|18,26,272,3,1,9,57,1
+QB|Bo Nix|15|v DEN|30,42,326,3,2,4,0,0
 RB|De'Von Achane|1|v MIA|11,36,0,5,4,30,0
 RB|Jaylen Wright|1|v MIA|1,-1,0,0,0,0,0
 RB|Omarion Hampton|2|@ LAC|23,94,1,2,2,21,0
@@ -46,6 +47,9 @@ RB|Quinshon Judkins|12|@ CLE|12,42,0,2,2,24,0
 RB|Dylan Sampson|12|@ CLE|3,11,0,5,3,20,0
 RB|Omarion Hampton|14|v LAC|16,52,1,1,1,7,0
 RB|Keaton Mitchell|14|v LAC|1,0,0,0,0,0,0
+RB|Jonah Coleman|15|v DEN|10,48,1,4,4,34,0
+RB|RJ Harvey|15|v DEN|6,18,0,6,6,39,0
+RB|Adam Prentice|15|v DEN|1,6,0,0,0,0,0
 WR|Chris Bell|1|v MIA|0,0,0,2,1,25,0
 WR|Kevin Coleman Jr.|1|v MIA|0,0,0,2,0,0,0
 WR|Caleb Douglas|1|v MIA|0,0,0,7,5,94,0
@@ -95,6 +99,10 @@ WR|Derius Davis|14|v LAC|0,0,0,1,1,14,0
 WR|Quentin Johnston|14|v LAC|0,0,0,8,5,136,1
 WR|Keandre Lambert-Smith|14|v LAC|0,0,0,1,0,0,0
 WR|Ladd McConkey|14|v LAC|0,0,0,7,6,60,1
+WR|Pat Bryant|15|v DEN|0,0,0,9,7,84,1
+WR|Troy Franklin|15|v DEN|0,0,0,5,4,46,1
+WR|Courtland Sutton|15|v DEN|0,0,0,1,1,26,0
+WR|Jaylen Waddle|15|v DEN|0,0,0,8,3,14,1
 TE|Greg Dulcich|1|v MIA|2,2,18,0
 TE|Will Kacmarek|1|v MIA|1,0,0,0
 TE|Oronde Gadsden|2|@ LAC|2,2,18,1
@@ -124,3 +132,5 @@ TE|Blake Whiteheart|12|@ CLE|1,0,0,0
 TE|Oronde Gadsden|14|v LAC|2,2,23,1
 TE|Charlie Kolar|14|v LAC|2,1,8,0
 TE|David Njoku|14|v LAC|3,2,24,0
+TE|Evan Engram|15|v DEN|3,2,30,0
+TE|Adam Trautman|15|v DEN|3,3,53,0
