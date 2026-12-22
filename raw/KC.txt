@@ -11,6 +11,7 @@ QB|Josh Johnson|11|v ARI|18,31,155,1,0,2,5,0
 QB|Josh Allen|12|@ BUF|10,21,81,0,2,7,43,0
 QB|Matthew Stafford|13|@ LAR|14,22,126,1,0,3,12,0
 QB|Joe Burrow|14|@ CIN|20,31,217,0,0,6,20,1
+QB|Tommy DeVito|15|v NE|23,36,255,2,0,2,2,0
 RB|J.K. Dobbins|1|v DEN|8,36,0,0,0,0,0
 RB|RJ Harvey|1|v DEN|3,18,0,4,4,23,0
 RB|Seth McGowan|2|v IND|2,0,0,0,0,0,0
@@ -42,6 +43,9 @@ RB|Blake Corum|13|@ LAR|19,107,0,2,2,3,0
 RB|Kyren Williams|13|@ LAR|4,14,0,2,1,1,0
 RB|Chase Brown|14|@ CIN|17,80,1,5,4,30,0
 RB|Samaje Perine|14|@ CIN|6,14,0,1,1,7,0
+RB|Corey Kiner|15|v NE|5,22,0,0,0,0,0
+RB|Lan Larison|15|v NE|1,2,0,0,0,0,0
+RB|Rhamondre Stevenson|15|v NE|23,81,0,7,4,43,0
 WR|Pat Bryant|1|v DEN|0,0,0,6,4,42,0
 WR|Troy Franklin|1|v DEN|1,5,0,1,0,0,0
 WR|Courtland Sutton|1|v DEN|0,0,0,5,2,11,0
@@ -94,6 +98,10 @@ WR|Ja'Marr Chase|14|@ CIN|0,0,0,8,7,80,0
 WR|Tee Higgins|14|@ CIN|0,0,0,6,3,46,0
 WR|Dohnte Meyers|14|@ CIN|2,16,0,0,0,0,0
 WR|Colbie Young|14|@ CIN|0,0,0,1,1,1,0
+WR|Romeo Doubs|15|v NE|0,0,0,3,3,27,0
+WR|DeMario Douglas|15|v NE|0,0,0,2,2,25,0
+WR|Mack Hollins|15|v NE|1,-1,0,7,5,33,0
+WR|Kyle Williams|15|v NE|1,11,0,3,1,12,0
 TE|Evan Engram|1|v DEN|5,4,43,1
 TE|Adam Trautman|1|v DEN|3,2,10,0
 TE|Drew Ogletree|2|v IND|1,0,0,0
@@ -123,3 +131,5 @@ TE|Max Klare|13|@ LAR|2,1,16,1
 TE|Colby Parkinson|13|@ LAR|4,4,29,0
 TE|Jack Endries|14|@ CIN|2,2,14,0
 TE|Mike Gesicki|14|@ CIN|4,2,39,0
+TE|Hunter Henry|15|v NE|6,5,40,1
+TE|Eli Raridon|15|v NE|7,3,75,1
