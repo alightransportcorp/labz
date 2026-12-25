@@ -1,16 +1,11 @@
 {
- "built": "2026-12-24",
- "thru": "Week 15 Monday games",
+ "built": "2026-12-25",
+ "thru": "Week 16 Thursday games",
  "slates": [
   {
-   "id": "w16-1224",
-   "label": "Week 16 \u00b7 Dec 24\u201328",
+   "id": "w16-1225",
+   "label": "Week 16 \u00b7 Dec 25\u201328",
    "games": [
-    {
-     "a": "HOU",
-     "h": "PHI",
-     "t": "Thu 8:15 PM"
-    },
     {
      "a": "GB",
      "h": "CHI",
