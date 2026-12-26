@@ -9,6 +9,7 @@ QB|Sam Darnold|12|SF|211-2-2|2-26-0
 QB|Sam Darnold|13|DAL|137-0-0|1-8-0
 QB|Sam Darnold|14|NYG|234-5-0|0-0-0
 QB|Sam Darnold|15|PHI|221-2-0|1--1-0
+QB|Sam Darnold|16|LAR|173-1-0|2-3-0
 QB|Drew Lock|1|NE|187-1-0|2-13-0
 QB|Drew Lock|2|ARI|235-3-0|0-0-0
 QB|Drew Lock|9|ARI|175-1-0|5-16-0
@@ -32,6 +33,8 @@ RB|Velus Jones Jr|6|DEN|4-20-0|1--1-0
 RB|Velus Jones Jr|7|KC|5-8-0|0-0-0
 RB|Velus Jones Jr|13|DAL|0-0-0|1-8-0
 RB|Velus Jones Jr|14|NYG|2--1-0|0-0-0
+RB|Velus Jones Jr|16|LAR|0-0-0|1-7-0
+RB|Joe Mixon|16|LAR|7-13-0|1-4-0
 RB|Jadarian Price|1|NE|10-52-0|2-6-0
 RB|Jadarian Price|2|ARI|13-52-0|1-8-0
 RB|Jadarian Price|3|WAS|5-15-0|1-7-0
@@ -52,6 +55,7 @@ RB|Emanuel Wilson|7|KC|24-100-1|1-15-0
 RB|Emanuel Wilson|13|DAL|14-87-0|1-15-0
 RB|Emanuel Wilson|14|NYG|10-72-0|0-0-0
 RB|Emanuel Wilson|15|PHI|9-49-0|3-37-0
+RB|Emanuel Wilson|16|LAR|24-113-0|2-6-0
 WR|Tory Horton|3|WAS|0-0-0|3-48-0
 WR|Tory Horton|4|LAC|0-0-0|1-6-1
 WR|Tory Horton|6|DEN|0-0-0|1-13-0
@@ -72,6 +76,7 @@ WR|Cooper Kupp|12|SF|0-0-0|4-38-1
 WR|Cooper Kupp|13|DAL|0-0-0|1-12-0
 WR|Cooper Kupp|14|NYG|0-0-0|1-2-1
 WR|Cooper Kupp|15|PHI|0-0-0|6-46-1
+WR|Cooper Kupp|16|LAR|0-0-0|1-12-0
 WR|Rashid Shaheed|1|NE|0-0-0|1-4-0
 WR|Rashid Shaheed|2|ARI|1-4-0|3-35-0
 WR|Rashid Shaheed|3|WAS|0-0-0|2-14-0
@@ -83,6 +88,7 @@ WR|Rashid Shaheed|10|LV|0-0-0|1-8-0
 WR|Rashid Shaheed|13|DAL|0-0-0|2-22-0
 WR|Rashid Shaheed|14|NYG|0-0-0|2-17-0
 WR|Rashid Shaheed|15|PHI|1-18-0|0-0-0
+WR|Rashid Shaheed|16|LAR|2-9-0|2-11-0
 WR|Jaxon Smith-Njigba|1|NE|0-0-0|8-122-1
 WR|Jaxon Smith-Njigba|2|ARI|0-0-0|9-155-3
 WR|Jaxon Smith-Njigba|3|WAS|0-0-0|10-128-2
@@ -97,6 +103,7 @@ WR|Jaxon Smith-Njigba|12|SF|0-0-0|7-138-1
 WR|Jaxon Smith-Njigba|13|DAL|0-0-0|2-32-0
 WR|Jaxon Smith-Njigba|14|NYG|0-0-0|7-171-3
 WR|Jaxon Smith-Njigba|15|PHI|0-0-0|5-65-1
+WR|Jaxon Smith-Njigba|16|LAR|1-1-0|9-121-1
 TE|Elijah Arroyo|2|ARI|1-17-0|
 TE|AJ Barner|1|NE|2-13-0|
 TE|AJ Barner|2|ARI|1-8-0|
@@ -112,6 +119,7 @@ TE|AJ Barner|12|SF|4-16-0|
 TE|AJ Barner|13|DAL|1-34-0|
 TE|AJ Barner|14|NYG|1-10-0|
 TE|AJ Barner|15|PHI|3-48-0|
+TE|AJ Barner|16|LAR|3-12-0|
 TE|Nick Kallerup|15|PHI|1-7-0|
 TE|Eric Saubert|2|ARI|1--10-0|
 TE|Eric Saubert|3|WAS|1-13-1|
