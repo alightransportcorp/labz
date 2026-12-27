@@ -14,6 +14,8 @@ QB|Shedeur Sanders|13|@ CLE|14,21,209,2,0,11,75,0
 QB|Patrick Mahomes|14|v KC|19,34,243,2,2,4,22,0
 QB|Kenny Pickett|15|@ CAR|1,1,17,0,0,2,-2,0
 QB|Bryce Young|15|@ CAR|23,31,340,4,0,1,9,0
+QB|Riley Leonard|16|@ IND|1,2,12,0,0,0,0,0
+QB|Anthony Richardson Sr.|16|@ IND|18,33,203,1,4,10,83,1
 RB|Kenny Gainwell|1|v TB|5,15,0,1,1,3,0
 RB|Bucky Irving|1|v TB|8,45,1,7,7,48,0
 RB|Woody Marks|2|@ HOU|8,8,0,6,5,27,0
@@ -48,6 +50,8 @@ RB|Kenneth Walker|14|v KC|19,59,0,4,3,16,0
 RB|Jonathon Brooks|15|@ CAR|10,45,0,0,0,0,0
 RB|Trevor Etienne|15|@ CAR|1,1,0,0,0,0,0
 RB|Chuba Hubbard|15|@ CAR|19,100,2,5,3,10,0
+RB|Seth McGowan|16|@ IND|5,21,0,1,1,10,0
+RB|Jonathan Taylor|16|@ IND|13,62,1,2,1,3,0
 WR|Emeka Egbuka|1|v TB|0,0,0,6,5,63,0
 WR|Chris Godwin Jr.|1|v TB|1,3,0,4,4,40,0
 WR|Ted Hurst III|1|v TB|0,0,0,3,3,36,0
@@ -105,6 +109,11 @@ WR|Jalen Coker|15|@ CAR|0,0,0,4,3,18,0
 WR|Tetairoa McMillan|15|@ CAR|0,0,0,6,5,171,2
 WR|John Metchie III|15|@ CAR|0,0,0,4,3,83,1
 WR|Brycen Tremayne|15|@ CAR|0,0,0,1,1,6,0
+WR|Deion Burks|16|@ IND|0,0,0,1,1,10,0
+WR|Ashton Dulin|16|@ IND|1,7,0,5,2,23,0
+WR|Anthony Gould|16|@ IND|0,0,0,7,5,53,0
+WR|Laquon Treadwell|16|@ IND|0,0,0,3,2,33,0
+WR|Quez Watkins|16|@ IND|0,0,0,2,0,0,0
 TE|Cade Otton|1|v TB|5,3,26,0
 TE|Foster Moreau|2|@ HOU|2,2,34,0
 TE|Dalton Schultz|2|@ HOU|14,12,140,0
@@ -132,3 +141,5 @@ TE|Noah Gray|14|v KC|2,2,34,0
 TE|Travis Kelce|14|v KC|10,7,100,1
 TE|Mitchell Evans|15|@ CAR|3,3,19,0
 TE|Tommy Tremble|15|@ CAR|7,6,50,1
+TE|Drew Ogletree|16|@ IND|1,0,0,0
+TE|Tyler Warren|16|@ IND|10,7,83,1

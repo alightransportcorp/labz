@@ -1,21 +1,11 @@
 {
- "built": "2026-12-26",
- "thru": "Week 16 Friday games",
+ "built": "2026-12-27",
+ "thru": "Week 16 Saturday games",
  "slates": [
   {
-   "id": "w16-1226",
-   "label": "Week 16 \u00b7 Dec 26\u201328",
+   "id": "w16-1227",
+   "label": "Week 16 \u00b7 Dec 27\u201328",
    "games": [
-    {
-     "a": "CIN",
-     "h": "IND",
-     "t": "Sat 4:30 PM"
-    },
-    {
-     "a": "WAS",
-     "h": "MIN",
-     "t": "Sat 8:00 PM"
-    },
     {
      "a": "TB",
      "h": "ATL",
