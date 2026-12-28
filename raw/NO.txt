@@ -13,6 +13,7 @@ QB|Joe Burrow|12|@ CIN|11,19,141,1,0,8,35,1
 QB|Jordan Love|13|v GB|19,31,344,3,1,0,0,0
 QB|Bryce Young|14|@ CAR|23,30,312,4,0,3,-3,0
 QB|Baker Mayfield|15|@ TB|17,34,167,0,2,4,32,0
+QB|Carson Beck|16|v ARI|15,32,146,0,3,4,22,0
 RB|Jahmyr Gibbs|1|@ DET|29,156,2,5,5,30,0
 RB|Sione Vaki|1|@ DET|2,7,0,1,1,11,0
 RB|Derrick Henry|2|@ BAL|16,68,1,3,3,19,0
@@ -45,6 +46,8 @@ RB|Jonathon Brooks|14|@ CAR|8,35,0,2,2,34,1
 RB|Chuba Hubbard|14|@ CAR|31,174,3,2,2,21,0
 RB|Sean Tucker|15|@ TB|21,93,2,2,0,0,0
 RB|Josh Williams|15|@ TB|2,7,0,5,4,35,0
+RB|Tyler Allgeier|16|v ARI|10,71,1,2,2,4,0
+RB|Jeremiyah Love|16|v ARI|13,66,0,3,3,42,0
 WR|Amon-Ra St. Brown|1|@ DET|0,0,0,14,10,67,2
 WR|Isaac TeSlaa|1|@ DET|0,0,0,1,0,0,0
 WR|Jameson Williams|1|@ DET|0,0,0,9,4,45,0
@@ -101,6 +104,9 @@ WR|Chris Godwin Jr.|15|@ TB|0,0,0,1,0,0,0
 WR|Ted Hurst III|15|@ TB|0,0,0,6,3,29,0
 WR|Tez Johnson|15|@ TB|1,7,0,2,2,16,0
 WR|Jalen McMillan|15|@ TB|0,0,0,7,2,25,0
+WR|Simi Fehoko|16|v ARI|0,0,0,3,2,11,0
+WR|Reggie Virgil|16|v ARI|0,0,0,7,2,25,0
+WR|Harrison Wallace III|16|v ARI|1,8,0,7,4,42,0
 TE|Sam LaPorta|1|@ DET|8,5,48,0
 TE|Brock Wright|1|@ DET|1,1,5,0
 TE|Mark Andrews|2|@ BAL|7,6,49,0
@@ -133,3 +139,4 @@ TE|Tommy Tremble|14|@ CAR|7,5,87,2
 TE|Payne Durham|15|@ TB|1,1,5,0
 TE|Cade Otton|15|@ TB|2,2,32,0
 TE|Bauer Sharp|15|@ TB|1,1,4,0
+TE|Trey McBride|16|v ARI|9,2,22,0

@@ -13,6 +13,7 @@ QB|Bo Nix|12|v DEN|22,40,169,0,2,1,7,0
 QB|C.J. Stroud|13|v HOU|25,39,238,1,1,2,3,0
 QB|Trevor Lawrence|14|@ JAX|17,28,175,1,1,7,2,0
 QB|Jacoby Brissett|15|v BAL|23,37,181,0,1,5,1,0
+QB|Bryce Young|16|v CAR|18,34,172,1,0,5,24,0
 RB|Bijan Robinson|1|v ATL|21,83,0,10,8,90,1
 RB|Brian Robinson Jr.|1|v ATL|9,31,0,0,0,0,0
 RB|Reggie Gilliam|2|@ NE|0,0,0,2,1,4,0
@@ -48,6 +49,8 @@ RB|J.K. Dobbins|14|@ JAX|9,47,1,0,0,0,0
 RB|Bhayshul Tuten|14|@ JAX|20,79,1,1,0,0,0
 RB|Derrick Henry|15|v BAL|10,40,1,4,3,4,0
 RB|Justice Hill|15|v BAL|7,31,0,7,6,39,0
+RB|Jonathon Brooks|16|v CAR|6,25,0,1,0,0,0
+RB|Chuba Hubbard|16|v CAR|27,124,1,4,2,13,0
 WR|Jahan Dotson|1|v ATL|0,0,0,3,1,19,0
 WR|Drake London|1|v ATL|1,6,0,4,2,29,0
 WR|Olamide Zaccheaus|1|v ATL|0,0,0,1,1,5,0
@@ -103,6 +106,10 @@ WR|Brian Thomas Jr.|14|@ JAX|0,0,0,4,1,10,0
 WR|Rashod Bateman|15|v BAL|0,0,0,2,0,0,0
 WR|Zay Flowers|15|v BAL|0,0,0,10,6,44,0
 WR|Ja'Kobi Lane|15|v BAL|0,0,0,7,4,63,0
+WR|Jalen Coker|16|v CAR|0,0,0,9,5,38,1
+WR|Tetairoa McMillan|16|v CAR|0,0,0,15,10,117,0
+WR|John Metchie III|16|v CAR|0,0,0,1,0,0,0
+WR|Brycen Tremayne|16|v CAR|0,0,0,1,1,4,0
 TE|Kyle Pitts Sr.|1|v ATL|1,0,0,0
 TE|Hunter Henry|2|@ NE|5,3,40,0
 TE|Eli Raridon|2|@ NE|1,1,30,0
@@ -133,3 +140,4 @@ TE|Nate Boerkircher|14|@ JAX|1,1,17,0
 TE|Brenton Strange|14|@ JAX|1,0,0,0
 TE|Mark Andrews|15|v BAL|4,3,23,0
 TE|Matt Hibner|15|v BAL|2,1,8,0
+TE|Tommy Tremble|16|v CAR|3,0,0,0

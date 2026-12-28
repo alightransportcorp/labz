@@ -15,6 +15,8 @@ QB|Kirk Cousins|13|@ MIN|28,42,382,2,1,6,4,0
 QB|Spencer Rattler|14|v NO|24,35,327,2,2,4,18,2
 QB|Joe Burrow|15|v CIN|22,37,257,2,1,1,-1,0
 QB|Joe Flacco|15|v CIN|1,3,12,0,0,1,0,0
+QB|Drew Allar|16|@ PIT|6,7,62,0,1,1,3,1
+QB|Will Howard|16|@ PIT|10,26,116,0,4,2,0,0
 RB|Kyle Monangai|1|v CHI|10,100,1,2,2,24,0
 RB|D'Andre Swift|1|v CHI|18,124,3,1,1,10,0
 RB|Bijan Robinson|2|@ ATL|16,72,0,4,3,9,0
@@ -51,6 +53,9 @@ RB|Alvin Kamara|14|v NO|0,0,0,1,1,5,0
 RB|Tahj Brooks|15|v CIN|2,3,0,0,0,0,0
 RB|Chase Brown|15|v CIN|13,88,0,3,2,3,0
 RB|Samaje Perine|15|v CIN|3,5,0,2,2,11,0
+RB|Rico Dowdle|16|@ PIT|7,20,0,4,1,11,0
+RB|Lew Nichols|16|@ PIT|1,4,0,0,0,0,0
+RB|Jaylen Warren|16|@ PIT|13,23,0,1,1,8,0
 WR|Luther Burden III|1|v CHI|1,2,0,5,5,63,0
 WR|Rome Odunze|1|v CHI|0,0,0,3,2,52,0
 WR|Kalif Raymond|1|v CHI|0,0,0,9,8,84,0
@@ -103,6 +108,11 @@ WR|Tee Higgins|15|v CIN|0,0,0,8,6,96,1
 WR|Andrei Iosivas|15|v CIN|0,0,0,2,1,12,0
 WR|Dohnte Meyers|15|v CIN|0,0,0,2,1,11,0
 WR|Colbie Young|15|v CIN|1,11,0,1,1,11,0
+WR|Germie Bernard|16|@ PIT|0,0,0,6,3,53,0
+WR|Max Hurleman|16|@ PIT|0,0,0,2,1,8,0
+WR|DK Metcalf|16|@ PIT|0,0,0,11,4,47,0
+WR|Michael Pittman Jr.|16|@ PIT|0,0,0,1,1,4,0
+WR|Roman Wilson|16|@ PIT|0,0,0,3,2,18,0
 TE|Cole Kmet|1|v CHI|3,2,35,1
 TE|Colston Loveland|1|v CHI|2,0,0,0
 TE|Austin Hooper|2|@ ATL|4,2,20,0
@@ -131,3 +141,5 @@ TE|Juwan Johnson|14|v NO|8,6,70,0
 TE|Jack Endries|15|v CIN|1,0,0,0
 TE|Mike Gesicki|15|v CIN|2,0,0,0
 TE|Drew Sample|15|v CIN|3,1,4,0
+TE|Robert Tonyan|16|@ PIT|2,0,0,0
+TE|Darnell Washington|16|@ PIT|3,3,29,0

@@ -15,6 +15,7 @@ QB|Jared Goff|13|v DET|19,29,258,1,0,6,10,0
 QB|Shedeur Sanders|14|@ CLE|30,33,235,1,0,4,23,0
 QB|Jayden Daniels|15|@ WAS|15,22,192,2,2,6,21,0
 QB|Marcus Mariota|15|@ WAS|1,2,23,0,0,0,0,0
+QB|Baker Mayfield|16|v TB|23,30,212,1,0,3,16,0
 RB|Rico Dowdle|1|@ PIT|8,15,0,5,2,6,0
 RB|Jaylen Warren|1|@ PIT|10,46,0,6,5,27,0
 RB|Jonathon Brooks|2|v CAR|5,16,0,1,1,-5,0
@@ -49,6 +50,8 @@ RB|Raheim Sanders|14|@ CLE|24,107,2,0,0,0,0
 RB|Jacory Croskey-Merritt|15|@ WAS|12,34,0,0,0,0,0
 RB|Austin Ekeler|15|@ WAS|5,25,0,0,0,0,0
 RB|Rachaad White|15|@ WAS|0,0,0,2,2,34,0
+RB|Sean Tucker|16|v TB|30,125,1,4,3,4,0
+RB|Josh Williams|16|v TB|4,5,0,0,0,0,0
 WR|DK Metcalf|1|@ PIT|0,0,0,10,4,40,0
 WR|Michael Pittman Jr.|1|@ PIT|0,0,0,3,3,58,0
 WR|Roman Wilson|1|@ PIT|0,0,0,6,3,26,0
@@ -102,6 +105,10 @@ WR|Treylon Burks|15|@ WAS|0,0,0,4,3,44,1
 WR|Stefon Diggs|15|@ WAS|0,0,0,6,5,74,0
 WR|Van Jefferson|15|@ WAS|0,0,0,1,0,0,0
 WR|Antonio Williams|15|@ WAS|0,0,0,5,4,46,1
+WR|Emeka Egbuka|16|v TB|0,0,0,9,8,89,1
+WR|Chris Godwin Jr.|16|v TB|1,12,0,5,3,46,0
+WR|Ted Hurst III|16|v TB|0,0,0,8,5,51,0
+WR|Tez Johnson|16|v TB|0,0,0,1,1,-4,0
 TE|Pat Freiermuth|1|@ PIT|5,5,46,1
 TE|Darnell Washington|1|@ PIT|2,2,18,0
 TE|Mitchell Evans|2|v CAR|1,1,13,0
@@ -131,3 +138,5 @@ TE|Harold Fannin Jr.|14|@ CLE|7,6,45,1
 TE|Carsen Ryan|14|@ CLE|1,1,18,0
 TE|Chig Okonkwo|15|@ WAS|2,1,9,0
 TE|Ben Sinnott|15|@ WAS|1,0,0,0
+TE|Cade Otton|16|v TB|2,2,26,0
+TE|Bauer Sharp|16|v TB|1,1,0,0

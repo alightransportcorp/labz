@@ -16,11 +16,13 @@ QB|Bryce Young|12|TB|304-2-0|0-0-0
 QB|Bryce Young|13|MIN|255-2-0|0-0-0
 QB|Bryce Young|14|NO|312-4-0|3--3-0
 QB|Bryce Young|15|CIN|340-4-0|1-9-0
+QB|Bryce Young|16|PIT|172-1-0|5-24-0
 RB|Jonathon Brooks|1|CHI|4-14-0|1-48-0
 RB|Jonathon Brooks|2|ATL|5-16-0|1--5-0
 RB|Jonathon Brooks|13|MIN|2-4-0|2-4-0
 RB|Jonathon Brooks|14|NO|8-35-0|2-34-1
 RB|Jonathon Brooks|15|CIN|10-45-0|0-0-0
+RB|Jonathon Brooks|16|PIT|6-25-0|0-0-0
 RB|AJ Dillon|1|CHI|5-28-0|0-0-0
 RB|AJ Dillon|2|ATL|3--3-0|0-0-0
 RB|AJ Dillon|3|CLE|4-16-0|1--2-0
@@ -47,6 +49,7 @@ RB|Chuba Hubbard|12|TB|25-198-3|4-22-0
 RB|Chuba Hubbard|13|MIN|11-51-0|4-41-0
 RB|Chuba Hubbard|14|NO|31-174-3|2-21-0
 RB|Chuba Hubbard|15|CIN|19-100-2|3-10-0
+RB|Chuba Hubbard|16|PIT|27-124-1|2-13-0
 RB|Anthony Tyus III|7|TB|3-23-1|0-0-0
 WR|Jalen Coker|1|CHI|0-0-0|8-138-2
 WR|Jalen Coker|2|ATL|0-0-0|8-66-0
@@ -61,6 +64,7 @@ WR|Jalen Coker|12|TB|0-0-0|6-162-1
 WR|Jalen Coker|13|MIN|0-0-0|1-10-0
 WR|Jalen Coker|14|NO|0-0-0|8-90-0
 WR|Jalen Coker|15|CIN|0-0-0|3-18-0
+WR|Jalen Coker|16|PIT|0-0-0|5-38-1
 WR|Xavier Legette|2|ATL|0-0-0|2-64-0
 WR|Tetairoa McMillan|1|CHI|0-0-0|5-75-0
 WR|Tetairoa McMillan|2|ATL|0-0-0|5-101-0
@@ -76,6 +80,7 @@ WR|Tetairoa McMillan|12|TB|0-0-0|6-77-0
 WR|Tetairoa McMillan|13|MIN|0-0-0|5-94-1
 WR|Tetairoa McMillan|14|NO|0-0-0|5-71-1
 WR|Tetairoa McMillan|15|CIN|0-0-0|5-171-2
+WR|Tetairoa McMillan|16|PIT|0-0-0|10-117-0
 WR|John Metchie III|3|CLE|0-0-0|2-19-1
 WR|John Metchie III|4|DET|0-0-0|3-37-0
 WR|John Metchie III|6|PHI|0-0-0|2-24-0
@@ -93,6 +98,7 @@ WR|Brycen Tremayne|4|DET|0-0-0|2-32-0
 WR|Brycen Tremayne|8|GB|0-0-0|1-11-0
 WR|Brycen Tremayne|11|BAL|0-0-0|1-6-0
 WR|Brycen Tremayne|15|CIN|0-0-0|1-6-0
+WR|Brycen Tremayne|16|PIT|0-0-0|1-4-0
 TE|Mitchell Evans|1|CHI|1-9-0|
 TE|Mitchell Evans|2|ATL|1-13-0|
 TE|Mitchell Evans|3|CLE|3-36-0|

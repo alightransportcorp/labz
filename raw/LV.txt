@@ -13,6 +13,7 @@ QB|Bo Nix|11|@ DEN|19,35,225,1,1,6,5,0
 QB|Deshaun Watson|12|@ CLE|24,37,270,1,0,4,26,0
 QB|Justin Herbert|14|v LAC|18,26,272,3,1,9,57,1
 QB|Bo Nix|15|v DEN|30,42,326,3,2,4,0,0
+QB|Cam Ward|16|v TEN|20,35,225,0,1,3,15,0
 RB|De'Von Achane|1|v MIA|11,36,0,5,4,30,0
 RB|Jaylen Wright|1|v MIA|1,-1,0,0,0,0,0
 RB|Omarion Hampton|2|@ LAC|23,94,1,2,2,21,0
@@ -50,6 +51,7 @@ RB|Keaton Mitchell|14|v LAC|1,0,0,0,0,0,0
 RB|Jonah Coleman|15|v DEN|10,48,1,4,4,34,0
 RB|RJ Harvey|15|v DEN|6,18,0,6,6,39,0
 RB|Adam Prentice|15|v DEN|1,6,0,0,0,0,0
+RB|Tony Pollard|16|v TEN|19,51,1,5,5,44,0
 WR|Chris Bell|1|v MIA|0,0,0,2,1,25,0
 WR|Kevin Coleman Jr.|1|v MIA|0,0,0,2,0,0,0
 WR|Caleb Douglas|1|v MIA|0,0,0,7,5,94,0
@@ -103,6 +105,9 @@ WR|Pat Bryant|15|v DEN|0,0,0,9,7,84,1
 WR|Troy Franklin|15|v DEN|0,0,0,5,4,46,1
 WR|Courtland Sutton|15|v DEN|0,0,0,1,1,26,0
 WR|Jaylen Waddle|15|v DEN|0,0,0,8,3,14,1
+WR|Elic Ayomanor|16|v TEN|0,0,0,6,3,42,0
+WR|Xavier Restrepo|16|v TEN|0,0,0,9,4,30,0
+WR|Calvin Ridley|16|v TEN|0,0,0,9,6,101,0
 TE|Greg Dulcich|1|v MIA|2,2,18,0
 TE|Will Kacmarek|1|v MIA|1,0,0,0
 TE|Oronde Gadsden|2|@ LAC|2,2,18,1
@@ -134,3 +139,5 @@ TE|Charlie Kolar|14|v LAC|2,1,8,0
 TE|David Njoku|14|v LAC|3,2,24,0
 TE|Evan Engram|15|v DEN|3,2,30,0
 TE|Adam Trautman|15|v DEN|3,3,53,0
+TE|Daniel Bellinger|16|v TEN|1,1,1,0
+TE|Gunnar Helm|16|v TEN|4,1,7,0

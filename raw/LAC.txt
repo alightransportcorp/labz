@@ -16,6 +16,7 @@ QB|Fernando Mendoza|14|@ LV|17,33,211,0,0,2,19,0
 QB|Aidan O'Connell|14|@ LV|6,12,92,1,0,0,0,0
 QB|Mac Jones|15|v SF|0,0,0,0,0,2,-2,0
 QB|Brock Purdy|15|v SF|24,33,327,3,1,2,15,0
+QB|Malik Willis|16|@ MIA|17,30,233,0,2,0,0,0
 RB|Tyler Allgeier|1|v ARI|17,61,0,2,2,9,0
 RB|Jeremiyah Love|1|v ARI|11,41,1,4,2,9,0
 RB|Connor Heyward|2|v LV|1,1,0,0,0,0,0
@@ -52,6 +53,9 @@ RB|Kaelon Black|15|v SF|9,31,1,1,0,0,0
 RB|Jordan James|15|v SF|5,20,0,0,0,0,0
 RB|Kyle Juszczyk|15|v SF|0,0,0,2,2,6,1
 RB|Christian McCaffrey|15|v SF|15,39,0,7,7,113,1
+RB|Kaytron Allen|16|@ MIA|7,25,1,0,0,0,0
+RB|Ollie Gordon II|16|@ MIA|16,62,1,4,3,6,0
+RB|Jaylen Wright|16|@ MIA|1,13,0,0,0,0,0
 WR|Kendrick Bourne|1|v ARI|0,0,0,8,8,75,0
 WR|Marvin Harrison Jr.|1|v ARI|0,0,0,3,1,33,0
 WR|Michael Wilson|1|v ARI|0,0,0,7,5,56,0
@@ -112,6 +116,9 @@ WR|Mike Evans|15|v SF|0,0,0,7,5,106,0
 WR|Demarcus Robinson|15|v SF|0,0,0,1,0,0,0
 WR|Deebo Samuel Sr.|15|v SF|1,4,0,5,4,51,0
 WR|Jordan Watkins|15|v SF|1,14,0,1,0,0,0
+WR|Chris Bell|16|@ MIA|1,34,0,5,4,32,0
+WR|Kevin Coleman Jr.|16|@ MIA|1,7,0,3,1,9,0
+WR|Caleb Douglas|16|@ MIA|0,0,0,13,8,180,0
 TE|Trey McBride|1|v ARI|13,9,95,1
 TE|Michael Mayer|2|v LV|4,3,23,0
 TE|Ian Thomas|2|v LV|1,1,11,0
@@ -137,3 +144,4 @@ TE|Brock Bowers|14|@ LV|7,3,55,0
 TE|Michael Mayer|14|@ LV|6,3,27,0
 TE|Ian Thomas|14|@ LV|3,2,13,0
 TE|George Kittle|15|v SF|6,4,38,1
+TE|Greg Dulcich|16|@ MIA|5,1,6,0

@@ -1,6 +1,7 @@
 QB|Andy Dalton|13|DET|253-1-2|3-3-0
 QB|Andy Dalton|14|CLE|250-2-0|0-0-0
 QB|Andy Dalton|15|WAS|309-3-1|2--1-0
+QB|Daniel Jones|16|TB|196-0-1|0-0-0
 QB|Michael Penix Jr.|3|GB|256-1-1|2--2-0
 QB|Michael Penix Jr.|4|NO|223-1-0|2--2-0
 QB|Michael Penix Jr.|5|BAL|240-1-0|2-8-0
@@ -20,8 +21,10 @@ RB|Khalil Herbert|9|CIN|1-7-0|2-2-0
 RB|Khalil Herbert|10|KC|0-0-0|2-7-0
 RB|Khalil Herbert|14|CLE|0-0-0|3-29-0
 RB|Khalil Herbert|15|WAS|0-0-0|2-19-0
+RB|Khalil Herbert|16|TB|0-0-0|2-12-0
 RB|Jam Miller|12|MIN|4-18-0|0-0-0
 RB|Jam Miller|13|DET|0-0-0|1-8-0
+RB|Jam Miller|16|TB|2-4-0|0-0-0
 RB|Bijan Robinson|1|PIT|21-83-0|8-90-1
 RB|Bijan Robinson|2|CAR|16-72-0|3-9-0
 RB|Bijan Robinson|3|GB|29-194-2|2-19-0
@@ -43,10 +46,12 @@ RB|Brian Robinson Jr|4|NO|14-62-3|1-5-0
 RB|Brian Robinson Jr|5|BAL|7-16-0|0-0-0
 RB|Brian Robinson Jr|6|CHI|2-1-0|2-9-0
 RB|Brian Robinson Jr|15|WAS|11-36-0|2-12-0
+RB|Brian Robinson Jr|16|TB|8-29-0|2-3-0
 WR|Chris Blair|2|CAR|0-0-0|1-6-0
 WR|Chris Blair|10|KC|0-0-0|1-26-0
 WR|Chris Blair|13|DET|0-0-0|2-19-0
 WR|Chris Blair|15|WAS|0-0-0|2-13-0
+WR|Chris Blair|16|TB|0-0-0|2-10-0
 WR|Zachariah Branch|2|CAR|0-0-0|2-14-0
 WR|Zachariah Branch|3|GB|0-0-0|1-7-0
 WR|Zachariah Branch|4|NO|0-0-0|2-10-0
@@ -56,6 +61,7 @@ WR|Zachariah Branch|7|SF|1-8-0|1-9-0
 WR|Zachariah Branch|13|DET|2-8-0|2-14-0
 WR|Zachariah Branch|14|CLE|0-0-0|3-22-0
 WR|Zachariah Branch|15|WAS|0-0-0|3-81-1
+WR|Zachariah Branch|16|TB|0-0-0|4-39-0
 WR|Beaux Collins|12|MIN|0-0-0|1-6-0
 WR|Jahan Dotson|1|PIT|0-0-0|1-19-0
 WR|Jahan Dotson|2|CAR|0-0-0|2-11-0
@@ -69,6 +75,7 @@ WR|Jahan Dotson|9|CIN|0-0-0|2-16-0
 WR|Jahan Dotson|10|KC|0-0-0|3-63-0
 WR|Jahan Dotson|14|CLE|0-0-0|1-7-0
 WR|Jahan Dotson|15|WAS|0-0-0|4-80-1
+WR|Jahan Dotson|16|TB|0-0-0|5-77-0
 WR|Drake London|1|PIT|1-6-0|2-29-0
 WR|Drake London|2|CAR|1--2-0|4-51-0
 WR|Drake London|3|GB|0-0-0|9-194-0
@@ -88,6 +95,7 @@ WR|Olamide Zaccheaus|3|GB|0-0-0|2-9-0
 WR|Olamide Zaccheaus|8|TB|0-0-0|1-4-0
 WR|Olamide Zaccheaus|9|CIN|0-0-0|1-5-0
 WR|Olamide Zaccheaus|10|KC|0-0-0|2-17-0
+WR|Olamide Zaccheaus|16|TB|0-0-0|2-19-0
 TE|Austin Hooper|2|CAR|2-20-0|
 TE|Austin Hooper|3|GB|2-11-1|
 TE|Austin Hooper|4|NO|1-9-0|
@@ -111,6 +119,7 @@ TE|Kyle Pitts Sr.|12|MIN|3-19-0|
 TE|Kyle Pitts Sr.|13|DET|3-44-0|
 TE|Kyle Pitts Sr.|14|CLE|4-28-0|
 TE|Kyle Pitts Sr.|15|WAS|6-57-1|
+TE|Kyle Pitts Sr.|16|TB|3-36-0|
 TE|Charlie Woerner|5|BAL|1-13-0|
 TE|Charlie Woerner|7|SF|1-9-0|
 TE|Charlie Woerner|9|CIN|1-1-1|

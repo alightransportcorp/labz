@@ -14,6 +14,7 @@ QB|Cam Ward|11|v TEN|21,30,248,2,0,2,3,1
 QB|Joe Milton III|12|v PHI|21,31,331,3,1,3,15,1
 QB|Sam Darnold|13|@ SEA|10,14,137,0,0,1,8,0
 QB|Matthew Stafford|15|@ LAR|24,28,180,2,0,2,-2,0
+QB|Trevor Lawrence|16|v JAX|12,24,141,2,1,4,20,0
 RB|Patrick Ricard|1|@ NYG|0,0,0,1,0,0,0
 RB|Devin Singletary|1|@ NYG|6,16,0,4,4,22,1
 RB|Cam Skattebo|1|@ NYG|18,81,1,0,0,0,0
@@ -50,6 +51,10 @@ RB|Velus Jones Jr.|13|@ SEA|0,0,0,1,1,8,0
 RB|Emanuel Wilson|13|@ SEA|14,87,0,1,1,15,0
 RB|Blake Corum|15|@ LAR|27,149,1,2,2,5,0
 RB|Kyren Williams|15|@ LAR|6,34,0,4,3,15,1
+RB|Ameer Abdullah|16|v JAX|0,0,0,1,1,7,1
+RB|J.K. Dobbins|16|v JAX|13,79,0,1,1,10,0
+RB|Chris Rodriguez Jr.|16|v JAX|1,3,0,1,0,0,0
+RB|Bhayshul Tuten|16|v JAX|15,55,1,0,0,0,0
 WR|Malachi Fields|1|@ NYG|0,0,0,4,2,25,0
 WR|Darnell Mooney|1|@ NYG|0,0,0,2,2,27,0
 WR|Malik Nabers|1|@ NYG|0,0,0,9,6,69,0
@@ -106,6 +111,9 @@ WR|Tutu Atwell|15|@ LAR|0,0,0,1,0,0,0
 WR|CJ Daniels|15|@ LAR|0,0,0,1,1,12,0
 WR|Konata Mumpfield|15|@ LAR|1,4,0,6,6,45,1
 WR|Xavier Smith|15|@ LAR|1,5,1,1,1,3,0
+WR|Jakobi Meyers|16|v JAX|1,15,0,4,4,41,1
+WR|Brian Thomas Jr.|16|v JAX|0,0,0,4,1,25,0
+WR|Parker Washington|16|v JAX|0,0,0,7,1,4,0
 TE|Theo Johnson|1|@ NYG|1,1,9,0
 TE|Isaiah Likely|1|@ NYG|8,8,78,2
 TE|Ben Sinnott|2|v WAS|1,1,6,0
@@ -133,3 +141,5 @@ TE|AJ Barner|13|@ SEA|2,1,34,0
 TE|Tyler Higbee|15|@ LAR|1,1,4,0
 TE|Max Klare|15|@ LAR|2,2,25,0
 TE|Colby Parkinson|15|@ LAR|10,8,71,0
+TE|Nate Boerkircher|16|v JAX|1,1,14,0
+TE|Brenton Strange|16|v JAX|5,3,40,0

@@ -1,5 +1,6 @@
 QB|Carson Beck|10|LAR|108-0-2|1-1-0
 QB|Carson Beck|15|NYJ|151-2-1|1-5-0
+QB|Carson Beck|16|NO|146-0-3|4-22-0
 QB|Jacoby Brissett|1|LAC|277-1-0|6-14-0
 QB|Jacoby Brissett|2|SEA|95-1-1|1-7-0
 QB|Jacoby Brissett|3|SF|280-2-0|4-4-1
@@ -30,6 +31,7 @@ RB|Tyler Allgeier|11|KC|7-23-0|0-0-0
 RB|Tyler Allgeier|12|WAS|21-83-0|1-13-1
 RB|Tyler Allgeier|13|PHI|29-141-1|1-7-0
 RB|Tyler Allgeier|15|NYJ|14-48-0|1-6-0
+RB|Tyler Allgeier|16|NO|10-71-1|2-4-0
 RB|Jerome Ford|13|PHI|3-9-0|0-0-0
 RB|Evan Hull|12|WAS|2-3-0|0-0-0
 RB|Evan Hull|13|PHI|4-14-0|0-0-0
@@ -49,6 +51,7 @@ RB|Jeremiyah Love|3|SF|21-90-0|5-19-1
 RB|Jeremiyah Love|4|NYG|14-63-0|1--8-0
 RB|Jeremiyah Love|5|DET|12-22-0|0-0-0
 RB|Jeremiyah Love|8|DAL|9-23-0|0-0-0
+RB|Jeremiyah Love|16|NO|13-66-0|3-42-0
 WR|Kendrick Bourne|1|LAC|0-0-0|8-75-0
 WR|Kendrick Bourne|2|SEA|0-0-0|2-11-0
 WR|Kendrick Bourne|3|SF|0-0-0|2-22-0
@@ -68,6 +71,7 @@ WR|Simi Fehoko|11|KC|3-7-0|1-2-1
 WR|Simi Fehoko|12|WAS|0-0-0|4-49-0
 WR|Simi Fehoko|13|PHI|0-0-0|1-6-0
 WR|Simi Fehoko|15|NYJ|0-0-0|2-22-0
+WR|Simi Fehoko|16|NO|0-0-0|2-11-0
 WR|Marvin Harrison Jr.|1|LAC|0-0-0|1-33-0
 WR|Marvin Harrison Jr.|3|SF|0-0-0|3-40-0
 WR|Marvin Harrison Jr.|4|NYG|0-0-0|1-12-1
@@ -77,11 +81,13 @@ WR|Reggie Virgil|5|DET|0-0-0|2-29-0
 WR|Reggie Virgil|9|SEA|0-0-0|1-25-0
 WR|Reggie Virgil|13|PHI|0-0-0|2-114-2
 WR|Reggie Virgil|15|NYJ|0-0-0|5-79-1
+WR|Reggie Virgil|16|NO|0-0-0|2-25-0
 WR|Harrison Wallace III|10|LAR|0-0-0|1-9-0
 WR|Harrison Wallace III|11|KC|0-0-0|4-57-0
 WR|Harrison Wallace III|12|WAS|0-0-0|3-29-0
 WR|Harrison Wallace III|13|PHI|0-0-0|10-114-0
 WR|Harrison Wallace III|15|NYJ|0-0-0|5-84-1
+WR|Harrison Wallace III|16|NO|1-8-0|4-42-0
 WR|Michael Wilson|1|LAC|0-0-0|5-56-0
 WR|Michael Wilson|2|SEA|0-0-0|2-18-0
 WR|Michael Wilson|3|SF|0-0-0|11-89-1
@@ -119,5 +125,6 @@ TE|Trey McBride|11|KC|9-54-0|
 TE|Trey McBride|12|WAS|6-67-1|
 TE|Trey McBride|13|PHI|3-64-1|
 TE|Trey McBride|15|NYJ|6-71-0|
+TE|Trey McBride|16|NO|2-22-0|
 TE|Teagan Quitoriano|5|DET|2-15-2|
 TE|Teagan Quitoriano|9|SEA|1-8-0|

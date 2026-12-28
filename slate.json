@@ -1,56 +1,11 @@
 {
- "built": "2026-12-27",
- "thru": "Week 16 Saturday games",
+ "built": "2026-12-28",
+ "thru": "Week 16 Sunday games",
  "slates": [
   {
-   "id": "w16-1227",
-   "label": "Week 16 \u00b7 Dec 27\u201328",
+   "id": "w16-1228",
+   "label": "Week 16 \u00b7 Mon Dec 28",
    "games": [
-    {
-     "a": "TB",
-     "h": "ATL",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "LAC",
-     "h": "MIA",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "ARI",
-     "h": "NO",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "NE",
-     "h": "NYJ",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CAR",
-     "h": "PIT",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "CLE",
-     "h": "BAL",
-     "t": "Sun 1:00 PM"
-    },
-    {
-     "a": "TEN",
-     "h": "LV",
-     "t": "Sun 4:05 PM"
-    },
-    {
-     "a": "SF",
-     "h": "KC",
-     "t": "Sun 4:25 PM"
-    },
-    {
-     "a": "JAX",
-     "h": "DAL",
-     "t": "Sun 8:20 PM"
-    },
     {
      "a": "NYG",
      "h": "DET",

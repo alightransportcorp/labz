@@ -3,6 +3,7 @@ QB|Shedeur Sanders|9|NO|297-2-0|10-28-0
 QB|Shedeur Sanders|13|CIN|209-2-0|11-75-0
 QB|Shedeur Sanders|14|ATL|235-1-0|4-23-0
 QB|Shedeur Sanders|15|NYG|208-0-2|8-22-0
+QB|Shedeur Sanders|16|BAL|232-1-0|4-14-0
 QB|Deshaun Watson|1|JAX|205-1-1|6-38-0
 QB|Deshaun Watson|2|TB|238-2-0|7-22-0
 QB|Deshaun Watson|3|CAR|144-2-0|11-45-0
@@ -26,6 +27,7 @@ RB|Quinshon Judkins|9|NO|15-43-0|1-2-0
 RB|Quinshon Judkins|10|HOU|10-38-1|3-33-0
 RB|Quinshon Judkins|12|LV|12-42-0|2-24-0
 RB|Quinshon Judkins|13|CIN|12-57-0|2-27-0
+RB|Quinshon Judkins|16|BAL|9-36-0|1-4-0
 RB|Jaleel McLaughlin|2|TB|1-3-0|0-0-0
 RB|Jaleel McLaughlin|4|PIT|1-28-1|0-0-0
 RB|Jaleel McLaughlin|6|BAL|9-41-0|4-14-0
@@ -37,6 +39,7 @@ RB|Dylan Sampson|12|LV|3-11-0|3-20-0
 RB|Dylan Sampson|13|CIN|4-25-1|1-6-0
 RB|Dylan Sampson|14|ATL|10-45-0|6-56-0
 RB|Dylan Sampson|15|NYG|9-48-0|2-14-0
+RB|Dylan Sampson|16|BAL|8-28-0|4-18-0
 RB|Raheim Sanders|1|JAX|1-1-0|3-25-0
 RB|Raheim Sanders|2|TB|2-4-0|1-7-0
 RB|Raheim Sanders|3|CAR|1-17-0|4-34-0
@@ -45,6 +48,7 @@ RB|Raheim Sanders|5|NYJ|3-12-0|1-1-0
 RB|Raheim Sanders|13|CIN|4-13-0|0-0-0
 RB|Raheim Sanders|14|ATL|24-107-2|0-0-0
 RB|Raheim Sanders|15|NYG|11-28-1|2-14-0
+RB|Raheim Sanders|16|BAL|1-3-0|1-1-0
 WR|Isaiah Bond|2|TB|0-0-0|1-10-0
 WR|Isaiah Bond|4|PIT|0-0-0|1-2-0
 WR|Isaiah Bond|5|NYJ|0-0-0|3-74-0
@@ -61,6 +65,7 @@ WR|Denzel Boston|10|HOU|0-0-0|1-16-0
 WR|Denzel Boston|13|CIN|0-0-0|1-19-0
 WR|Denzel Boston|14|ATL|0-0-0|2-12-0
 WR|Denzel Boston|15|NYG|0-0-0|1-16-0
+WR|Denzel Boston|16|BAL|0-0-0|5-79-1
 WR|KC Concepcion Jr.|1|JAX|3-15-0|4-43-0
 WR|KC Concepcion Jr.|2|TB|1--6-0|6-28-0
 WR|KC Concepcion Jr.|3|CAR|0-0-0|2-9-0
@@ -75,8 +80,10 @@ WR|KC Concepcion Jr.|12|LV|1-1-0|5-62-0
 WR|KC Concepcion Jr.|13|CIN|0-0-0|3-84-1
 WR|KC Concepcion Jr.|14|ATL|0-0-0|9-79-0
 WR|KC Concepcion Jr.|15|NYG|0-0-0|2-36-0
+WR|KC Concepcion Jr.|16|BAL|0-0-0|3-25-0
 WR|Malachi Corley|10|HOU|0-0-0|3-37-0
 WR|Malachi Corley|14|ATL|0-0-0|1-5-0
+WR|Malachi Corley|16|BAL|0-0-0|1-17-0
 WR|Jerry Jeudy|1|JAX|0-0-0|2-26-0
 WR|Jerry Jeudy|4|PIT|0-0-0|3-36-0
 WR|Jerry Jeudy|5|NYJ|0-0-0|3-19-0
@@ -88,6 +95,7 @@ WR|Jerry Jeudy|12|LV|0-0-0|5-70-1
 WR|Jerry Jeudy|13|CIN|0-0-0|2-12-1
 WR|Jerry Jeudy|14|ATL|0-0-0|4-15-0
 WR|Jerry Jeudy|15|NYG|0-0-0|1-14-0
+WR|Jerry Jeudy|16|BAL|0-0-0|1-12-0
 WR|Tylan Wallace|6|BAL|0-0-0|1-12-0
 WR|Tylan Wallace|8|PIT|0-0-0|1-3-0
 WR|Tylan Wallace|9|NO|0-0-0|1-6-0
@@ -108,8 +116,11 @@ TE|Harold Fannin Jr.|12|LV|6-52-0|
 TE|Harold Fannin Jr.|13|CIN|5-61-0|
 TE|Harold Fannin Jr.|14|ATL|6-45-1|
 TE|Harold Fannin Jr.|15|NYG|7-114-0|
+TE|Harold Fannin Jr.|16|BAL|5-59-0|
 TE|Carsen Ryan|14|ATL|1-18-0|
+TE|Carsen Ryan|16|BAL|1-12-0|
 TE|Blake Whiteheart|1|JAX|1-14-0|
 TE|Blake Whiteheart|2|TB|1-17-1|
 TE|Blake Whiteheart|6|BAL|1-8-0|
 TE|Blake Whiteheart|8|PIT|1-9-0|
+TE|Blake Whiteheart|16|BAL|1-5-0|

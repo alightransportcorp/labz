@@ -16,6 +16,7 @@ QB|Jarrett Stidham|13|@ DEN|1,2,14,0,0,2,-2,0
 QB|Caleb Williams|14|v CHI|13,25,222,2,1,5,20,0
 QB|Jordan Love|15|@ GB|21,31,215,2,0,6,47,1
 QB|Tyrod Taylor|15|@ GB|1,1,11,0,0,3,0,0
+QB|Justin Herbert|16|v LAC|21,31,213,1,0,3,14,1
 RB|Connor Heyward|1|@ LV|1,1,0,0,0,0,0
 RB|Ashton Jeanty|1|@ LV|23,102,0,6,6,45,2
 RB|Mike Washington Jr.|1|@ LV|7,41,0,0,0,0,0
@@ -56,6 +57,8 @@ RB|Kyle Monangai|14|v CHI|21,82,1,2,1,10,0
 RB|Chris Brooks|15|@ GB|5,25,0,3,3,29,1
 RB|Josh Jacobs|15|@ GB|22,82,1,2,1,23,0
 RB|Kaleb Johnson|15|@ GB|2,3,0,2,0,0,0
+RB|Omarion Hampton|16|v LAC|23,73,0,2,2,15,0
+RB|Keaton Mitchell|16|v LAC|4,7,0,1,0,0,0
 WR|Jack Bech|1|@ LV|0,0,0,4,3,23,1
 WR|Malik Benson|1|@ LV|1,-8,0,2,1,6,0
 WR|Jalen Nailor|1|@ LV|0,0,0,5,3,27,0
@@ -110,6 +113,10 @@ WR|Matthew Golden|15|@ GB|1,6,0,5,4,38,0
 WR|Bo Melton|15|@ GB|0,0,0,1,1,5,0
 WR|Christian Watson|15|@ GB|0,0,0,11,6,56,1
 WR|Savion Williams|15|@ GB|0,0,0,6,5,62,0
+WR|Derius Davis|16|v LAC|0,0,0,2,0,0,0
+WR|Quentin Johnston|16|v LAC|0,0,0,7,6,34,1
+WR|Keandre Lambert-Smith|16|v LAC|0,0,0,1,1,5,0
+WR|Ladd McConkey|16|v LAC|0,0,0,6,5,52,0
 TE|Michael Mayer|1|@ LV|7,6,32,0
 TE|George Kittle|2|@ SF|4,4,80,1
 TE|Jake Briningstool|3|v KC|1,0,0,0
@@ -140,3 +147,6 @@ TE|Adam Trautman|13|@ DEN|1,0,0,0
 TE|Stephen Carlson|14|v CHI|1,0,0,0
 TE|Sam Roush|14|v CHI|1,1,28,0
 TE|Jonnu Smith|15|@ GB|2,2,13,0
+TE|Oronde Gadsden|16|v LAC|1,1,38,0
+TE|Charlie Kolar|16|v LAC|4,3,44,0
+TE|David Njoku|16|v LAC|5,2,21,0
