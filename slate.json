@@ -1,18 +1,7 @@
 {
- "built": "2026-12-28",
- "thru": "Week 16 Sunday games",
+ "built": "2026-12-29",
+ "thru": "Week 16 Monday games",
  "slates": [
-  {
-   "id": "w16-1228",
-   "label": "Week 16 \u00b7 Mon Dec 28",
-   "games": [
-    {
-     "a": "NYG",
-     "h": "DET",
-     "t": "Mon 8:15 PM"
-    }
-   ]
-  },
   {
    "id": "w17-1231",
    "label": "Week 17 \u00b7 Dec 31\u2013Jan 4",
@@ -96,6 +85,92 @@
      "a": "HOU",
      "h": "GB",
      "t": "Mon 8:15 PM"
+    }
+   ]
+  },
+  {
+   "id": "w18-0110",
+   "label": "Week 18 \u00b7 Sun Jan 10",
+   "games": [
+    {
+     "a": "NYJ",
+     "h": "BUF",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "CLE",
+     "h": "CIN",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "LAC",
+     "h": "DEN",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "DET",
+     "h": "GB",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "JAX",
+     "h": "IND",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "LV",
+     "h": "KC",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "SEA",
+     "h": "LAR",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "CHI",
+     "h": "MIN",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "MIA",
+     "h": "NE",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "TB",
+     "h": "NO",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "PHI",
+     "h": "NYG",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "SF",
+     "h": "ARI",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "DAL",
+     "h": "WAS",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "ATL",
+     "h": "CAR",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "PIT",
+     "h": "BAL",
+     "t": "Sun 12:00 AM"
+    },
+    {
+     "a": "TEN",
+     "h": "HOU",
+     "t": "Sun 12:00 AM"
     }
    ]
   }
