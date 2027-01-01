@@ -1,16 +1,11 @@
 {
- "built": "2026-12-31",
- "thru": "Week 16 Monday games",
+ "built": "2027-01-01",
+ "thru": "Week 17 Thursday games",
  "slates": [
   {
-   "id": "w17-1231",
-   "label": "Week 17 \u00b7 Dec 31\u2013Jan 4",
+   "id": "w17-0102",
+   "label": "Week 17 \u00b7 Jan 2\u20134",
    "games": [
-    {
-     "a": "BAL",
-     "h": "CIN",
-     "t": "Thu 8:15 PM"
-    },
     {
      "a": "WAS",
      "h": "JAX",
